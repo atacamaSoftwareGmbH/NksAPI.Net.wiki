@@ -2,16 +2,18 @@ Sebastian erstellt hier eine Seite
 
 ENTWURF
 
+Eine Aufgabe hat folgende Dimensionen: Projekt, Meilenstein, Labels und kann von einem oder mehreren Benutzern bearbeitet werden.
+
 # Titel eines Issue
 
-Der Titel eines Issues sollte aussagekräftig sein, eine Themenbezogene Suche vereinfachen und gewissen Standards entsprechen, so dass man sich mit
+Der Titel eines Issues sollte aussagekräftig sein, eine themenbezogene Suche vereinfachen und gewissen Standards entsprechen, so dass man sich mit
 einer Aufgabe gleich vertraut fühlen kann.
 
 Jeder Titel muss eine *action*, also eine "Handlung" enthalten, die diese Aufgabe klassifiziert.
 
 mögliche  *actions* sind:
 - konzeptionieren
-- analysieren/ beurteilen
+- beurteilen
 - entwickeln
 - beheben
 - ...
