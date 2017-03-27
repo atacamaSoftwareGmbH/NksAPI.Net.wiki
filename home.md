@@ -1,7 +1,8 @@
 # NKS Wiki
 
 ## Workflow GitLab
-- [Wie erstelle ich ein neues Issue](How to create issues)
+- [Wer oder Was ist der *Head of milestone*?](Head of milestone)
+- [Wie erstelle ich ein neues Issue?](How to create issues)
 
 ## API's
 - [Wissensdatenbank Schmerz und Demenz](wsd)
