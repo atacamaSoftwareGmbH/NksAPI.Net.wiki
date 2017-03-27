@@ -26,6 +26,6 @@ Hier wird nicht klar aus was die Aufgabe besteht, sondern  nur, welches Thema di
 
 ## Lifecycle-Issues
 
-Sind solche Aufgaben, die mit dem Entwicklungszyklus der Software zusammenhängen. Dies könnte z.B. das Einfrieren, Taggen oder Dokumentieren einer Version sein. Jeder Meilenstein/ jede Version eines Projekts enthält solche Lifecycle-Issues. Diese müssen vom Meilensteinverantwortlichen 
+Sind solche Aufgaben, die mit dem Entwicklungszyklus der Software zusammenhängen. Dies könnte z.B. das Einfrieren, Taggen oder Dokumentieren einer Version sein. Jeder Meilenstein/ jede Version eines Projekts enthält solche Lifecycle-Issues. Diese müssen vom [HOM](Head of milestone) angelegt und bearbeitet bzw. deligiert werden.
 
 
