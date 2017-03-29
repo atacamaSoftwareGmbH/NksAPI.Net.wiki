@@ -23,17 +23,17 @@ Da sich das Organisationsprojekt des NksMain auf verschiedene Softwareprojekte b
 
 Sofern folgende Informationen vorhanden sind, sollen diese auch der Beschreibung eines *issue* beigefügt werden:
 
-- Zu welchem Projekt/Produkt gehört das Arbeitspaket, wer ist Leiter/Absprechpartner/Initiator und wer ist ggf. Kunde.
-- Ein Text zu erbringenden Leistungen so beschreibt, dass Zweck und Inhalt für alle Beteiligten (nicht nur PfleWis XOR Entwickler) nachvollziehbar sind.
-- Die zu erbringenden Ergebnisziele des *issues*, ggflls. auch sekundäre Ziele, wie z. Bsp. Performance oder Administration.
-- Verantwortlichkeiten, besonders wenn diese über die im GitLab befindlichen Gruppe hinausgehen.
-- Beschreibung, wer unter welchen Bedingungen die Freigabe und bzw. oder die Abnahme erteilen darf.
-- Für die Bearbeitung notwendigerweise zu beachtenden Gesetze, Normen, Vorbedingungen oder Vorschriften.
-- Technische, operative und andere Risiken, die mit dem *issue* verknüpft sind.
+- Zu welchem **Projekt/Produkt** gehört das Arbeitspaket, wer ist **Leiter/Absprechpartner/Initiator** und wer ist ggf. **Kunde**.
+- Ein Text zu erbringenden **Leistungen** so beschreibt, dass **Zweck** und Inhalt für alle Beteiligten (nicht nur PfleWis XOR Entwickler) nachvollziehbar sind.
+- Die **Ergebnisziele** des *issues*, ggflls. auch sekundäre Ziele, wie z. Bsp. Performance oder Administration.
+- **Verantwortlichkeiten**, besonders wenn diese über die im GitLab befindlichen Gruppe hinausgehen.
+- Beschreibung, wer unter welchen Bedingungen die **Freigabe** und bzw. oder die **Abnahme** erteilen darf.
+- Für die Bearbeitung notwendigerweise zu beachtenden **Gesetze, Normen, Vorbedingungen oder Vorschriften**.
+- Technische, operative und andere **Risiken**, die mit dem *issue* verknüpft sind.
 - Informationen über Vorgänger und Nachfolger des betrachteten *issues*
-- Informationen zu Terminen, besonders Zwangsterminen, Vorgangsdauern, Soll- oder Sperrintervallen.
-- Informationen zu benötigten Mitarbeitern und deren Qualifikation sowie der von ihnen zu leistenden Arbeit in einer Zeiteinheit, zu notwendigen Equipments, zu vorhandenem oder zuzukaufenden Material oder zu bereitzustellenden internen oder externen Dienstleistungen.
-- Hinweis auf geschätzte Kosten, möglicherweise in Form von Kostenvoranschlägen oder Kalkulationen.
+- Informationen zu **Terminen**, besonders Zwangsterminen, Vorgangsdauern, Soll- oder Sperrintervallen.
+- Informationen zu benötigten **Mitarbeitern** und deren Qualifikation sowie der von ihnen zu leistenden Arbeit und zu notwendigen **Equipments, Material**oder internen oder externen **Dienstleistungen**.
+- Hinweis auf geschätzte **Kosten**, möglicherweise in Form von Kostenvoranschlägen oder Kalkulationen.
 - Dokumente (Pläne, Zeichnungen, Anweisungen usw.), die für die Bearbeitung bereitgestellt werden müssen.
 - Dokumente, die innerhalb des *isues* erstellt werden und an nachfolgend übergeben werden.
 - Dokumente, die der Beschreibung zur Erläuterung oder einem anderen Zweck beigefügt sind.
