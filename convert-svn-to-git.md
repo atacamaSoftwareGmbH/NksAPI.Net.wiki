@@ -61,7 +61,7 @@ $ rm -Rf .git/refs/remotes
 ```
 Now all the old branches are real Git branches and all the old tags are real Git tags.
 
-After that we can create a `.gitignore` file via [gitignore.io]() or use an existing one. Just copy the `.gitignore` file in the project main folder. To make sure that all files specified in the `.gitignore` are not tracked execute
+After that we can create a `.gitignore` file via [gitignore.io](https://www.gitignore.io/) or use an existing one. Just copy the `.gitignore` file in the project main folder. To make sure that all files specified in the `.gitignore` are not tracked execute
 ```
 # on linux
 git rm --cached `git ls-files -i --exclude-from=.gitignore
@@ -79,3 +79,10 @@ Because you want all your branches and tags to go up, you can now run this:
 $ git push origin --all
 ```
 All your branches and tags should be on your new Git server in a nice, clean import.
+
+---
+
+This article is a combination of
+- [https://git-scm.com/book/it/v2/Git-and-Other-Systems-Migrating-to-Git](https://git-scm.com/book/it/v2/Git-and-Other-Systems-Migrating-to-Git)
+- [https://www.gitignore.io/](https://www.gitignore.io/)
+- [http://stackoverflow.com/questions/13541615/how-to-remove-files-that-are-listed-in-the-gitignore-but-still-on-the-repositor](http://stackoverflow.com/questions/13541615/how-to-remove-files-that-are-listed-in-the-gitignore-but-still-on-the-repositor)
