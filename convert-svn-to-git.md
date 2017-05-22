@@ -68,7 +68,7 @@ git rm --cached `git ls-files -i --exclude-from=.gitignore
 # on windows (or linux)
 git ls-files -i --exclude-from=.gitignore | xargs git rm --cached  
 ```
-**Make sure you add the `.gitignore` and commit it to the repo before you continue.**
+*Make sure you add the `.gitignore` and commit it to the repo before you continue.*
 
 Additionally the branches can be renamed using `git branch -m <oldname> <newname>` to remove the auto generated `origin/` in front of each branch name.
 
