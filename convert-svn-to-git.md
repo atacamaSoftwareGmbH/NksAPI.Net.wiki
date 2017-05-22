@@ -70,6 +70,8 @@ git ls-files -i --exclude-from=.gitignore | xargs git rm --cached
 ```
 **Make sure you add the `.gitignore` and commit it to the repo before you continue.**
 
+Additionally the branches can be renamed using `git branch -m <oldname> <newname>` to remove the auto generated `origin/` in front of each branch name.
+
 The last thing to do is add your new Git server as a remote and push to it. Here is an example of adding your server as a remote:
 ```
 $ git remote add origin git@my-git-server:myrepository.git
