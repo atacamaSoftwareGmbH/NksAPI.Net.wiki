@@ -4,9 +4,7 @@ If you have an existing codebase in another VCS but you’ve decided to start us
 
 ## Subversion
 
-If you read the previous section about using git svn, you can easily use those instructions to git svn clone a repository; then, stop using the Subversion server, push to a new Git server, and start using that. If you want the history, you can accomplish that as quickly as you can pull the data out of the Subversion server (which may take a while).
-
-However, the import isn’t perfect; and because it will take so long, you may as well do it right. The first problem is the author information. In Subversion, each person committing has a user on the system who is recorded in the commit information. The examples in the previous section show schacon in some places, such as the blame output and the git svn log. If you want to map this to better Git author data, you need a mapping from the Subversion users to the Git authors. Create a file called users.txt that has this mapping in a format like this:
+In this summary `git svn` is used to migrate from svn to git. The first problem is the author information. In Subversion, each person committing has a user on the system who is recorded in the commit information. If you want to map this to better Git author data, you need a mapping from the Subversion users to the Git authors. Create a file called users.txt that has this mapping in a format like this:
 
 ```
 schacon = Scott Chacon <schacon@geemail.com>
