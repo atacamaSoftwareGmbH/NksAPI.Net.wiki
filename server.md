@@ -6,3 +6,4 @@
 | **Test** | apenioapp02:19080 | 1.5 | |
 | **Stable** | apenioapp02:18080 | 1.5.2 | |
 | **develop** (PosiThera-Server) | te0001:19080 | [![](http://te0001:19080/NksService/rest/state/badge/general)](http://te0001:19080/NksService/rest/state)<br>[![](http://te0001:19080/NksService/rest/state/badge/wdb)](http://te0001:19080/NksService/rest/state)<br>[![](http://te0001:19080/NksService/rest/state/badge/version)](http://te0001:19080/NksService/rest/state) | Version aus dem developer-branch |
+| **feature-frp** | te0001:20080 | 1.6.x | Feature von Sebastian |
