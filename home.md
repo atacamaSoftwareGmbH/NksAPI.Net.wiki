@@ -6,6 +6,7 @@
 - [Wie suche nach Issues?](How to find issues)
 
 ## API's
+- [NKS-Service API](api)
 - [Wissensdatenbank Schmerz und Demenz](wsd)
 
 ## Server
