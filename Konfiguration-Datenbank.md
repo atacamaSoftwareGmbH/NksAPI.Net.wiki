@@ -12,7 +12,7 @@ Die Konfiguration der Datenbanken, mit denen sich ein apenio-NKS verbindet finde
 |mode			| *AkutPflege_* oder *LangzeitPflege_* |
 |url, driver, username, password | Konfiguration der Datenbank |
 
-Hinweis zur Datenbank und Konsistenz:
+**Hinweis zur Datenbank und Konsistenz:**
 
 Die Inhalte des NKS werden stets konsistent gehalten mit der Datebank, deren Wert für priority 0 ist. Um ein System auf Konsistenz zu testen, sollten die apenio Datasource
 und die Datenbank des NKS mit der priority=0 identisch sein.
@@ -26,5 +26,7 @@ Die Datasource ist apenioDS:
 ![apenioDS](/uploads/38977fa11b8741f9dfa217e80564d8ea/apenioDS.PNG)
 
 Um die Konsistenz von NKS und apenio im laufenden Betrieb zu erzwingen, kann der Service
+
+**http://[Server]:[Port]/NksService/rest/access/trigger/consistence**
 
 aufgerufen werden. Sonst wird die Konsistenz im Lernintervall (meist 1x täglich) hergestellt, bzw. jeweils zum Start des NKS.
