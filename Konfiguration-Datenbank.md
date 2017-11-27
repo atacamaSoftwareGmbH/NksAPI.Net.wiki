@@ -30,3 +30,8 @@ Um die Konsistenz von NKS und apenio im laufenden Betrieb zu erzwingen, kann der
 **http://[Server]:[Port]/NksService/rest/access/trigger/consistence**
 
 aufgerufen werden. Sonst wird die Konsistenz im Lernintervall (meist 1x täglich) hergestellt, bzw. jeweils zum Start des NKS.
+
+**Hinweise zum Test der Konsistenz**
+
+1. apenio und apenio NKS sind auf der selben Datenbank konfiguriert (Bei NKS priority=0)
+2. Nach dem bearbeiten von Inhalten in apenio muss ein Konsistenz-Trigger erfolgen. Entweder über einen Neustart des NKS, überschreiten des Lernintervalls oder manuellen Trigger (REST)
