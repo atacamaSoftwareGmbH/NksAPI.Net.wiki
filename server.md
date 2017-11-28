@@ -14,3 +14,11 @@ Folgende Tabelle gibt einen Überblick über den Status derzeit installierter NK
 **Trigger Consistence at te0001:20080:**
 http://te0001:20080/NksService/rest/access/trigger/consistence
 
+**Trigger Consistence at te0001:22080:**
+http://te0001:22080/NksService/rest/access/trigger/consistence
+
+**Trigger Consistence at apenioapp02:18080:**
+http://apenioapp02:18080 /NksService/rest/access/trigger/consistence
+
+**Trigger Consistence at apenioapp02:19080:**
+http://apenioapp02:19080 /NksService/rest/access/trigger/consistence
