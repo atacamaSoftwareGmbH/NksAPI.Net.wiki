@@ -12,6 +12,7 @@
 ## Server
 - [Server und Versionen](server)
 - [Konfiguration Datenbank](Konfiguration Datenbank)
+- [Properties](Properties)
 
 ## Sonstiges
 - [Migration von SVN nach GIT](migration-svn-to-git)
