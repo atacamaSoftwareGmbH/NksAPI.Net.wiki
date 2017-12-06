@@ -1,0 +1,2 @@
+* nks.properties
++ content.properties
