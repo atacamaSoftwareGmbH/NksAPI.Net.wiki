@@ -48,6 +48,7 @@ Beispiel-Anfrage (Query-Test-Id: **ACC001**):
   ],
   "text": ""
 }
+```
 
 Beispiel Anfrage (Query-Test-Id: **ACC002**):
 
