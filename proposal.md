@@ -1,4 +1,5 @@
-http://[server]:[port]/NksService/rest/v2/search/proposal
+Standard Proposal:
+*http://[server]:[port]/NksService/rest/v2/search/proposal*
 
 
 Suche nach Interventionen mit dem Text "Verband" im Interventionen Ordner, Test **LE_002_00_00**
@@ -23,3 +24,6 @@ Suche nach Interventionen mit dem Text "Verband" im Interventionen Ordner, Test 
   "text": "Verband"
 }
 ```
+
+Migration des AHI-Proposals auf Version 2:
+*http://[server]:[port]/NksService/rest/v2/search/ahi*
