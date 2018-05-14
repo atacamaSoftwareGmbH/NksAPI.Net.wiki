@@ -5,6 +5,9 @@
 - [Wie erstelle ich ein neues Issue?](How to create issues)
 - [Wie suche nach Issues?](How to find issues)
 
+## REST Interface
+- [Schnittstelle](interface)
+- [Migration von V1 auf V2](migration)
 ## API's
 - [NKS-Service API](api)
 - [Wissensdatenbank Schmerz und Demenz](wsd)
