@@ -4,7 +4,7 @@ Migrationsübersicht (nur POST):
 http://[server]:[port]/NksService/rest
 
 
-| V1 | V2 | Semantic Change
+| V1 | V2 | Semantic Change |
 | -------- | -------- |-------- |
 
 | /search | v2/search/catalog   | yes |
