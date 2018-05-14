@@ -1,5 +1,9 @@
-http://te0001.corp.atacama.de:22080/NksService/rest/v2/access/...
+**Access via POST-Service (JSON-Based-Konfiguration)**
 
+Anfrage-URL:
+*http://[server]:[port]/NksService/rest/v2/access/element*
+
+Beispiel-Anfrage (Query-Test-Id: **ACC001**):
 ```
 {
   "template": {
