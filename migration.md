@@ -6,7 +6,6 @@ http://[server]:[port]/NksService/rest
 
 | V1 | V2 | Semantic Change |
 | -------- | -------- |-------- |
-
 | /search          | v2/search/catalog      | yes |
 | /probabilities   | /v2/inference/p        | no |
 | /contradictions  | /v2/inference/c        | no |
