@@ -12,6 +12,7 @@
   - [Proposal](proposal)
   - [Correlation](correlation)
   - [Katalog-Search](search)
+  - [Chain-Search](chain)
  - [Migration von V1 auf V2](migration)
 
 ## API's
