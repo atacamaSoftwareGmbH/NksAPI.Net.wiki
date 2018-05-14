@@ -1,4 +1,4 @@
-http://te0001.corp.atacama.de:22080/NksService/rest/v2/search/chain
+http://[server]:[port]/NksService/rest/v2/search/chain
 
 Suche nach Interventionen, die mit dem Wort "Demenz" verbunden sind. Das Wort Demenz wird global gesucht (thing), Testfall **LE_002_00_01**:
 
