@@ -85,7 +85,7 @@ Struktur-Set ist *WoundStructure *und Ausgabesprache ist *Latein*:
   ],
   "text": ""
 }
-´´´
+```
 Beispiel Anfrage (Query-Test-Id: **ACC003**),
 angefragt wird der Interventionen-Katalog von apenio (InterventionOrdner).
 Zielmenge sind Elemente (InterventionOrdner),
@@ -121,4 +121,4 @@ Struktur-Set ist *BehandlungPflege_* und Ausgabesprache ist *deutsch*, Wurzelele
   ],
   "text": ""
 }
-´´´
+```
