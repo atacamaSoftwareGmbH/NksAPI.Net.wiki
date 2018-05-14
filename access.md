@@ -89,8 +89,7 @@ Struktur-Set ist *WoundStructure *und Ausgabesprache ist *Latein*:
 Beispiel Anfrage (Query-Test-Id: **ACC003**),
 angefragt wird der Interventionen-Katalog von apenio (InterventionOrdner).
 Zielmenge sind Elemente (InterventionOrdner),
-Struktur-Set ist *BehandlungPflege_* und Ausgabesprache ist *deutsch*, Wurzelelemte ist
-*IF12*:
+Es soll zur Akutpflege und einem Expertenstandard angehören, ist *deutsch* gelabelt, Untergeordnet soll es dem Element Mobilisieren (IF
 
 ```
 {
@@ -105,7 +104,8 @@ Struktur-Set ist *BehandlungPflege_* und Ausgabesprache ist *deutsch*, Wurzelele
       "score": "0.0",
       "apenioStorno": false,
       "structures": [
-        "BehandlungPflege_"
+        "AkutPflege_",
+        "ExpertenstandardOrdner"
       ]
     }
   ],
@@ -113,7 +113,7 @@ Struktur-Set ist *BehandlungPflege_* und Ausgabesprache ist *deutsch*, Wurzelele
   "combinatedConcept": [
     {
       "listIndex": 0,
-      "cName": "IF12",
+      "cName": "IF760",
       "score": "0.0",
       "apenioStorno": false,
       "structures": []
@@ -121,4 +121,5 @@ Struktur-Set ist *BehandlungPflege_* und Ausgabesprache ist *deutsch*, Wurzelele
   ],
   "text": ""
 }
+
 ```
