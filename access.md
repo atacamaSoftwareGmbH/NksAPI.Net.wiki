@@ -3,8 +3,8 @@
 Anfrage-URL:
 *http://[server]:[port]/NksService/rest/v2/access/element*
 
-Beispiel Anfrage (Query-Test-Id: **ACC002**):
-Spezifiziert wurde der Körperorte-Katalog von apenio (KoerperStructure, KoerperOrdner).
+Beispiel Anfrage (Query-Test-Id: **ACC002**),
+angefragt wird der Körperorte-Katalog von apenio (KoerperStructure, KoerperOrdner).
 Zielmenge sind Elemente (Körperorte) und Ihre Struktur-Elemente (Structures, oder Ordner):
 
 
