@@ -15,4 +15,4 @@ http://[server]:[port]/NksService/rest
 | /quip            | /v2/search/correlation  | yes |
 | /proposal        | /v2/search/proposal     | yes |
 
-Die Syntax und Semantik der Schnittstelle ist in der [Schnittstelle](interface) beschrieben.
+Die Syntax und Semantik ist in der [Schnittstelle](interface) nachzulesen.
