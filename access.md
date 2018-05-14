@@ -42,3 +42,47 @@ Zielmenge sind Elemente (Körperorte) und Ihre Struktur-Elemente (Structures, od
 }
 ```
 
+
+Beispiel Anfrage (Query-Test-Id: **ACC002_01**),
+angefragt wird der Körperorte-Katalog von apenio (KoerperStructure, KoerperOrdner).
+Zielmenge sind Elemente (Körperorte) und Ihre Struktur-Elemente (Structures, oder Ordner),
+Struktur-Set ist *WoundStructure *und Ausgabesprache ist *Latein*:
+```
+{
+  "mode": 0,
+  "lang": "la",
+  "returnLang": "la",
+  "depth": 0,
+  "targetSet": [
+    {
+      "listIndex": 0,
+      "cName": "KoerperStructure",
+      "score": "0.0",
+      "apenioStorno": false,
+      "structures": [
+        "WoundStructure"
+      ]
+    },
+    {
+      "listIndex": 0,
+      "cName": "KoerperOrdner",
+      "score": "0.0",
+      "apenioStorno": false,
+      "structures": [
+        "WoundStructure"
+      ]
+    }
+  ],
+  "attributes": [],
+  "combinatedConcept": [
+    {
+      "listIndex": 0,
+      "cName": "KoerperStructure",
+      "score": "0.0",
+      "apenioStorno": false,
+      "structures": []
+    }
+  ],
+  "text": ""
+}
+´´´
