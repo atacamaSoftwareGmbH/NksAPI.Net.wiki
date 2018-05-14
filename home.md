@@ -6,9 +6,9 @@
 - [Wie suche nach Issues?](How to find issues)
 
 ## REST Interface
-## [Schnittstelle](interface)
-   ###[Access](access)
-## [Migration von V1 auf V2](migration)
+ -[Schnittstelle](interface)
+ -[Access](access)
+ -[Migration von V1 auf V2](migration)
 
 ## API's
 - [NKS-Service API](api)
