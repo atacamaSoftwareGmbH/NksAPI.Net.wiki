@@ -14,3 +14,5 @@ http://[server]:[port]/NksService/rest
 | /ahi             | /v2/search/ahi         | no |  
 | /quip            | /v2/search/correlation  | yes |
 | /proposal        | /v2/search/proposal     | yes |
+
+Die Syntax und Semantik der Schnittstelle ist in der [Schnittstelle](interface) beschrieben.
