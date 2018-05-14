@@ -8,6 +8,10 @@
 ## REST Interface
  - [Schnittstelle](interface)
   - [Access](access)
+  - [Link](link)
+  - [Proposal](proposal)
+  - [Correlation](correlation)
+  - [Katalog-Search](search)
  - [Migration von V1 auf V2](migration)
 
 ## API's
