@@ -7,7 +7,7 @@
 
 ## REST Interface
 - [Schnittstelle](interface)
-   --[Access](access)
+   *[Access](access)
 - [Migration von V1 auf V2](migration)
 
 ## API's
