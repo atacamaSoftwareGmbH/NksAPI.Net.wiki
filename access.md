@@ -48,3 +48,40 @@ Beispiel-Anfrage (Query-Test-Id: **ACC001**):
   ],
   "text": ""
 }
+
+Beispiel Anfrage (Query-Test-Id: **ACC002**):
+
+```
+{
+  "mode": 0,
+  "depth": 0,
+  "targetSet": [
+    {
+      "listIndex": 0,
+      "cName": "KoerperStructure",
+      "score": "0.0",
+      "apenioStorno": false,
+      "structures": []
+    },
+    {
+      "listIndex": 0,
+      "cName": "KoerperOrdner",
+      "score": "0.0",
+      "apenioStorno": false,
+      "structures": []
+    }
+  ],
+  "attributes": [],
+  "combinatedConcept": [
+    {
+      "listIndex": 0,
+      "cName": "KoerperStructure",
+      "score": "0.0",
+      "apenioStorno": false,
+      "structures": []
+    }
+  ],
+  "text": ""
+}
+
+
