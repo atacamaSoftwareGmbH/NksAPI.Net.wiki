@@ -3,7 +3,7 @@ Mit der NKS Version 1.8 erfolgt der Release des REST-Interface V2. Alle Services
 Migrationsübersicht (nur POST):
 http://[server]:[port]/NksService/rest
 
-```
+
 | V1 | V2 | Semantic Change
 | -------- | -------- |-------- |
 
@@ -15,4 +15,3 @@ http://[server]:[port]/NksService/rest
 | /ahi| /v2/search/ahi | no |  
 | /quip| v2/search/correlation   | yes |
 | /proposal| v2/search/proposal   | yes |
-```
