@@ -1,4 +1,4 @@
-http://te0001.corp.atacama.de:22080/NksService/rest/v2/search/catalog
+http://[server]:[port]/NksService/rest/v2/search/catalog
 
 Suche nach "ätherischen einreiben" im Interventionen-Ordner, Testfalls **LE_002_04_00**:
 
