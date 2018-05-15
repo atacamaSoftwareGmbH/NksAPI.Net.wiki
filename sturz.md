@@ -2,8 +2,8 @@ Die in diesem Abschnitt folgenden Beispiele sollen einen möglichen Workflow vor
 
 ```mermaid
 graph TD;
-Körperschwankungen--> UA246 (Schwindel);
-UA246 (Schwindel)-->Expertenstandard Sturz;
+Körperschwankungen--> UA246;
+UA246-->Expertenstandard Sturz;
 Expertenstandard Sturz--> Intervention 1;
 Expertenstandard Sturz--> Intervention 2;
 Expertenstandard Sturz--> Intervention 3;
