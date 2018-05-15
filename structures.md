@@ -1,17 +1,14 @@
-Die Spezifikation der Zielmenge (targetSet), aus der Elemente ausgewählt werden sollen, muss mindestens ein Attribut enthalten, den Namen der Zielmenge(cName). Dies könnte die Bezeichnung eines bestimmten Katalogs innerhalb einer Klassifikation sein (z.B. Interventionen), oder auch allgemein der Name einer Klassifikation, in der gesucht werden soll (z.B. ICD-10).
+Die Spezifikation der **Zielmenge (targetSet)**, aus der Elemente ausgewählt werden sollen, muss mindestens ein Attribut enthalten, den Namen der Zielmenge(cName). Dies könnte die Bezeichnung eines bestimmten Katalogs innerhalb einer Klassifikation sein (z.B. Interventionen), oder auch allgemein der Name einer Klassifikation, in der gesucht werden soll (z.B. ICD-10).
 
-Die Elemente structures innerhalb der targetSet definieren, welcher Struktur das gefragte/gesuchte Element entsprechen muss und welche Eigenschaften es haben soll. Mögliche Struktures können sein:
+Die Elemente structures innerhalb der targetSet definieren, welcher Struktur das gefragte/gesuchte Element entsprechen muss und welche Eigenschaften es haben soll. 
 
+Beispielhafte Aufzählung von Structures:
 
 | Name der Structure | Beschreibung|
 | :----------- | :------ |
 | AkutPflege_       | Element aus dem Akutpflegebereich   |
 | LangzeitPflege_       | Element aus dem Langzeitpflegebereich  |
-| PopPflege_       | Element auch in POP vorhanden oder mit POP verknüpft   |
-| RehaPflege_      | Element aus dem Rehabereich |
-| BehandlungPflege_       | Intervention, die einer Anordnung bedarf   |
-| GrundPflege_       | Interventionen, die keiner Anordnung bedarf   |
-| AllgemeinPflege_       | allgemeines Element der Pflege   |
+| ...      | ...   |
 | KomplexMaßnahme_       | Element ist Teil eines Komplexmaßnahmen-Protokolls (z.B. FRP)   |
 | WoundStructure       | Element hat die Eigenschaft eine Wundsokumentation zu anzustoßen, oder Teil einer Wunddokumentation zu sein (z.B. bestimmte Körperorte)   |
 
