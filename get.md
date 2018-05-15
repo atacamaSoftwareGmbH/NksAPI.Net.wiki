@@ -1,15 +1,14 @@
 **Auf die Katalogstruktur des NKS kann über eine GET Anfrage zugegriffen werden.**
 
 Kataloge des apenio NKS:
-
-
-| Katalog | Lemma | Service |
+http://[server]:[port]/NksService/rest/v2/get/[catalog]
+| catalog| Lemma | Beschreibung|
 | :----------- | :------: | ------------: |
-| interventions       | Cell 2   | Cell 3        | 
-| phaenomenons       | Cell 8   | Cell 9        |
-| shapes | Cell 2   | Cell 3        | 
-| causes| Cell 8   | Cell 9        |
-| bodylocations| Cell 2   | Cell 3        | 
-| appliances| Cell 8   | Cell 9        | 
+| interventions       | InterventionOrdner   |        | 
+| phaenomenons       | AssessmentOrdner   | Cell 9        |
+| shapes | PhaenomenOrdner   | Cell 3        | 
+| causes| UrsacheOrdner   | Cell 9        |
+| bodylocations| KoerperOrdner   | Cell 3        | 
+| appliances| HilfsmittelOrdner   | Cell 9        | 
 
 
