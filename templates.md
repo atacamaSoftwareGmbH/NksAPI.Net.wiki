@@ -4,9 +4,10 @@ Wird kein Template übergeben, so greift das System auf ein Default-Template zur
 
 Mögliche Elemente, die über ein Template definiert werden können:
 
-**superType:**
+
+* **superType:**
 Klasse des Elements oder Oberbegriff (je nach Art und Struktur des Katalogs, aus dem das Element stammt)
-**cat:**
+* **cat:**
 Katalog, aus dem das Ergebnis-Element stammt
 **listIndex:**
 Die Liste der Ergebnisse ist nach Relevanz sortiert. Zur leichteren Verarbeitung (z.B. Sortierung) ist der Platz in der Liste als Index genannt.
