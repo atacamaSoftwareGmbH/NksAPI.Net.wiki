@@ -1,8 +1,10 @@
 Die Spezifikation der **Zielmenge (targetSet)**, aus der Elemente ausgewählt werden sollen, muss mindestens ein Attribut enthalten, den Namen der Zielmenge(cName). Dies könnte die Bezeichnung eines bestimmten Katalogs innerhalb einer Klassifikation sein (z.B. Interventionen), oder auch allgemein der Name einer Klassifikation, in der gesucht werden soll (z.B. ICD-10).
 
-Die Elemente structures innerhalb der targetSet definieren, welcher Struktur das gefragte/gesuchte Element entsprechen muss und welche Eigenschaften es haben soll. 
+Die Elemente *structures* innerhalb eines targetSet definieren, welcher Struktur das gefragte/gesuchte Element entsprechen muss, welche Eigenschaften es haben soll. 
 
-Beispielhafte Aufzählung von Structures:
+Sie können jedem targetSet zugefügt werden, unabhängig davon, welcher Service aufgerufen wird. Die Auswertung der Eigenschaften geschieht den Algorithmen nachgelagert und funktioniert daher ähnlich einem Filter, der über die Ergebnismenge gelegt wird.
+
+**Beispielhafte Aufzählung von Structures:**
 
 | Name der Structure | Beschreibung|
 | :----------- | :------ |
@@ -12,7 +14,7 @@ Beispielhafte Aufzählung von Structures:
 | KomplexMaßnahme_       | Element ist Teil eines Komplexmaßnahmen-Protokolls (z.B. FRP)   |
 | WoundStructure       | Element hat die Eigenschaft eine Wundsokumentation zu anzustoßen, oder Teil einer Wunddokumentation zu sein (z.B. bestimmte Körperorte)   |
 
-Beispiel: Die gesuchte Ursache soll die Egenschaften Akutpflege und Expertenstandard Sturzprophylaxe haben (**AS_001_04_01**).
+**Beispiel:** Die gesuchte Ursache soll die Egenschaften Akutpflege und Expertenstandard Sturzprophylaxe haben (**AS_001_04_01**).
 ```
 {
   "mode": 0,
