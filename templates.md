@@ -4,6 +4,8 @@ Wird kein Template übergeben, so greift das System auf ein Default-Template zur
 
 Beispiele für Templates in Java und C# finden sich auch unter https://github.com/atacamaSoftwareGmbH.
 
+Beispiel eines Templates in einer komplexen Abfrage: 
+
 ```
 {
   "template": {
@@ -14,17 +16,9 @@ Beispiele für Templates in Java und C# finden sich auch unter https://github.co
     "cName": "template",
     "uri": "template",
     "label": "",
-    "multiLabel": [
-      ""
-    ],
-    "labelMap": {
-      "de": ""
-    },
     "score": "",
     "signature": "",
-    "parentSignature": "",
-    "apenioStorno": false,
-    "targetsOfShape": []
+    "parentSignature": ""
   },
   "mode": 0,
   "depth": 35,
