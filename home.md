@@ -14,7 +14,7 @@
   - [Correlation](correlation)
   - [Katalog-Search](search)
   - [Chain-Search](chain)
-  - [Filter und Sprache](structures)
+  - [Strukturelemente als Filter](structures)
   - [Definition von Rückgabe-Objekten mit Templates](templates)
  - [Migration von V1 auf V2](migration)
 
