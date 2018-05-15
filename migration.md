@@ -15,4 +15,49 @@ http://[server]:[port]/NksService/rest
 | /quip            | /v2/search/correlation  | yes |
 | /proposal        | /v2/search/proposal     | yes |
 
-Die Syntax und Semantik ist in der [Schnittstelle](interface) nachzulesen.
+
+**Migration des Service QuiP (Quick-Planning) **
+
+Beispiel **LE_002_05_00** ruft Interventionen auf, die mit dem Begriff "beraten" zusammenhängen. **mode = 0** entspricht der direkten Umleitung auf den /quip Service der
+Version 1. (Das Template hier enthält das Feld: **targetsOfShape**, die von der Applikation apenio verwendet wird).
+
+```
+{
+  "template": {
+    "listIndex": 0,
+    "superType": "",
+    "cat": "",
+    "dom": "",
+    "cName": "template",
+    "uri": "template",
+    "label": "",
+    "multiLabel": [
+      ""
+    ],
+    "labelMap": {
+      "de": ""
+    },
+    "score": "",
+    "signature": "",
+    "parentSignature": "",
+    "apenioStorno": false,
+    "targetsOfShape": []
+  },
+  "mode": 0,
+  "depth": 35,
+  "targetSet": [
+    {
+      "listIndex": 0,
+      "cName": "InterventionOrdner",
+      "score": "0.0",
+      "apenioStorno": false,
+      "structures": []
+    }
+  ],
+  "attributes": [],
+  "combinatedConcept": [],
+  "text": "beraten"
+}
+
+```
+
