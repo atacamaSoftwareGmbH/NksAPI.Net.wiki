@@ -2,7 +2,7 @@
 
 Kataloge des apenio NKS:
 
-```
+
 | Katalog | Lemma | Service |
 | :----------- | :------: | ------------: |
 | interventions       | Cell 2   | Cell 3        | 
@@ -11,5 +11,5 @@ Kataloge des apenio NKS:
 | causes| Cell 8   | Cell 9        |
 | bodylocations| Cell 2   | Cell 3        | 
 | appliances| Cell 8   | Cell 9        | 
-```
+
 
