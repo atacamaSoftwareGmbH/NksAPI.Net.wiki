@@ -3,9 +3,9 @@ Die in diesem Abschnitt folgenden Beispiele sollen einen möglichen Workflow vor
 ```mermaid
 graph TD;
 Körperschwankungen--> UA246;
-UA246-->Expertenstandard Sturz;
-Expertenstandard Sturz--> Intervention 1;
-Expertenstandard Sturz--> Intervention 2;
-Expertenstandard Sturz--> Intervention 3;
+UA246-->ESStu;
+ESStu--> IA1;
+ESStu--> IA2;
+ESStu--> IA3;
 ```
     
