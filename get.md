@@ -2,6 +2,7 @@
 
 Kataloge des apenio NKS:
 http://[server]:[port]/NksService/rest/v2/get/[catalog]
+
 | catalog| Lemma | Beschreibung|
 | :-----------  | :------: | ------------: |
 | interventions | InterventionOrdner   |  pflegerische Intervention | 
