@@ -1,3 +1,7 @@
+**Dieser Abschnitt beschreibt die Migration der Servicestruktur bis NKS Version 1.7.x auf die Version NKS 1.8 (Service Version 2)**
+
+Eine ausführliche Dokumentation ist auf [home] zu finden.
+
 Mit der NKS Version 1.8 erfolgt der Release des REST-Interface V2. Alle Services, die über die Schnittstelle bin Version 1.7.6 genutzt wurden, werden weiterhin unterstützt. Sie sind jedoch ebenfalls in der Version 2 (V2) vorhanden. Es wird empfohlen, V2 zu nutzen.
 
 Migrationsübersicht (nur POST):
