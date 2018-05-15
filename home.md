@@ -1,10 +1,5 @@
 # NKS Wiki
 
-## Workflow GitLab
-- [Wer oder Was ist der *Head of milestone*?](Head of milestone)
-- [Wie erstelle ich ein neues Issue?](How to create issues)
-- [Wie suche nach Issues?](How to find issues)
-
 ## REST Interface
  - [Schnittstelle](interface)
   - [Get-Tree](get)
@@ -30,5 +25,7 @@
 - [Konfiguration Datenbank](Konfiguration Datenbank)
 - [Properties](Properties)
 
-## Sonstiges
-- [Migration von SVN nach GIT](migration-svn-to-git)
+## Workflow GitLab
+- [Wer oder Was ist der *Head of milestone*?](Head of milestone)
+- [Wie erstelle ich ein neues Issue?](How to create issues)
+- [Wie suche nach Issues?](How to find issues)
