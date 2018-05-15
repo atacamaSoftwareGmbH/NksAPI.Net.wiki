@@ -1,0 +1,1 @@
+**Auf die Katalogstruktur des NKS kann über eine GET Anfrage zugegriffen werden.**
