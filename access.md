@@ -1,6 +1,9 @@
 **Access via GET-Service (Default-Konfiguration)**
 
-Katalog-Query:
+Auf die Kataloge kann via definierter Abfragen (Access) zugegriffen werden, oder auch
+über einen schneller Default-Zugriff über einen GET-Service. Dieser ist in [Get-Tree](get)
+näher beschrieben.
+
 
 http://[server]:[port]/NksService/rest/v2/get/[cat]
 
