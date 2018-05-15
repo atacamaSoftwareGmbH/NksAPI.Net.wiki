@@ -7,6 +7,7 @@
 
 ## REST Interface
  - [Schnittstelle](interface)
+  - [Get-Tree](get)
   - [Access](access)
   - [Link](link)
   - [Proposal](proposal)
