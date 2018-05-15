@@ -4,33 +4,33 @@ Wird kein Template übergeben, so greift das System auf ein Default-Template zur
 
 Mögliche Elemente, die über ein Template definiert werden können:
 
-superType:
+**superType:**
 Klasse des Elements oder Oberbegriff (je nach Art und Struktur des Katalogs, aus dem das Element stammt)
-cat:
+**cat:**
 Katalog, aus dem das Ergebnis-Element stammt
-listIndex:
+**listIndex:**
 Die Liste der Ergebnisse ist nach Relevanz sortiert. Zur leichteren Verarbeitung (z.B. Sortierung) ist der Platz in der Liste als Index genannt.
-cName:
+**cName:**
 Name des Konzept, ID oder Code (je nach Katalog)
-label:
+**label:**
 Führendes Label des Elements (Spezifiziert nach der angefragten Sprache)
-evidence:
+**evidence:**
 Führender Grund der Relevanz des Objekts für diese Anfrage (z.B. Textsuche oder Kontext)
-score:
+**score:**
 Interner Wert der jeweils führenden Evidence
-signature:
+**signature:**
 Ordnung des Elements im Kontext seines Katalogs (wenn vorhanden)
-parentSignature:
+**parentSignature:**
 Ordnung des Eltern-Elements (wenn vorhanden)
-multiLabel:
+**multiLabel:**
 Alle verfügbaren Labels, die zu diesem Element gefunden wurden
-labelMap:
+**labelMap:**
 Alle verfügbaren Sprachen, für die ein Label vorhanden ist
-structures:
+**structures:**
 Struktur des Elements, Zieleigenschaften
-dataRelations:
+**dataRelations:**
 Terminale Daten, die das Element enthält (z.B. Pflegeminuten)
-objectRelations:
+**objectRelations:**
 Unmittelbare Relationen des Elements auf andere Elemente des NKS
 
 
