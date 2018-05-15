@@ -8,8 +8,7 @@ Die Elemente structures innerhalb der targetSet definieren, welcher Struktur das
 | AkutPflege_       | Element aus dem Akutpflegebereich   |
 | LangzeitPflege_       | Element aus dem Langzeitpflegebereich  |
 | PopPflege_       | Element auch in POP vorhanden oder mit POP verknüpft   |
-| RehaPflege_      | Element aus dem Rehabereich
-   |
+| RehaPflege_      | Element aus dem Rehabereich |
 | BehandlungPflege_       | Intervention, die einer Anordnung bedarf   |
 | GrundPflege_       | Interventionen, die keiner Anordnung bedarf   |
 | AllgemeinPflege_       | allgemeines Element der Pflege   |
