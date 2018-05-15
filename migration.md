@@ -1,6 +1,6 @@
 **Dieser Abschnitt beschreibt die Migration der Servicestruktur bis NKS Version 1.7.x auf die Version NKS 1.8 (Service Version 2)**
 
-Eine ausführliche Dokumentation der Services befinden sich in diesem Wiki [home](home) zu finden.
+Eine ausführliche Dokumentation der Services befinden sich in diesem Wiki [home](home).
 
 Mit der NKS Version 1.8 erfolgt der Release des REST-Interface V2. Alle Services, die über die Schnittstelle bin Version 1.7.6 genutzt wurden, werden weiterhin unterstützt. Sie sind jedoch ebenfalls in der Version 2 (V2) vorhanden. Es wird empfohlen, V2 zu nutzen.
 
@@ -23,7 +23,10 @@ http://[server]:[port]/NksService/rest
 **Migration des Service QuiP (Quick-Planning)**
 
 Beispiel **LE_002_05_00** ruft Interventionen auf, die mit dem Begriff "beraten" zusammenhängen. **mode = 0** entspricht der direkten Umleitung auf den /quip Service der
-Version 1. (Das Template hier enthält das Feld: **targetsOfShape**, die von der Applikation apenio verwendet wird).
+Version 1.
+
+Das Template in dieser Abfrage enthält das Feld: **targetsOfShape**, die von der Applikation apenio verwendet wird. Mit der V2 werden alle Rückgabe-Objekte über ein
+Template beschrieben.
 
 ```
 {
