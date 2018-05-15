@@ -2,6 +2,38 @@ Jedes Element im NKS bildet einen Knotenpunkt in einem semantischen Netz. Ausgeh
 
 Wird kein Template übergeben, so greift das System auf ein Default-Template zurück. Dieses ist variabel und kann sich über die Versionen hinweg entwickeln. Daher ist die Verwendung eines spezifischen Templates zu empfehlen. 
 
+Mögliche Elemente, die über ein Template definiert werden können:
+
+superType:
+Klasse des Elements oder Oberbegriff (je nach Art und Struktur des Katalogs, aus dem das Element stammt)
+cat:
+Katalog, aus dem das Ergebnis-Element stammt
+listIndex:
+Die Liste der Ergebnisse ist nach Relevanz sortiert. Zur leichteren Verarbeitung (z.B. Sortierung) ist der Platz in der Liste als Index genannt.
+cName:
+Name des Konzept, ID oder Code (je nach Katalog)
+label:
+Führendes Label des Elements (Spezifiziert nach der angefragten Sprache)
+evidence:
+Führender Grund der Relevanz des Objekts für diese Anfrage (z.B. Textsuche oder Kontext)
+score:
+Interner Wert der jeweils führenden Evidence
+signature:
+Ordnung des Elements im Kontext seines Katalogs (wenn vorhanden)
+parentSignature:
+Ordnung des Eltern-Elements (wenn vorhanden)
+multiLabel:
+Alle verfügbaren Labels, die zu diesem Element gefunden wurden
+labelMap:
+Alle verfügbaren Sprachen, für die ein Label vorhanden ist
+structures:
+Struktur des Elements, Zieleigenschaften
+dataRelations:
+Terminale Daten, die das Element enthält (z.B. Pflegeminuten)
+objectRelations:
+Unmittelbare Relationen des Elements auf andere Elemente des NKS
+
+
 Beispiele für Templates in Java und C# finden sich auch unter https://github.com/atacamaSoftwareGmbH.
 
 Beispiel eines Templates in einer komplexen Abfrage: 
