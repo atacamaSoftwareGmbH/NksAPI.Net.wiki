@@ -1,17 +1,7 @@
 **Access via GET-Service (Default-Konfiguration)**
 
 Auf die Kataloge kann via definierter Abfragen (Access) zugegriffen werden, oder auch
-über einen schneller Default-Zugriff über einen GET-Service. Dieser ist in [Get-Tree](get)
-näher beschrieben.
-
-
-http://[server]:[port]/NksService/rest/v2/get/[cat]
-
-Beispiel Anfrage (Query-Test-Id: **ACC000**), Interventionen-Katalog:
-http://te0001.corp.atacama.de:22080/NksService/rest/v2/get/interventions
-
-Beispiel Anfrage (Query-Test-Id: **ACC000**), Interventionen-Katalog, Element *IA123*:
-http://te0001.corp.atacama.de:22080/NksService/rest/v2/get/interventions/IA123
+über einen schneller Default-Zugriff über einen GET-Service. Dieser ist im Kapitel [Get-Tree](get) näher beschrieben.
 
 **Access via POST-Service (JSON-Based-Konfiguration)**
 
