@@ -26,7 +26,12 @@
 - [Properties](Properties)
 
 ## Informationen zum Inhalt
--[Pflegefachsprache apenio &reg;](apenio &reg;)
+- [Pflegefachsprache apenio](apenio &reg;)
+ -[Phänomene](Phänomene)
+ -[Interventionen](Interventionen)
+ -[Körperorte](Körperorte)
+ -[Ursachen](Ursachen)
+ -[Hilfsmittel](Hilfsmittel)
 
 
 ## Workflow GitLab
