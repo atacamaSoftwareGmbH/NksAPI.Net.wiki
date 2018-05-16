@@ -29,4 +29,30 @@ Diese Phänomene beschreiben den gegenwärtigen Grad von Gesundheitsproblemen, i
 Den Typen Zustand und Fähigkeit sind Beurteilungsskalen und Ausprägungsgrade zugeordnet.
 Risikophänome werden durch eine binäre Skalierung  (vorhanden / nicht vorhanden)  spezifiziert. Bei allen Fähigkeits- und Zustandsphänomenen wird der Grad der Beeinträchtigung durch eine Skalierung (keine bis schwerste Beeinträchtigung) markiert.
 
-
+Standard-Objekt einer Ausprägung (**Beispiel PC1234**):
+```
+{
+  "warnings": [],
+  "folders": [
+    {
+      "type": "entity",
+      "listIndex": 0,
+      "superType": "PA282",
+      "cat": "PhaenomenOrdner",
+      "dom": "http://www.apenio.atacama.de/ta#",
+      "cName": "PC1234",
+      "uri": "http://www.apenio.atacama.de/ta#PC1234",
+      "label": "Wenige kleine Hämatome entlang der Naht",
+      "multiLabel": [
+        "Wenige kleine Hämatome entlang der Naht"
+      ],
+      "score": "0.0",
+      "noxGrade": "-2",
+      "signature": "P6.9.2.3",
+      "parentSignature": "P6.9.2",
+      "apenioStorno": false,
+      "objectRelation": {}
+    }
+  ]
+}
+```
