@@ -10,4 +10,10 @@ Die apenio besteht aus den Klassen:
 
 Innerhalb der genannten Klassen ist das Ordnungsprinzip entweder hierarchisch oder nebengeordnet. Zentraler Ausgangspunkt der Klassifikation ist das Pflegephänomen, welches in Anlehnung an ICNP definiert wird als ein für die pflegerische Praxis relevanter Aspekt der Gesundheit.
 
+Folgende Abbildung verdeutlicht die Struktur dieser Inhalte, auf die mittels des NKS-REST-Interface zugegriffen werden kann: 
+
 ![Katalog](/uploads/9418b6fd40887164571ba44181f5d2d5/Katalog.PNG)
+
+Jedes Element ist neben seinem Platz in der Kataloghierachie in einem semantischen Netz eingebunden und wird über einen eindeutigen Konzeptnamen identifiziert. Die Klasse, der ein Element zugeordnet ist heißt auch Kategorie, Katalog oder im Kontext einer Abfrage auch Target-Set (Zielmenge).
+
+Werden vom apenio NKS andere Klassifikationen oder Terminologien eingebunden, so werden diese auf die gleiche Weise adressiert, wie die Referenz **apenio**.
