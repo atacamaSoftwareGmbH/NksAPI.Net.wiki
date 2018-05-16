@@ -1,1 +1,1 @@
-Zur apenio&circledR; im Allgemeinen &#174;
+Zur apenio &circledR; im Allgemeinen &#174;
