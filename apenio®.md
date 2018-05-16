@@ -1,1 +1,1 @@
-Zur apenio® im Allgemeinen
+Zur apenio® im Allgemeinen &#174;
