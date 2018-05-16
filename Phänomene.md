@@ -29,6 +29,199 @@ Diese Phänomene beschreiben den gegenwärtigen Grad von Gesundheitsproblemen, i
 Den Typen Zustand und Fähigkeit sind Beurteilungsskalen und Ausprägungsgrade zugeordnet.
 Risikophänome werden durch eine binäre Skalierung  (vorhanden / nicht vorhanden)  spezifiziert. Bei allen Fähigkeits- und Zustandsphänomenen wird der Grad der Beeinträchtigung durch eine Skalierung (keine bis schwerste Beeinträchtigung) markiert.
 
+Phänomen-Objekt (Beipiel PA100):
+
+```
+{
+  "warnings": [],
+  "folders": [
+    {
+      "type": "entity",
+      "listIndex": 1,
+      "superType": "AssessmentOrdner",
+      "cat": "AssessmentOrdner",
+      "dom": "http://www.apenio.atacama.de/ta#",
+      "cName": "PA100",
+      "uri": "http://www.apenio.atacama.de/ta#PA100",
+      "label": "Übelkeit",
+      "multiLabel": [
+        "Übelkeit"
+      ],
+      "labelMap": {
+        "de": "Übelkeit",
+        "DEP_EN": "",
+        "DEP_FR": ""
+      },
+      "word": {},
+      "score": "0.0",
+      "noxGrade": "0",
+      "signature": "P3.12",
+      "parentSignature": "AssessmentOrdner",
+      "apenioStorno": false,
+      "objectRelation": {
+        "Geringe Beeinträchtigung": [
+          "PC2119",
+          "PC315",
+          "PC3481",
+          "PC321"
+        ],
+        "hasShape": [
+          "PC315",
+          "PC327",
+          "PC3483",
+          "PC3482",
+          "PC322",
+          "PC3481",
+          "PC2119",
+          "PC2118",
+          "PC3529",
+          "PC321",
+          "PC3530",
+          "PC2121",
+          "PC2120",
+          "PC2589",
+          "PC4289",
+          "PC2114"
+        ],
+        "Schwere Beeinträchtigung": [
+          "PC327",
+          "PC3483",
+          "PC322",
+          "PC2121"
+        ],
+        "Mäßige Beeinträchtigung": [
+          "PC2118",
+          "PC3482",
+          "PC2120",
+          "PC2114"
+        ],
+        "Schwerste Beeinträchtigung": [
+          "PC3529",
+          "PC3530"
+        ],
+        "Keine Beeinträchtigung": [
+          "PC2589",
+          "PC4289"
+        ]
+      },
+      "shapes": {
+        "0": [
+          "PC2589",
+          "PC4289"
+        ],
+        "1": [
+          "PC2119",
+          "PC315",
+          "PC3481",
+          "PC321"
+        ],
+        "2": [
+          "PC2118",
+          "PC3482",
+          "PC2120",
+          "PC2114"
+        ],
+        "3": [
+          "PC327",
+          "PC3483",
+          "PC322",
+          "PC2121"
+        ],
+        "4": [
+          "PC3529",
+          "PC3530"
+        ]
+      },
+      "shapeLabel": [
+        "Keine Beeinträchtigung",
+        "Geringe Beeinträchtigung",
+        "Mäßige Beeinträchtigung",
+        "Schwere Beeinträchtigung",
+        "Schwerste Beeinträchtigung"
+      ],
+      "dataRelation": {
+        "apeniophenomenonscat.createdBy": [
+          "atacama"
+        ],
+        "apeniophenomenonscat.version": [
+          "1"
+        ],
+        "apeniophenomenonscat.updatedBy": [
+          "atacama"
+        ],
+        "apeniophenomenonscat.storno": [
+          "0"
+        ],
+        "apeniophenomenonscat.apeniobackup": [
+          "0"
+        ],
+        "apeniophenomenonscat.scalamaximum": [
+          "4"
+        ],
+        "apeniophenomenonscat.basic": [
+          "1"
+        ],
+        "apeniophenomenonscat.createdTime": [
+          "2009-07-31 00:00:00.0"
+        ],
+        "apeniophenomenonscat.updatedTime": [
+          "2010-02-05 14:08:08.023"
+        ],
+        "apeniophenomenonscat.scalavalue": [
+          "0"
+        ]
+      },
+      "entries": [],
+      "relatedEntries": [],
+      "interceptedEntries": {},
+      "folders": [],
+      "warnings": [],
+      "abstracts": [],
+      "titles": [],
+      "fields": [],
+      "cores": [
+        "Übelkeit_"
+      ],
+      "targetsOfShape": [],
+      "specialOfShape": [],
+      "structures": [
+        "Zustand_",
+        "PopPflege_",
+        "SIS3Krankheitsbezug_",
+        "C4cPflege_",
+        "LangzeitPflege_",
+        "RehaPflege_",
+        "VeraltetetKonzept",
+        "AkutPflege_"
+      ],
+      "texts": [],
+      "synWords": []
+    }
+  ],
+  "requestFormat": "XML",
+  "template": {
+    "listIndex": 0,
+    "superType": "",
+    "cat": "",
+    "dom": "",
+    "cName": "template",
+    "uri": "template",
+    "label": "",
+    "multiLabel": [
+      ""
+    ],
+    "labelMap": {
+      "de": ""
+    },
+    "score": "",
+    "signature": "",
+    "parentSignature": "",
+    "apenioStorno": false
+  }
+}
+```
+
+
 Standard-Objekt einer Ausprägung (**Beispiel PC1234**):
 ```
 {
