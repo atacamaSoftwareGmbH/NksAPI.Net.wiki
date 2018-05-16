@@ -4,7 +4,7 @@ Entwickelt wurde apenio im Rahmen des Projektes „Pflegeprozess – Standardisi
 
 **Aufbau von apenio**
 
-Die **apenio ** Pflegeklassifikation besteht aus den Klassen 
+Die **apenio** Pflegeklassifikation besteht aus den Klassen 
 
 *  Pflegephänomenen
 *  Ausprägungen
