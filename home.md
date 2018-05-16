@@ -26,7 +26,7 @@
 - [Properties](Properties)
 
 ## Informationen zum Inhalt
--[Pflegefachsprache apenio&reg;]
+-[Pflegefachsprache apenio &reg;](apenio &reg;)
 
 
 ## Workflow GitLab
