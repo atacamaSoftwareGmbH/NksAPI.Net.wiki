@@ -2,7 +2,7 @@
   
 Entwickelt wurde apenio im Rahmen des Projektes „Pflegeprozess – Standardisierung und Qualität in der Pflege“, das von 2000 bis 2002 vom Bundesministerium für Forschung und Bildung finanziert und vom damaligen Institut für Betriebstechnik und angewandte Arbeitswissenschaften (BIBA) sowie dem Institut für angewandte Pflegeforschung (iap) durchgeführt wurde.
 
-**Aufbau von apenio**
+#Aufbau von apenio#
 
 Die **apenio** Pflegeklassifikation besteht aus den Klassen 
 
