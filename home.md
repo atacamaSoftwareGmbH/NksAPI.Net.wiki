@@ -27,11 +27,11 @@
 
 ## Informationen zum Inhalt
 - [Pflegefachsprache apenio](apenio &reg;)
- -[Phänomene](Phänomene)
- -[Interventionen](Interventionen)
- -[Körperorte](Körperorte)
- -[Ursachen](Ursachen)
- -[Hilfsmittel](Hilfsmittel)
+ - [Phänomene](Phänomene)
+ - [Interventionen](Interventionen)
+ - [Körperorte](Körperorte)
+ - [Ursachen](Ursachen)
+ - [Hilfsmittel](Hilfsmittel)
 
 
 ## Workflow GitLab
