@@ -66,7 +66,7 @@ CAT_000_00_04 Suche im Katalog [Interventionen](interventions) nach Elementen mi
 ```
 
 CAT_000_04_01 Suche im Katalog [Körperorte](bodylocations) nach dem Begriff "Eierstock". Das Attribute MännlichGeschlecht_ führt dazu, dass die Ergebnisliste leer ist. Wird das
-Attribut entfernt oder durch WeiblichGeschlecht_ ersetzt, so wird ein Ergebnis zurückgegeben.
+Attribut entfernt oder durch WeiblichGeschlecht_ ersetzt, so wird ein Ergebnis zurückgegeben. Mehr zum Einsatz von Attributen ist im Artikel [Attribute](attributes) zu finden.
 
 ```
 {
