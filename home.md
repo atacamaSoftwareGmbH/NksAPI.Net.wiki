@@ -12,11 +12,11 @@
   - [Strukturelemente als Filter](structures)
   - [Definition von Rückgabe-Objekten mit Templates](templates)
  - [Kommunikationsojekte](migration)
-
- - [Migration von V1 auf V2](migration)
   - [Anfrage (Query)](Query)
   - [Antwort (Response)](Query)
   - [Objekte PKMS-Modul](PKMS-Objects)
+ - [Migration von V1 auf V2](migration)
+
 ## Workflow Examples
  - [Expertendstandard Sturzprophylaxe](sturz)
 
