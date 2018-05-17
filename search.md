@@ -10,14 +10,15 @@ http://[server]:[port]/NksService/rest/v2/search/catalog
 * mode = 0	*DEFAULT* Abgestufte semantische Suche 
 * mode = 1	*FIELD* (Nur) Volltextsuche auf alle Label
 * mode = 2	*PREFIX* Suche nach genauen Treffern am Anfang des Label
-* mode = 3	*REGEX* Suchtext wird als regulärer Ausdruck ausgewertet (Match) 
+* mode = 3	*INFIX OR* Suchtext or
+* mode = 4	*WILDCARD* Leerzeichen werden als Wildcard interpretiert
 
 **Mögliche TargetSet:**
 
 
 **Beispiele:**
 
-CAT_000_01 Suche im Katalog [Interventionen](interventions) 
+CAT_000_01 Suche im Katalog [Interventionen](interventions) nach Elementen mit dem Suchtext "Varba". Suchmodus ist default.
 
 ```
 {
@@ -40,18 +41,15 @@ CAT_000_01 Suche im Katalog [Interventionen](interventions)
 }
 ```
 
-
-
-
-Suche nach "ätherischen einreiben" im Interventionen-Ordner, Testfalls **LE_002_04_00**:
+CAT_000_04 Suche im Katalog [Interventionen](interventions) nach Elementen mit dem Suchtext "Mob n pl". Suchmodus ist 4. Es wird nach genauen Treffern gesucht, Anfang, Ende und Leerzeichen werden als Wildcard interpretiert. Erwartetes Ergebnis ist
+"IA3020 (Mobilisation nach Plan durchführen)".
 
 ```
 {
-  "textContext": "thing",
-  "mode": 0,
+  "mode": 4,
   "lang": "de",
   "returnLang": "de",
-  "depth": 30,
+  "depth": 100,
   "targetSet": [
     {
       "listIndex": 0,
@@ -63,6 +61,7 @@ Suche nach "ätherischen einreiben" im Interventionen-Ordner, Testfalls **LE_002
   ],
   "attributes": [],
   "combinatedConcept": [],
-  "text": "ätherischen einreiben"
+  "text": "Mob n pl"
 }
 ```
+
