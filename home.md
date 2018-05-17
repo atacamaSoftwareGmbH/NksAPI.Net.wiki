@@ -1,6 +1,6 @@
-# NKS Wiki
+# Schnittstellenbeschreibung
 
-## REST Interface
+## REST Services
  - [Schnittstelle](interface)
   - [Get-Tree](get)
   - [Access](access)
