@@ -17,7 +17,7 @@ http://[server]:[port]/NksService/rest/v2/search/catalog
 
 **Beispiele:**
 
-CAT_000_01 (Suche im Katalog Interventionen)
+CAT_000_01 Suche im Katalog [Interventionen](interventions) 
 
 ```
 {
