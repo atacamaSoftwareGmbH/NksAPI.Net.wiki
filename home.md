@@ -18,7 +18,7 @@
   - [Attribute](attributes)
   - [Konzepte](combinatedConcepts)
 
- - [Kataloge (TargetSet)](TargetSet)
+ - [Kataloge, Zielmengen (TargetSet)](TargetSet)
   - [Interventionen](interventions)
  - [Migration von V1 auf V2](migration)
  
