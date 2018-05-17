@@ -6,7 +6,7 @@ http://[server]:[port]/NksService/rest/v2/get/[cat]
 ```
 
 
-Auf der 2. Ebene können [Kataloge (TargetSet)] spezifiziert werden.
+Auf der 2. Ebene können [Kataloge (TargetSet)](TargetSet) spezifiziert werden.
 ```
 http://[server]:[port]/NksService/rest/v2/get/[catalog]
 ```
