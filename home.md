@@ -1,7 +1,7 @@
 # Schnittstellenbeschreibung
 
-## REST Services
- - [Schnittstelle](interface)
+## REST Services (Version 2)
+ - [Überblick](interface)
   - [Get-Tree](get)
   - [Access](access)
   - [Link](link)
