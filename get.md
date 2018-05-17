@@ -8,12 +8,12 @@ http://[server]:[port]/NksService/rest/v2/get/[catalog]
 
 | catalog| Lemma | Beschreibung|
 | :-----------  | :------ | ------------: |
-| interventions | InterventionOrdner   |  pflegerische Intervention | 
-| phaenomenons  | AssessmentOrdner   | Cell 9        |
-| shapes        | PhaenomenOrdner   | Cell 3        | 
-| causes        | UrsacheOrdner   | Cell 9        |
-| bodylocations | KoerperOrdner   | Cell 3        | 
-| appliances    | HilfsmittelOrdner   | Cell 9        | 
+| interventions | InterventionOrdner   |  [Interventionen](Interventionen) | 
+| phaenomenons  | AssessmentOrdner   | [Phänomene](Phänomene)        |
+| shapes        | PhaenomenOrdner   | Ausprägungen der Phänomene        | 
+| causes        | UrsacheOrdner   | [Ursachen](Ursachen)        |
+| bodylocations | KoerperOrdner   | [Körperorte](Körperorte)        | 
+| appliances    | HilfsmittelOrdner   | Hilfsmittel](Hilfsmittel)        | 
 
 
 Beispiel Anfrage (Query-Test-Id: **ACC000_00**), Interventionen-Katalog:
