@@ -18,7 +18,7 @@ http://[server]:[port]/NksService/rest/v2/search/catalog
 
 **Beispiele:**
 
-CAT_000_01 Suche im Katalog [Interventionen](interventions) nach Elementen mit dem Suchtext "Varba". Suchmodus ist default.
+CAT_000_00_00 Suche im Katalog [Interventionen](interventions) nach Elementen mit dem Suchtext "Varba". Suchmodus ist default.
 
 ```
 {
@@ -41,7 +41,7 @@ CAT_000_01 Suche im Katalog [Interventionen](interventions) nach Elementen mit d
 }
 ```
 
-CAT_000_04 Suche im Katalog [Interventionen](interventions) nach Elementen mit dem Suchtext "Mob n pl". Suchmodus ist 4. Es wird nach genauen Treffern gesucht, Anfang, Ende und Leerzeichen werden als Wildcard interpretiert. Erwartetes Ergebnis ist
+CAT_000_00_04 Suche im Katalog [Interventionen](interventions) nach Elementen mit dem Suchtext "Mob n pl". Suchmodus ist 4. Es wird nach genauen Treffern gesucht, Anfang, Ende und Leerzeichen werden als Wildcard interpretiert. Erwartetes Ergebnis ist
 "IA3020 (Mobilisation nach Plan durchführen)".
 
 ```
@@ -62,6 +62,35 @@ CAT_000_04 Suche im Katalog [Interventionen](interventions) nach Elementen mit d
   "attributes": [],
   "combinatedConcept": [],
   "text": "Mob n pl"
+}
+```
+
+CAT_000_04_01 Suche im Katalog [Körperorte](bodylocations) nach dem Begriff "Eierstock". Das Attribute MännlichGeschlecht_ führt dazu, dass die Ergebnisliste leer ist. Wird das
+Attribut entfernt oder durch WeiblichGeschlecht_ ersetzt, so wird ein Ergebnis zurückgegeben.
+
+```
+{
+  "mode": 0,
+  "depth": 30,
+  "targetSet": [
+    {
+      "listIndex": 0,
+      "cName": "KoerperOrdner",
+      "score": "0.0",
+      "apenioStorno": false,
+      "structures": []
+    }
+  ],
+  "attributes": [
+    {
+      "listIndex": 0,
+      "cName": "MännlichGeschlecht_",
+      "score": "0.0",
+      "apenioStorno": false
+    }
+  ],
+  "combinatedConcept": [],
+  "text": "Eierstock"
 }
 ```
 
