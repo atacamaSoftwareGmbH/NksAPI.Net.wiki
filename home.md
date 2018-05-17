@@ -11,7 +11,7 @@
   - [Chain-Search](chain)
   - [Strukturelemente als Filter](structures)
   - [Definition von Rückgabe-Objekten mit Templates](templates)
- - [Kommunikationsojekte](migration)
+ - [Kommunikationsojekte](Objects)
   - [Anfrage (Query)](Query)
   - [Antwort (Response)](Query)
   - [Objekte PKMS-Modul](PKMS-Objects)
