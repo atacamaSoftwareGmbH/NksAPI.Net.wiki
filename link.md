@@ -1,5 +1,8 @@
 http://[server]:[port]/NksService/rest/v2/search/link
 
+
+![linkS1](/uploads/cdfbeafbb2e922d20b59de9d2267e4f8/linkS1.PNG)
+
 Folgende Abfrage **LE_003_02** fragt nach Vorschlägen für Interventionen bei einer
 vorhandenen ICD-10:
 
