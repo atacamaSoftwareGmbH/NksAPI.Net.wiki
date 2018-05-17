@@ -1,7 +1,7 @@
-# Schnittstellenbeschreibung
+# NKS-Wiki
 
-## REST Services (Version 2)
- - [Überblick](interface)
+## Schnittstellenbeschreibung (Version 2)
+ - [REST Services](interface)
   - [Access über GET](get)
   - [Access über POST](access)
   - [Katalog-Search](search)
@@ -11,8 +11,12 @@
   - [Chain-Search](chain)
   - [Strukturelemente als Filter](structures)
   - [Definition von Rückgabe-Objekten mit Templates](templates)
- - [Migration von V1 auf V2](migration)
+ - [Kommunikationsojekte](migration)
 
+ - [Migration von V1 auf V2](migration)
+  - [Anfrage (Query)](Query)
+  - [Antwort (Response)](Query)
+  - [Objekte PKMS-Modul](PKMS-Objects)
 ## Workflow Examples
  - [Expertendstandard Sturzprophylaxe](sturz)
 
