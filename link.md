@@ -4,8 +4,8 @@ http://[server]:[port]/NksService/rest/v2/search/link
 
 ```
 
-|Modus||Logik|Beschreibung|
-|:----||:----|:-----------|
+|Modus|Logik|Beschreibung|
+|:----|:----|:-----------|
 |0    | OR   |	Vereinigung aller passenden Elemente |
 |1    | AND  |	Schnittmenge passender Elemente |
 
