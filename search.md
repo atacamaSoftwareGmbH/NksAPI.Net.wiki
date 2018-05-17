@@ -1,5 +1,6 @@
+```
 http://[server]:[port]/NksService/rest/v2/search/catalog
-
+```
 
 **Spezifikationen der Suche über das Element *mode*:**
  
