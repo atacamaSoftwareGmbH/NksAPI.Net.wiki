@@ -5,10 +5,14 @@ http://[server]:[port]/NksService/rest/v2/search/link
 
 ```
 
+Der Algorithmus kann über den Modus auf zwei verschiedene Arten angesprochen werden. Im einfachen Fall kann im Modus 0 unabhängig von der Art der Kombination eingebrachter Konzepten (Ursachen, Ausprägungen, Körperorte usw.) die Rückgabe wenigstens für ein Element dieser Menge relevanter Vorschläge abgerufen werden. Im strikteren Modus 1 werden passende Element-Tupel zum Beispiel aus Ausprägung, Ursache und Körperort oder Intervention, Ursache Körperort zusammengefasst, zu denen Vorschläge errechnet werden:
+
 |Modus|Logik|Beschreibung|
 |:----|:----|:-----------|
 |0    | OR   |	Vereinigung aller passenden Elemente |
-|1    | AND  |	Schnittmenge passender Elemente |
+|1    | AND  |	Schnittmenge passender Element-Tupel |
+
+Es ist zu empfehlen die Element-Kombinationen bereits im Anfrageobjekt zusammen zu stellen und ggf. einzelne Abfragen im Modus 1 durchzuführen. Sinnvoll kann jeweils eine Abfrage je pflegerischem Phänomen oder Diagnose sein. 
 
 ![linkS1](/uploads/cdfbeafbb2e922d20b59de9d2267e4f8/linkS1.PNG)
 
