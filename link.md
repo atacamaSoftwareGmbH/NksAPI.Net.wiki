@@ -19,6 +19,8 @@ Es ist zu empfehlen die Element-Kombinationen bereits im Anfrageobjekt zusammen 
 
 ![linkS1](/uploads/cdfbeafbb2e922d20b59de9d2267e4f8/linkS1.PNG)
 
+**Beispiele:**
+
 
 
 Folgende Abfrage **LE_003_02** fragt nach Vorschlägen für Interventionen bei einer
