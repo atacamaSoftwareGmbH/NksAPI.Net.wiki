@@ -1,3 +1,4 @@
+Durch Aufruf des Service /link können für eine Menge [Konzepte](combinatedConcepts) Vorschläge für Elemente abgerufen werden, die zum Beispiel Teil des Pflegegeprozesses sind. Bildet ein Set aus Konzepten einen Patientenzustand ab, so können fachgerechte Interventionen abgerufen werden. Der Service eignet sich jedoch auch als Filter, um für einen bestimmten Körperbereich relevante Krankheiten oder Phänomene abzurufen.
 
 ```
 http://[server]:[port]/NksService/rest/v2/search/link
