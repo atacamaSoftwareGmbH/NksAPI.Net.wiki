@@ -15,6 +15,34 @@ http://[server]:[port]/NksService/rest/v2/search/catalog
 **Mögliche TargetSet:**
 
 
+**Beispiele:**
+
+CAT_000_01 (Suche im Katalog Interventionen)
+
+```
+{
+  "mode": 0,
+  "lang": "de",
+  "returnLang": "de",
+  "depth": 100,
+  "targetSet": [
+    {
+      "listIndex": 0,
+      "cName": "InterventionOrdner",
+      "score": "0.0",
+      "apenioStorno": false,
+      "structures": []
+    }
+  ],
+  "attributes": [],
+  "combinatedConcept": [],
+  "text": "Verba"
+}
+```
+
+
+
+
 Suche nach "ätherischen einreiben" im Interventionen-Ordner, Testfalls **LE_002_04_00**:
 
 ```
