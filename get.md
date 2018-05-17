@@ -1,10 +1,16 @@
 **Zugriff auf die Katalogstruktur des NKS GET-Service**
 
-Wurzel der Servicestruktur ist:
-*http://[server]:[port]/NksService/rest/v2/get/[cat]*
+Wurzel der GET-Struktur:
+```
+http://[server]:[port]/NksService/rest/v2/get/[cat]
+```
 
-Kataloge des apenio NKS:
+
+Auf der 2. Ebene kann ein TargetSet spezifiziert werden.
+```
 http://[server]:[port]/NksService/rest/v2/get/[catalog]
+```
+
 
 | catalog| Lemma | Beschreibung|
 | :-----------  | :------ | :------------ |
