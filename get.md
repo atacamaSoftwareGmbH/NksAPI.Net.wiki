@@ -7,13 +7,13 @@ Kataloge des apenio NKS:
 http://[server]:[port]/NksService/rest/v2/get/[catalog]
 
 | catalog| Lemma | Beschreibung|
-| :-----------  | :------ | ------------: |
+| :-----------  | :------ | :------------ |
 | interventions | InterventionOrdner   |  [Interventionen](Interventionen) | 
 | phaenomenons  | AssessmentOrdner   | [Phänomene](Phänomene)        |
 | shapes        | PhaenomenOrdner   | Ausprägungen der Phänomene        | 
 | causes        | UrsacheOrdner   | [Ursachen](Ursachen)        |
 | bodylocations | KoerperOrdner   | [Körperorte](Körperorte)        | 
-| appliances    | HilfsmittelOrdner   | Hilfsmittel](Hilfsmittel)        | 
+| appliances    | HilfsmittelOrdner   | [Hilfsmittel](Hilfsmittel)        | 
 
 
 Beispiel Anfrage (Query-Test-Id: **ACC000_00**), Interventionen-Katalog:
