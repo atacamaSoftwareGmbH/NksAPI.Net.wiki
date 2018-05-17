@@ -2,8 +2,8 @@
 
 ## REST Services (Version 2)
  - [Überblick](interface)
-  - [Get-Tree](get)
-  - [Access](access)
+  - [Access über Get-Tree](get)
+  - [Access über POST](access)
   - [Link](link)
   - [Proposal](proposal)
   - [Correlation](correlation)
