@@ -19,12 +19,46 @@ Es ist zu empfehlen die Element-Kombinationen bereits im Anfrageobjekt zusammen 
 
 ![linkS1](/uploads/cdfbeafbb2e922d20b59de9d2267e4f8/linkS1.PNG)
 
-**Beispiele:**
+**Beispiele**
 
+LNK_000_00_01: Das Element *"PC1401, Atemgeräusch: Leichter exspiratorischer Stridor"* und *"UA1101, Chronisch obstruktive Lungenkrankheiten (COPD)"* sind in dieser Abfrage als Kontextinforamtion angefügt. Abgefragt werden Interventionen, die zu diesen Elementen passen. 
 
+```
+{
+  "mode": 0,
+  "depth": 0,
+  "targetSet": [
+    {
+      "listIndex": 0,
+      "cName": "InterventionOrdner",
+      "score": "0.0",
+      "apenioStorno": false,
+      "structures": []
+    }
+  ],
+  "attributes": [],
+  "combinatedConcept": [
+    {
+      "listIndex": 0,
+      "cName": "UA1101",
+      "score": "0.0",
+      "apenioStorno": false,
+      "structures": []
+    },
+    {
+      "listIndex": 0,
+      "cName": "PC1401",
+      "score": "0.0",
+      "apenioStorno": false,
+      "structures": []
+    }
+  ],
+  "text": ""
+}
+```
+Bei Modus 0 werden 158 Interventionen vorgeschlagen, die entweder zur Ursache oder zur Ausprägung passen. Der Modus 1 liefert 29 Ergebnisse, die genau auf die Kombination zutreffen.
 
-Folgende Abfrage **LE_003_02** fragt nach Vorschlägen für Interventionen bei einer
-vorhandenen ICD-10:
+LE_003_02: Vorschlägen für Interventionen bei einer angefügten Diagnose:
 
 ```
 {
