@@ -1,4 +1,4 @@
-
+**Adresse des Service:**
 ```
 http://[server]:[port]/NksService/rest/v2/search/proposal
 
