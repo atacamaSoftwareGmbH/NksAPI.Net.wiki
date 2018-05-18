@@ -21,10 +21,6 @@
   - [Konzepte](combinatedConcepts)
   - [Strukturelemente](structures)
   - [Attribute](attributes)
- 
-
- 
-
 
 ## Workflow Examples
  - [Expertendstandard Sturzprophylaxe](sturz)
