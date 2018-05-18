@@ -19,17 +19,7 @@ Der Zugriff auf jedes Element kann direkt über seinen Bezeichner erfolgen. Wird
 http://[server]:[port]/NksService/rest/v2/get/[name]/{tree, list}
 ```
 
-Für die Kataloge können die Elemente speziell abgerufen werden, in dem das TargetSet in die URL eingefügt wird. Vorteil ist, dass die [Templates](templates) für die jeweiligen Typen jeweils definiert sind.
-
-
-| catalog| Lemma | Beschreibung|
-| :-----------  | :------ | :------------ |
-| interventions | InterventionOrdner   |  [Interventionen](Interventionen) | 
-| phaenomenons  | AssessmentOrdner   | [Phänomene](Phänomene)        |
-| shapes        | PhaenomenOrdner   | Ausprägungen der Phänomene        | 
-| causes        | UrsacheOrdner   | [Ursachen](Ursachen)        |
-| bodylocations | KoerperOrdner   | [Körperorte](Körperorte)        | 
-| appliances    | HilfsmittelOrdner   | [Hilfsmittel](Hilfsmittel)        | 
+Für die [Kataloge, Zielmengen (TargetSet)](TargetSet) können die Elemente speziell abgerufen werden, in dem das TargetSet in die URL eingefügt wird. Vorteil ist, dass die [Templates](templates) für die jeweiligen Typen jeweils definiert sind.
 
 
 Beispiel Anfrage (Query-Test-Id: **ACC000_00**), Interventionen-Katalog:
