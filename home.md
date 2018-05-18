@@ -14,13 +14,13 @@
   - [Anfrage (Query)](Query)
   - [Antwort (Response)](Query)
   - [Objekte PKMS-Modul](PKMS-Objects)
+  
+ - [Kataloge, Zielmengen, Strukturen (TargetSet)](TargetSet)
+  - [Konzepte](combinatedConcepts)
   - [Strukturelemente](structures)
   - [Attribute](attributes)
-  - [Konzepte](combinatedConcepts)
-
- - [Kataloge, Zielmengen (TargetSet)](TargetSet)
-  - [Interventionen](interventions)
- - [Migration von V1 auf V2](migration)
+ 
+- [Migration von V1 auf V2](migration)
  
 
 
