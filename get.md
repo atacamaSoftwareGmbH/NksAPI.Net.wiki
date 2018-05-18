@@ -19,7 +19,7 @@ Der Zugriff auf jedes Element kann direkt über seinen Bezeichner erfolgen. Wird
 http://[server]:[port]/NksService/rest/v2/get/[name]/{tree, list}
 ```
 
-Für die Basiskataloge können die Elemente speziell abgerufen werden, in dem das TargetSet in die URL eingefügt wird. Vorteil ist, dass die Templates
+Für die Kataloge können die Elemente speziell abgerufen werden, in dem das TargetSet in die URL eingefügt wird. Vorteil ist, dass die [Templates](templates) für die jeweiligen Typen jeweils definiert sind.
 
 
 | catalog| Lemma | Beschreibung|
