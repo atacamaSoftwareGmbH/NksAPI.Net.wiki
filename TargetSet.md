@@ -1,5 +1,5 @@
 | catalog, GET-Path | Lemma, cName         | T-I | Bedeutung                        |
-| :-----------      | :------ ------------:|:---:|:---------------------------------|
+| :-----------      | :------------------- |:---:|:---------------------------------|
 | interventions     | InterventionOrdner   | 00  | [Interventionen](Interventionen) | 
 | phaenomenons      | AssessmentOrdner     | 01  | [Phänomene](Phänomene)           |
 | shapes            | PhaenomenOrdner      | 02  | Ausprägungen der Phänomene       | 
