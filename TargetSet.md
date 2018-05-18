@@ -1,4 +1,4 @@
-| catalog/ GET-Path | Lemma, cName | T-Index | Bedeutung
+| catalog/ GET-Path | Lemma, cName | T-Index | Bedeutung |
 | :-----------  | :------ | ------------: |
 | interventions | InterventionOrdner   |  00 |  [Interventionen](Interventionen) | 
 | phaenomenons  | AssessmentOrdner   | 01        | [Phänomene](Phänomene)        |
