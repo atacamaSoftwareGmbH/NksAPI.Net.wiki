@@ -2,14 +2,24 @@
 
 Wurzel der GET-Struktur:
 ```
-http://[server]:[port]/NksService/rest/v2/get/[cat]
+http://[server]:[port]/NksService/rest/v2/get/
 ```
 
 
 Auf der 2. Ebene können [Kataloge (TargetSet)](TargetSet) spezifiziert werden.
 ```
-http://[server]:[port]/NksService/rest/v2/get/[catalog]
+http://[server]:[port]/NksService/rest/v2/get/[target]
 ```
+
+Das Target (TargetSet) Kann jedes einzelne Element des NKS sein. Bestimmte Elemente sind in der Basisstruktur Endpunkte (Leafs) oder sie haben weitere Kinder und stellen selber (auch) einen Ordner (Node). 
+
+Der Zugriff auf jedes Element kann direkt über seinen Bezeichner erfolgen. Wird der Parameter *tree *oder *list * nachgesetzt, werden die Kinder des Elements entweder als Baum oder als flache Liste abgerufen:
+
+```
+http://[server]:[port]/NksService/rest/v2/get/[name]/{tree, list}
+```
+
+Für die Basiskataloge können die Elemente speziell abgerufen werden, in dem das TargetSet in die URL eingefügt wird. Vorteil ist, dass die Templates
 
 
 | catalog| Lemma | Beschreibung|
