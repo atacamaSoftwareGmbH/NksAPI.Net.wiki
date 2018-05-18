@@ -11,6 +11,5 @@ Jedes Element im semantischen Netz des NKS kann als TargetSet gewählt werden. F
 
 Zweitens sind das Elemente, die ausschließlich der ontologischen Struktur dienen. Diese könnte man als Ordnern oder Knoten in einer Baumstruktur bezeichnen (In der Abbildung ⚪).
 
-Neben Kategorien gibt es weitere ⬜-Klassen, die entweder Kategorien einer fremden Ontologie oder Elemente außerhalb einer Hierarchie sind, jedoch semantische Ordnungen bilden. Diese heißen Strukturelemente.
-
+Neben Kategorien gibt es weitere ⬜-Klassen, die entweder Kategorien einer fremden Ontologie oder Elemente außerhalb einer Hierarchie sind, jedoch semantische Ordnungen bilden, die [Strukturelemente](structures)
 ![cat_view](/uploads/7039e3c49bca8c17853da13306e1364b/cat_view.PNG)
