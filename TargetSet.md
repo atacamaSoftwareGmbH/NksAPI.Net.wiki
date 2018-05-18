@@ -1,8 +1,9 @@
-| catalog| Lemma | Index |
+| catalog/ GET-Path | Lemma, cName | T-Index | Bedeutung
 | :-----------  | :------ | ------------: |
-| interventions | InterventionOrdner   |  00 | 
-| phaenomenons  | AssessmentOrdner   | 01        |
-| shapes        | PhaenomenOrdner   | 02        | 
-| causes        | UrsacheOrdner   | 03        |
-| bodylocations | KoerperOrdner   | 04        | 
-| appliances    | HilfsmittelOrdner   | 05        | 
+| interventions | InterventionOrdner   |  00 |  [Interventionen](Interventionen) | 
+| phaenomenons  | AssessmentOrdner   | 01        | [Phänomene](Phänomene)        |
+| shapes        | PhaenomenOrdner   | 02        |  Ausprägungen der Phänomene        | 
+| causes        | UrsacheOrdner   | 03        | [Ursachen](Ursachen)        |
+| bodylocations | KoerperOrdner   | 04        | [Körperorte](Körperorte)        | 
+| appliances    | HilfsmittelOrdner   | 05        |  | [Hilfsmittel](Hilfsmittel)        | 
+
