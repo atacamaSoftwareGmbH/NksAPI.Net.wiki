@@ -9,7 +9,7 @@
   - [Proposal](proposal)
   - [Correlation](correlation)
   - [Chain-Search](chain)
-  - [Definition von Rückgabe-Objekten mit Templates](templates)
+  - [Templates](templates)
  - [Kommunikationsojekte](Objects)
   - [Anfrage (Query)](Query)
   - [Antwort (Response)](Query)
