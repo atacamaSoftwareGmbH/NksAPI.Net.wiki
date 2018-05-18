@@ -5,5 +5,5 @@
 | shapes        | PhaenomenOrdner   | 02        |  Ausprägungen der Phänomene        | 
 | causes        | UrsacheOrdner   | 03        | [Ursachen](Ursachen)        |
 | bodylocations | KoerperOrdner   | 04        | [Körperorte](Körperorte)        | 
-| appliances    | HilfsmittelOrdner   | 05        |  | [Hilfsmittel](Hilfsmittel)        | 
+| appliances    | HilfsmittelOrdner   | 05        |  [Hilfsmittel](Hilfsmittel)        | 
 
