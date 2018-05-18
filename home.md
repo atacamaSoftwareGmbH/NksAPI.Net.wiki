@@ -10,7 +10,9 @@
   - [Correlation](correlation)
   - [Chain-Search](chain)
   - [Templates](templates)
- - [Kommunikationsojekte](Objects)
+  - [Migration von V1 auf V2](migration)
+
+- [Kommunikationsojekte](Objects)
   - [Anfrage (Query)](Query)
   - [Antwort (Response)](Query)
   - [Objekte PKMS-Modul](PKMS-Objects)
@@ -20,7 +22,7 @@
   - [Strukturelemente](structures)
   - [Attribute](attributes)
  
-- [Migration von V1 auf V2](migration)
+
  
 
 
