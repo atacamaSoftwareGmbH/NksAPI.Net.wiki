@@ -1,4 +1,4 @@
-Die Spezifikation der **Zielmenge (targetSet)**, aus der Elemente ausgewählt werden sollen, muss mindestens ein Attribut enthalten, den Namen der Zielmenge(cName). Dies könnte die Bezeichnung eines bestimmten Katalogs innerhalb einer Klassifikation sein (z.B. Interventionen), oder auch allgemein der Name einer Klassifikation, in der gesucht werden soll (z.B. ICD-10).
+Die Spezifikation einer Entität der [Kataloge, Zielmengen, Strukturen (TargetSet)](TargetSet), die aus der Zielmenge ausgewählt werden soll, kann über Attribute und Strukturen erfolgen.
 
 Die Elemente *structures* innerhalb eines targetSet definieren, welcher Struktur das gefragte/gesuchte Element entsprechen muss, welche Eigenschaften es haben soll. 
 
