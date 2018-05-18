@@ -4,6 +4,8 @@ Die Elemente *structures* innerhalb eines targetSet definieren, welcher Struktur
 
 Sie können jedem targetSet zugefügt werden, unabhängig davon, welcher Service aufgerufen wird. Die Auswertung der Eigenschaften geschieht den Algorithmen nachgelagert und funktioniert daher ähnlich einem Filter, der über die Ergebnismenge gelegt wird.
 
+![structure_view](/uploads/2c8791fb74877c66eca537b3eb2277d2/structure_view.PNG)
+
 **Beispielhafte Aufzählung von Structures:**
 
 | Name der Structure | Beschreibung|
