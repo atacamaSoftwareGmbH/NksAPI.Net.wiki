@@ -1,6 +1,6 @@
 Attribute einer Abfrage (Query):
 
-Attribute | Beschreibung |
+|Attribute | Beschreibung |
 |:------|:--------|
 |lang| definiert die Sprache der Anfrage (Wenn ein Suchtext vorhanden ist)|
 |returnLang| definiert die Sprache in der Elemente zurückgegeben werden sollen|
@@ -10,4 +10,11 @@ Attribute | Beschreibung |
 
 Elemente einer Abfrage (Query)
 
-Das **Template** gibt vor, in welchem Format das Rückgabe-Objekt ausgegeben werden soll. Es ist ein Objekt mit dem Namen „template“, welches genau die Felder enthält, die (falls vorhanden) in der Rückgabe befüllt werden sollen.
+|Element| Beschreibung |
+|:------|:--------|
+|Template| Das **Template** gibt vor, in welchem Format das Rückgabe-Objekt ausgegeben werden soll. Es ist ein Objekt mit dem Namen „template“, welches genau die Felder enthält, die (falls vorhanden) in der Rückgabe befüllt werden sollen.|
+|TargetSet| Ist eine Menge von [Zielen] (TargetSet). Es werden nur Ergebnisse aus dieser Menge der Antwort hinzugefügt.|
+|CombinatedConcept| Elemente die in der Abfrage kombiniert werden. Sie haben je nach Service unterschiedliche Bedeutungen. Bei Proposals, Correlation oder Search stellen sie einen Teil des Kontextes dar, in dem sich das System befindet (Zum Beispiel ein Assessment) |
+|SearchString| Suchtext oder regulärer Ausdruck|
+|Attributes| Terminale Attribute eines Patienten|
+
