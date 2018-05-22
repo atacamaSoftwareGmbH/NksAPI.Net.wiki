@@ -6,12 +6,12 @@ http://[server]:[port]/NksService/rest/v2/get/
 ```
 
 
-Auf der 2. Ebene können [Kataloge (TargetSet)](TargetSet) spezifiziert werden.
+Auf der 1. Ebene können [Kataloge (TargetSet)](TargetSet) spezifiziert werden, oder auch bestimmte Elemente.
 ```
-http://[server]:[port]/NksService/rest/v2/get/[target]
+http://[server]:[port]/NksService/rest/v2/get/[target]/{tree, list}
 ```
 
-Das Target (TargetSet) Kann jedes einzelne Element des NKS sein. Bestimmte Elemente sind in der Basisstruktur Endpunkte (Leafs) oder sie haben weitere Kinder und stellen selber (auch) einen Ordner (Node). 
+Die Elemente sind in der Basisstruktur Endpunkte (Blätter, Leafs) oder sie haben weitere Kinder und stellen selber (auch) einen Ordner (Node) dar. 
 
 Der Zugriff auf jedes Element kann direkt über seinen Bezeichner erfolgen. Wird der Parameter *tree *oder *list * nachgesetzt, werden die Kinder des Elements entweder als Baum oder als flache Liste abgerufen:
 
