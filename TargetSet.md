@@ -3,7 +3,7 @@ Grundsätzlich jedes Element im semantischen Netz des NKS kann als TargetSet gew
 * Kataloge oder andere Kategorien der Basishierarchie der Ontologie (⬜)
 * Ordner in der Hierachie der Kataloge (⚪) oder Strukturelemente (⬜)
 
-**Kataloge ** sind immer auch gleichzeitig Strukturelemente:
+**Kataloge** sind immer auch gleichzeitig Strukturelemente:
 
 | catalog, GET-Path | Lemma, cName         | T-I | Bedeutung                        |
 | :-----------      | :------------------- |:---:|:---------------------------------|
