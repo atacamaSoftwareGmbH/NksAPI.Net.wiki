@@ -16,5 +16,5 @@ Elemente einer Abfrage (Query)
 |TargetSet| Ist eine Menge von [Zielen] (TargetSet). Es werden nur Ergebnisse aus dieser Menge der Antwort hinzugefügt.|
 |CombinatedConcept| Elemente die in der Abfrage kombiniert werden. Sie haben je nach Service unterschiedliche Bedeutungen. Bei Proposals, Correlation oder Search stellen sie einen Teil des Kontextes dar, in dem sich das System befindet (Zum Beispiel ein Assessment) |
 |SearchString| Suchtext oder regulärer Ausdruck|
-|Attributes| Terminale Attribute eines Patienten|
+|[Attributes](attributes)| Terminale [Attribute](attributes) eines Patienten|
 
