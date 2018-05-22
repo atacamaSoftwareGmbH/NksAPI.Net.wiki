@@ -1,9 +1,9 @@
 Grundsätzlich jedes Element im semantischen Netz des NKS kann als TargetSet gewählt werden. Bestimmte Elemente haben jedoch Eigenschaften, die sie als besondere strukturgebende Mengen auszeichnen:
 
-* **Kataloge** oder andere Kategorien der Basishierarchie der Ontologie (⬜)
-* Ordner in der Hierachie der Kataloge (⚪) oder [Strukturelemente](structures)(⬜)
+* **Kataloge** oder andere Kategorien der Basishierarchie der Ontologie
+* Ordner in der Hierachie der Kataloge oder [Strukturelemente](structures)
 
-**Kataloge** sind immer auch gleichzeitig Strukturelemente:
+**Kataloge** sind immer auch gleichzeitig [Strukturelemente](structures):
 
 | catalog, GET-Path | Lemma, cName         | T-I | Bedeutung                        |
 | :-----------      | :------------------- |:---:|:---------------------------------|
