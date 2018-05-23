@@ -16,13 +16,16 @@ Derzeitige Expertenstandards (nach DNQP, 2017):
 
 |Bezeichnung| letzte Aktualisierung DNQP | Letzte Aktualisierung NKS |
 |:----------| :----------| :---------- |
-|Dekubitusprophylaxe | | |
-|Entlassungsmanagement | | |
-|Schmerzmanagement bei akuten Schmerzen | | |
-|Schmerzmanagement bei chronischen Schmerzen | | |
-|Sturzprophylaxe | | |
-|Förderung der Harnkontinenz | | |
-|Pflege von Menschen mit chronischen Wunden | | |
-|Ernährungsmanagement zur Sicherung und Förderung der oralen Ernährung | | |
-|Erhaltung und Förderung der Mobilität | | |
-|Förderung der physiologischen Geburt | | |
+|Dekubitusprophylaxe | 2017| |
+|Entlassungsmanagement |2009| |
+|Schmerzmanagement bei akuten Schmerzen | 2011| |
+|Schmerzmanagement bei chronischen Schmerzen |2015 | |
+|Sturzprophylaxe |2013 | |
+|Förderung der Harnkontinenz |2014 | |
+|Pflege von Menschen mit chronischen Wunden |2015 | |
+|Ernährungsmanagement zur Sicherung und Förderung der oralen Ernährung |2017 | |
+|Beziehungsgestaltung
+in der Pflege von Menschen mit Demenz | 2018| |
+|Förderung der physiologischen Geburt |2014 | |
+
+https://www.dnqp.de/fileadmin/HSOS/Homepages/DNQP/Dateien/Weitere/Uebersicht_Expertenstandards.pdf
