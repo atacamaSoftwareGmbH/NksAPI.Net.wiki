@@ -2,9 +2,9 @@ In werden Expertenstandards werden aktuelle pflegewissenschaftliche wie pflegepr
 
 Ein Pflegeprozess nach Expertenstandard hat einige Vorteile:
 
-Erreichnung einer v ergleichbare Pflegequalität
-Bereits verbindlich für Pflegeheime und Pflegedienste 
-Einheitlichen, international abgestimmtes Vorgehen.
-Sie gelten sowohl für die stationäre als auch für die ambulante Pflege.
-Einbindung nationaler und internationaler wissenschaftlicher Erkenntnisse.
-Verpflichtung, jegliche pflegerische Intervention auf Angemessenheit für den einzelnen Pflegebedürftigen zu prüfen.
+* Erreichnung einer v ergleichbare Pflegequalität
+* Bereits verbindlich für Pflegeheime und Pflegedienste 
+* Einheitliches, international abgestimmtes Vorgehen.
+* Geltung für die stationäre und ambulante Pflege.
+* Einbindung nationaler und internationaler wissenschaftlicher Erkenntnisse.
+* Verpflichtung, jegliche pflegerische Intervention auf Angemessenheit für den einzelnen Pflegebedürftigen zu prüfen.
