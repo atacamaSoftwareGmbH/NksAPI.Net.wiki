@@ -1,6 +1,6 @@
 In werden Expertenstandards werden aktuelle pflegewissenschaftliche wie pflegepraktische für bisher acht Themenbereiche Erkenntnisse zusammengefasst. Sie beschreiben Maßnahmen und Ziele, die eine hohe Qualität der Pflege gewährleisten sollen. Der apenio NKS unterstützt einen Pflegeprozess nach Expertenstandard, indem alle relevanten Inhalte von apenio in den Bereichen Assessment und Leistungen semantische mit passenden Expertenstandards verknüpft sind. 
 
-Ein Pflegeprozess nach Expertenstandard hat einige Vorteile:
+**Ein Pflegeprozess nach Expertenstandard hat einige Vorteile:**
 
 * Erreichnung einer v ergleichbare Pflegequalität
 * Bereits verbindlich für Pflegeheime und Pflegedienste 
@@ -12,7 +12,7 @@ Ein Pflegeprozess nach Expertenstandard hat einige Vorteile:
 
 In Deutschland ist das *Deutsche Netzwerk zur Qualitätsentwicklung in der Pflege* für die Entwicklung der Expertenstandards zuständig. Expertengruppen erarbeiten zunächst Entwürfe  die Struktur-, Prozess- und Ergebnisqualität von Pflegehandlungen berücksichtigen. Klare Ziele, präzise Maßnahmen und messbare Kriterien für eine Bewertung sind Kern dieser Arbeiten. In einer öffentlichen Konsensus-Konferenz wird ein Entwurf präsentiert, bevor er modellhaft implementiert und ggf. überarbeitet wird. Gültige Standards werden jährlich durch die DNQP überprüft und bei Bedarf, – spätestens jedoch nach fünf Jahren aktualisiert.
 
-Derzeitige Expertenstandards (nach DNQP, 2017):
+**Derzeitige Expertenstandards (nach DNQP, 2017):**
 
 |Bezeichnung| letzte Aktualisierung DNQP | Letzte Aktualisierung NKS |
 |:----------| :----------| :---------- |
