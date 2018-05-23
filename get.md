@@ -23,3 +23,8 @@ Für die [Kataloge, Zielmengen (TargetSet)](TargetSet) können die Elemente spez
 
 [GET-Test](get-test)
 
+**Beispiele**
+
+```
+http://te0001.corp.atacama.de:22080/NksService/rest/v2/get/InterventionOrdner/list
+```
