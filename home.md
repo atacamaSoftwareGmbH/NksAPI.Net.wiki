@@ -32,6 +32,7 @@
 
 ## API's
 - [NKS-Service API](api)
+- [Testsuite](test)
 - [Wissensdatenbank Schmerz und Demenz](wsd)
 
 ## Server
@@ -47,8 +48,8 @@
  - [Ursachen](Ursachen)
  - [Hilfsmittel](Hilfsmittel)
 
-## NKS Testklassen
-- [Klassen nach Service](Services)
+
+
 
 
 ## Workflow GitLab
