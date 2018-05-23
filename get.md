@@ -23,11 +23,3 @@ Für die [Kataloge, Zielmengen (TargetSet)](TargetSet) können die Elemente spez
 
 [GET-Test](get-test)
 
-Beispiel Anfrage (Query-Test-Id: **ACC000_00**), Interventionen-Katalog:
-http://te0001.corp.atacama.de:22080/NksService/rest/v2/get/interventions
-
-Beispiel Anfrage (Query-Test-Id: **ACC000_00_01**), Interventionen-Katalog, Element *IA123*:
-http://te0001.corp.atacama.de:22080/NksService/rest/v2/get/interventions/IA123
-
-Beispiel Anfrage (Query-Test-Id: **ACC000_01_01**), Phenomen-Katalog, Element *PA100*:
-http://te0001.corp.atacama.de:22080/NksService/rest/v2/get/phenomenons/PA100
