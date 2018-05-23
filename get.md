@@ -25,6 +25,9 @@ Für die [Kataloge, Zielmengen (TargetSet)](TargetSet) können die Elemente spez
 
 **Beispiele**
 
+[GET-Test](get-test) GET000_00_00
+Abruf aller Interventionen und Interventionen-Strukturen als Liste. 
+
 ```
 http://te0001.corp.atacama.de:22080/NksService/rest/v2/get/InterventionOrdner/list
 ```
