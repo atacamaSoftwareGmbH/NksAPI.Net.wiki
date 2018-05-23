@@ -11,3 +11,18 @@ Ein Pflegeprozess nach Expertenstandard hat einige Vorteile:
 
 
 In Deutschland ist das *Deutsche Netzwerk zur Qualitätsentwicklung in der Pflege* für die Entwicklung der Expertenstandards zuständig. Expertengruppen erarbeiten zunächst Entwürfe  die Struktur-, Prozess- und Ergebnisqualität von Pflegehandlungen berücksichtigen. Klare Ziele, präzise Maßnahmen und messbare Kriterien für eine Bewertung sind Kern dieser Arbeiten. In einer öffentlichen Konsensus-Konferenz wird ein Entwurf präsentiert, bevor er modellhaft implementiert und ggf. überarbeitet wird. Gültige Standards werden jährlich durch die DNQP überprüft und bei Bedarf, – spätestens jedoch nach fünf Jahren aktualisiert.
+
+Derzeitige Expertenstandards (nach DNQP, 2017):
+
+|Bezeichnung| letzte Aktualisierung DNQP | Letzte Aktualisierung NKS |
+|:----------| :----------| :---------- |
+|Dekubitusprophylaxe | | |
+|Entlassungsmanagement | | |
+|Schmerzmanagement bei akuten Schmerzen | | |
+|Schmerzmanagement bei chronischen Schmerzen | | |
+|Sturzprophylaxe | | |
+|Förderung der Harnkontinenz | | |
+|Pflege von Menschen mit chronischen Wunden | | |
+|Ernährungsmanagement zur Sicherung und Förderung der oralen Ernährung | | |
+|Erhaltung und Förderung der Mobilität | | |
+|Förderung der physiologischen Geburt | | |
