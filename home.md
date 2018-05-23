@@ -33,6 +33,7 @@
 ## API's
 - [NKS-Service API](api)
 - [Testsuite](test)
+ - [GET-Test](get-test)
 - [Wissensdatenbank Schmerz und Demenz](wsd)
 
 ## Server
