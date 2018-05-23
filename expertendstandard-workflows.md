@@ -24,8 +24,7 @@ In Deutschland ist das *Deutsche Netzwerk zur Qualitätsentwicklung in der Pfleg
 |Förderung der Harnkontinenz |2014 | |
 |Pflege von Menschen mit chronischen Wunden |2015 | |
 |Ernährungsmanagement zur Sicherung und Förderung der oralen Ernährung |2017 | |
-|Beziehungsgestaltung
-in der Pflege von Menschen mit Demenz | 2018| |
+|Beziehungsgestaltung in der Pflege von Menschen mit Demenz | 2018| |
 |Förderung der physiologischen Geburt |2014 | |
 
 *Quelle:* https://www.dnqp.de/fileadmin/HSOS/Homepages/DNQP/Dateien/Weitere/Uebersicht_Expertenstandards.pdf
