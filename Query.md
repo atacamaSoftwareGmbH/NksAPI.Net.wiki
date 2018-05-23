@@ -7,6 +7,7 @@ Attribute einer Abfrage (Query):
 |textContext| Name des [Katalogs] (TargetSet) in dem der Suchtext vorkommen soll |
 |depth| definiert die maximale Anzahl der Treffer|
 |mode| Abhängig von Service kann der Algorithmus spezifiziert werden|
+|order| 'tree' oder 'list'|
 
 Elemente einer Abfrage (Query)
 
