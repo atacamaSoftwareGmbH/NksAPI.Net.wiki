@@ -1,4 +1,4 @@
-*Ganze Kataloge abfragen*
+**Ganze Kataloge abfragen**
 
 |ID|Katalog|Modifier|
 |:-----|:-----|:-----|
@@ -8,7 +8,7 @@
 |GET000_00_03|Interventions | as none |
 
 
-*Einzelne Elemente abfragen*
+**Einzelne Elemente abfragen**
 
 |ID|Katalog|Modifier|
 |:-----|:-----|:-----|
