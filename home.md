@@ -22,7 +22,7 @@
   - [Strukturelemente](structures)
   - [Attribute](attributes)
 
-## Workflow Examples
+## Workflow und Module
  - [Expertendstandard Sturzprophylaxe](sturz)
 
 ## API's
