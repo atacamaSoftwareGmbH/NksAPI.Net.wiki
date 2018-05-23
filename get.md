@@ -21,6 +21,7 @@ http://[server]:[port]/NksService/rest/v2/get/[name]/{tree, list}
 
 Für die [Kataloge, Zielmengen (TargetSet)](TargetSet) können die Elemente speziell abgerufen werden, in dem das TargetSet in die URL eingefügt wird. Vorteil ist, dass die [Templates](templates) für die jeweiligen Typen jeweils definiert sind.
 
+[GET-Test](get-test)
 
 Beispiel Anfrage (Query-Test-Id: **ACC000_00**), Interventionen-Katalog:
 http://te0001.corp.atacama.de:22080/NksService/rest/v2/get/interventions
