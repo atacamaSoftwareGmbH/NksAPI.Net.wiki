@@ -2,6 +2,7 @@
 
 |ID|Katalog|Modifier|
 |:-----|:-----|:-----|
-|GET_000_0V_01|Interventions | as List |
-|GET_000_0V_02|Interventions | as Tree |
-|GET_000_0V_03|Interventions | as none |
+|GET_000_0V_0V|{Katalog}| {Structure} |
+|GET_000_00_01|Interventions | as List |
+|GET_000_00_02|Interventions | as Tree |
+|GET_000_00_03|Interventions | as none |
