@@ -8,3 +8,6 @@ Ein Pflegeprozess nach Expertenstandard hat einige Vorteile:
 * Geltung für die stationäre und ambulante Pflege.
 * Einbindung nationaler und internationaler wissenschaftlicher Erkenntnisse.
 * Verpflichtung, jegliche pflegerische Intervention auf Angemessenheit für den einzelnen Pflegebedürftigen zu prüfen.
+
+
+In Deutschland ist das *Deutsche Netzwerk zur Qualitätsentwicklung in der Pflege* für die Entwicklung der Expertenstandards zuständig. Expertengruppen erarbeiten zunächst Entwürfe  die Struktur-, Prozess- und Ergebnisqualität von Pflegehandlungen berücksichtigen. Klare Ziele, präzise Maßnahmen und messbare Kriterien für eine Bewertung sind Kern dieser Arbeiten. In einer öffentlichen Konsensus-Konferenz wird ein Entwurf präsentiert, bevor er modellhaft implementiert und ggf. überarbeitet wird. Gültige Standards werden jährlich durch die DNQP überprüft und bei Bedarf, – spätestens jedoch nach fünf Jahren aktualisiert.
