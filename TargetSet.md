@@ -25,5 +25,5 @@ Baum:
 | bodylocations     | KoerperStructure     | 08  | [Körperorte](Körperorte)         | 
 | appliances        | HilfsmittelStructure | 09  | [Hilfsmittel](Hilfsmittel)       | 
 
-Einzelne **Konzepte** 🔺 sind stets einer Kategorie zugeordnet und haben ein Parentelement aus der Menge der **Ordner** ⚪.
+**Konzepte** 🔺 sind stets genau einer Kategorie ⬜ zugeordnet und haben ein Elternelement aus der Menge der **Ordner** ⚪.
 ![cat_view](/uploads/7039e3c49bca8c17853da13306e1364b/cat_view.PNG)
