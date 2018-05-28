@@ -9,7 +9,7 @@
 
 **Abfrage Teilmengen von Katalogen**
 
-**Abfrage von Teilbäumen**
+**Access von Teilbäumen (ACC003)**
 
 |ID|Katalog|Modifier|
 |:-----|:-----|:-----| 
