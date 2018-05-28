@@ -5,7 +5,7 @@
 |ESDek                  |Expertenstandard Dekubitusprophylaxe | Link|
 |ESMob                  |Expertenstandard Förderung der Mobilität | Link|
 |ESSch                  |Expertenstandard Schmerzmanagement bei chronischen nicht-malignen Schmerzen | Link|
-|ESWun                  |EExpertenstandard Pflege von Menschen mit chronischen Wunden | Link|
+|ESWun                  |Expertenstandard Pflege von Menschen mit chronischen Wunden | Link|
 |ESAku                  |Expertenstandard Schmerzmanagement bei akuten Schmerzen | Link|
 |ESKon                  |Expertenstandard Förderung der Harnkontinenz in der Pflege | Link|
 |ESStu                  |Expertenstandard Sturzprophylaxe | Link|
