@@ -38,6 +38,7 @@ Testet die Baum-Struktur, mit Tiefe:
 }
 ```
 
+**Ausgabe** mit *depth=1* enthält das Element IF138 und seine direkten Kinder:
 
 ```
  root ResonseRoot (Response Root Element)
@@ -57,6 +58,8 @@ Testet die Baum-Struktur, mit Tiefe:
 .. I2.3.20 IA2631 (Über belastende Emotionen während der akuten Krankheitsphase sprechen)
 .. I2.3.11 IF183 (Patienten- / Angehörigengespräche führen)
 ```
+
+**Ausgabe** mit *depth=2* enthält das Element IF138 und seine direkten Kinder, sowie deren Kinder:
 
 ```
 root ResonseRoot (Response Root Element)
