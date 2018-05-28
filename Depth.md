@@ -1,7 +1,7 @@
 ```
  root ResonseRoot (Response Root Element)
 . I2.15 IF432 (Grenzen setzen)
-.. I2.15.40 IA2503 (Verstöße gegen die Wohnbereichsordnung (Stationsordnung) und deren Konsequenzen aufzeigen)
+.. I2.15.40 IA2503 (Verstöße gegen die (...) und deren Konsequenzen aufzeigen)
 .. I2.15.35 IA2438 (Verbale Anzüglichkeiten zurückweisen)
 .. I2.15.3 IA2436 (Beschimpfungen zurückweisen)
 .. I2.15.14 IA2437 (Grundlose Anschuldigungen zurückweisen)
