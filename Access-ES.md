@@ -35,3 +35,45 @@ Die Liste der Expertenstandards könnte wie in folgender Tabelle dargestellt aus
 |ESStu                  |Expertenstandard Sturzprophylaxe | Link|
 |ESEnt                  |Expertenstandard Entlassungsmanagement | Link|
 |ESErn                  |Expertenstandard Ernährungsmanagement zur Sicherung und Förderung der oralen Ernährung in der Pflege | Link|
+
+
+
+Diese Query für [Access](access) greift auf Ursachen zu, die für den Expertenstandard [Sturzprophylaxe](Sturzprophylaxe) relevante sind.
+```
+{
+  "order": "list",
+  "mode": 0,
+  "depth": 0,
+  "targetSet": [
+    {
+      "listIndex": 0,
+      "cName": "UrsacheStructure",
+      "score": "0.0",
+      "apenioStorno": false,
+      "structures": [
+        "ESStu"
+      ]
+    },
+    {
+      "listIndex": 0,
+      "cName": "UrsacheOrdner",
+      "score": "0.0",
+      "apenioStorno": false,
+      "structures": [
+        "ESStu"
+      ]
+    }
+  ],
+  "attributes": [],
+  "combinatedConcept": [
+    {
+      "listIndex": 0,
+      "cName": "UrsacheStructure",
+      "score": "0.0",
+      "apenioStorno": false,
+      "structures": []
+    }
+  ],
+  "text": ""
+}
+```
