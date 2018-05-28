@@ -15,5 +15,14 @@ Grundsätzlich jedes Element im semantischen Netz des NKS kann als TargetSet gew
 | bodylocations     | KoerperOrdner        | 04  | [Körperorte](Körperorte)         | 
 | appliances        | HilfsmittelOrdner    | 05  | [Hilfsmittel](Hilfsmittel)       | 
 
+**Strukturen** in der Basishierarchie ordnen die Elemente eines Kataloges in einem 
+Baum:
+
+| catalog           | Lemma, cName         | T-I | Bedeutung                        |
+| :-----------      | :------------------- |:---:|:---------------------------------|
+| interventions     | InterventionStructure| 06  | [Interventionen](Interventionen) | 
+| causes            | UrsacheStructure     | 07  | [Ursachen](Ursachen)             |
+| bodylocations     | KoerperStructure     | 08  | [Körperorte](Körperorte)         | 
+| appliances        | HilfsmittelStructure | 09  | [Hilfsmittel](Hilfsmittel)       | 
 
 ![cat_view](/uploads/7039e3c49bca8c17853da13306e1364b/cat_view.PNG)
