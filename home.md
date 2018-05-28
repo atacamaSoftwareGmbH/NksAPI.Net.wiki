@@ -14,10 +14,11 @@
 
  - [Kommunikationsojekte](Objects)
   - [Anfrage (Query)](Query)
-   - [Tiefe (depth)](Depth)
   - [Antwort (Response)](Query)
   - [Objekte PKMS-Modul](PKMS-Objects)
   
+ - [Spezifikationen der Anfrage](Query-Specification)
+  - [Tiefe (depth)](Depth)
  - [Kataloge, Zielmengen, Strukturen (TargetSet)](TargetSet)
   - [Konzepte](combinatedConcepts)
   - [Strukturelemente](structures)
