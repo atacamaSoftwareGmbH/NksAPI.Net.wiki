@@ -38,7 +38,7 @@ Die Liste der Expertenstandards könnte wie in folgender Tabelle dargestellt aus
 
 
 
-Diese Query für [Access](access) greift auf Ursachen zu, die für den Expertenstandard [Sturzprophylaxe](Sturzprophylaxe) relevante sind.
+Diese Query für [Access](access) greift auf Ursachen zu, die für den Expertenstandard [Sturzprophylaxe](Sturzprophylaxe) relevant sind.
 ```
 {
   "order": "list",
