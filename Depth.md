@@ -1,3 +1,6 @@
+Die Suchtiefe begrenzt die Ausgabe auf eine bestimmte Menge von Elementen. Bei Listen und grundsätzlich bei search, proposal und correlation gibt *depth* als Attribut des SenseQuery an, auf wie viele Ergebnisse die Rückgabe beschränkt werden soll. Die Ergebnisse werden nach Relevanz sortiert, es werden also bei *depth=20* stets die 20 relevantesten Ergebnisse zurückgegeben.
+
+Beim Service [Access](access) können Ergebnisse auch als Baum angefragt werden. Hier bestimmt *depth*, wie viele Ebenen abwärts vom abgefragten Element dem Ergebnis angefügt werden.
 
 **Beispiele**
 
