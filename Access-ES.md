@@ -1,3 +1,26 @@
+Einen Zugriff auf die Liste mit Expertenstandards ermöglicht ein [Access](access) mit folgender Query:
+
+```
+{
+  "order": "list",
+  "mode": 0,
+  "depth": 0,
+  "targetSet": [
+    {
+      "listIndex": 0,
+      "cName": "ExpertenstandardOrdner",
+      "score": "0.0",
+      "apenioStorno": false,
+      "structures": []
+    }
+  ],
+  "attributes": [],
+  "combinatedConcept": [],
+  "text": ""
+}
+```
+
+
 |cName|Label|Infos|
 |:----|:----|:----|
 |ExpertenstandardOrdner |Expertenstandard|Link|
