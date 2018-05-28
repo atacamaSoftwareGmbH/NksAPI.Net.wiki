@@ -13,9 +13,9 @@ Grundsätzlich jedes Element im semantischen Netz des NKS kann als TargetSet gew
 | shapes            | PhaenomenOrdner      | 02  | Ausprägungen der Phänomene       | 
 | causes            | UrsacheOrdner        | 03  | [Ursachen](Ursachen)             |
 | bodylocations     | KoerperOrdner        | 04  | [Körperorte](Körperorte)         | 
-| appliances        | HilfsmittelOrdner    | 05  | [Hilfsmittel](Hilfsmittel)       | 
+| appliances        | HilfsmittelOrd ner    | 05  | [Hilfsmittel](Hilfsmittel)       | 
 
-**Strukturen** in der Basishierarchie ordnen die Elemente eines Kataloges in einem 
+**Ordner** in der Basishierarchie strukturieren die Elemente eines Kataloges in einem 
 Baum:
 
 | catalog           | Lemma, cName         | T-I | Bedeutung                        |
@@ -25,4 +25,5 @@ Baum:
 | bodylocations     | KoerperStructure     | 08  | [Körperorte](Körperorte)         | 
 | appliances        | HilfsmittelStructure | 09  | [Hilfsmittel](Hilfsmittel)       | 
 
+Einzelne **Konzepte** 🔺 sind stets einer Kategorie zugeordnet und haben ein Parentelement aus der Menge der **Ordner** ⚪.
 ![cat_view](/uploads/7039e3c49bca8c17853da13306e1364b/cat_view.PNG)
