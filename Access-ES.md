@@ -77,3 +77,126 @@ Diese Query für [Access](access) greift auf Ursachen zu, die für den Expertens
   "text": ""
 }
 ```
+Nimmt ein Patient Medikamente, so könnte an den NKS eine Anfrage gestellt werden, ob und wenn ja welche Ursache einen Expertenstandard betrifft, wenn "Medikamente" als Text im Ursachenkatalog eingegeben wird:
+
+```
+{
+  "order": "list",
+  "template": {
+    "listIndex": 0,
+    "superType": "",
+    "cat": "",
+    "dom": "",
+    "cName": "template",
+    "uri": "template",
+    "label": "",
+    "multiLabel": [
+      ""
+    ],
+    "labelMap": {
+      "de": ""
+    },
+    "score": "",
+    "signature": "",
+    "parentSignature": "",
+    "apenioStorno": false,
+    "structures": []
+  },
+  "mode": 0,
+  "depth": 0,
+  "targetSet": [
+    {
+      "listIndex": 0,
+      "cName": "UrsacheStructure",
+      "score": "0.0",
+      "apenioStorno": false,
+      "structures": [
+        "ExpertenstandardOrdner"
+      ]
+    },
+    {
+      "listIndex": 0,
+      "cName": "UrsacheOrdner",
+      "score": "0.0",
+      "apenioStorno": false,
+      "structures": [
+        "ExpertenstandardOrdner"
+      ]
+    }
+  ],
+  "attributes": [],
+  "combinatedConcept": [
+    {
+      "listIndex": 0,
+      "cName": "UrsacheStructure",
+      "score": "0.0",
+      "apenioStorno": false,
+      "structures": []
+    }
+  ],
+  "text": "Medikamente"
+}
+```
+
+Die Antwort des NKS könnte nun folgendermaßen aussehen.
+```
+{
+  "warnings": [],
+  "folders": [
+    {
+      "type": "entity",
+      "listIndex": 0,
+      "superType": "UF377",
+      "cat": "UrsacheOrdner",
+      "dom": "http://www.apenio.atacama.de/ta#",
+      "cName": "UA6314",
+      "uri": "http://www.apenio.atacama.de/ta#UA6314",
+      "label": "Einfluss durch Medikamente",
+      "multiLabel": [
+        "Einfluss durch Medikamente"
+      ],
+      "labelMap": {
+        "de": "Einfluss durch Medikamente"
+      },
+      "score": "8.538886",
+      "signature": "U5.1.1.70",
+      "parentSignature": "U5.1.1",
+      "apenioStorno": false,
+      "structures": [
+        "PopPflege_",
+        "ESStu",
+        "C4cPflege_",
+        "LangzeitPflege_",
+        "RehaPflege_",
+        "AkutPflege_",
+        "ExpertenstandardOrdner"
+      ]
+    }
+  ],
+  "requestFormat": "XML",
+  "template": {
+    "listIndex": 0,
+    "superType": "",
+    "cat": "",
+    "dom": "",
+    "cName": "template",
+    "uri": "template",
+    "label": "",
+    "multiLabel": [
+      ""
+    ],
+    "labelMap": {
+      "de": ""
+    },
+    "score": "",
+    "signature": "",
+    "parentSignature": "",
+    "apenioStorno": false,
+    "structures": []
+  }
+}
+```
+Durch das definieren eines Templates, durch das Strukturelemente ausgegeben werden sollen, kann nun direkt abgelesen werden, welchen Expertenstandard die Ursache UA6314 betrifft.
+
+
+
