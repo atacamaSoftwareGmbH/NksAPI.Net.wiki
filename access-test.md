@@ -1,4 +1,4 @@
-**Abfrage ganzer Kataloge**
+**Abfrage ganzer Kataloge (ACC000)**
 
 |ID|Katalog|Modifier|
 |:-----|:-----|:-----| 
