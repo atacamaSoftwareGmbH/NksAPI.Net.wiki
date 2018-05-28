@@ -1,4 +1,4 @@
-Im Beispiel eines [Zugriff einen Expertenstandard](Access ES) wurde das Element "Einfluss durch Medikamente" UA6314 gefunden. Eine Möglich mit diesem Element weiter zu arbeiten ist, diese als Kontextinformation zu nutzen und [Interventionen](Interventionen) abzurufen, die zu dieser Ursache UND dem Expertenstandard [Sturzprophylaxe](Sturzprophylaxe) passen:
+Im Beispiel eines [Zugriff einen Expertenstandard](Access ES) wurde das Element "Einfluss durch Medikamente" UA6314 gefunden. Eine Möglich mit diesem Element weiter zu arbeiten ist, diese als Kontextinformation zu nutzen und [Interventionen](Interventionen) mit dem Service [Link](link) abzurufen, die zu dieser Ursache UND dem Expertenstandard [Sturzprophylaxe](Sturzprophylaxe) passen:
 
 ```
 {
