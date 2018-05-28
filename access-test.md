@@ -13,7 +13,7 @@
 |ID|Katalog|Modifier|
 |:-----|:-----|:-----| 
 |ACC003_0V_0V|V={Katalog}   |V={depth}|
-|ACC003_00_00|Interventions |depth=0 (default)|
+|ACC003_00_00|Interventions |default|
 |ACC003_00_01|Interventions |depth=1|
 |ACC003_00_02|Interventions |depth=2|
 
