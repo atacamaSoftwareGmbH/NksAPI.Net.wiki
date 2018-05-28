@@ -1,4 +1,39 @@
 ```
+{
+  "order": "tree",
+  "mode": 0,
+  "depth": 1,
+  "targetSet": [
+    {
+      "listIndex": 0,
+      "cName": "InterventionOrdner",
+      "score": "0.0",
+      "apenioStorno": false
+    },
+    {
+      "listIndex": 0,
+      "cName": "InterventionStructure",
+      "score": "0.0",
+      "apenioStorno": false
+    }
+  ],
+  "attributes": [],
+  "combinatedConcept": [
+    {
+      "listIndex": 0,
+      "cName": "IF432",
+      "score": "0.0",
+      "apenioStorno": false,
+      "structures": []
+    }
+  ],
+  "text": ""
+}
+
+```
+
+
+```
  root ResonseRoot (Response Root Element)
 . I2.15 IF432 (Grenzen setzen)
 .. I2.15.40 IA2503 (Verstöße gegen die (...) und deren Konsequenzen aufzeigen)
