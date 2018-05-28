@@ -1,6 +1,13 @@
+**Abfrage ganzer Kataloge**
+
 |ID|Katalog|Modifier|
 |:-----|:-----|:-----| 
 |ACC000_0V_0V|V={Katalog}|V={order}|
 |ACC000_00_00|Interventions | as List |
 |ACC000_00_01|Interventions | as Tree |
 |ACC000_00_02|Interventions | as none |
+
+**Abfrage Teilmengen von Katalogen**
+
+
+**Abfrage spezifizierter Elemente**
