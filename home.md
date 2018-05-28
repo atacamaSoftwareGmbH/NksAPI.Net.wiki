@@ -26,7 +26,7 @@
 
 ## Workflow und Module
 - [Leistungserfassung (LE)](Leistungserfassung (LE))
- -[Suche und Zugriff] (Search and Access)
+ - [Suche und Zugriff] (Search and Access)
 - [Assessment (AS)](Assessment (AS))
 - [Pflegepläne (PP)](Pflegepläne (PP))
 - [Expertendstandard Workflows](expertendstandard workflows)
