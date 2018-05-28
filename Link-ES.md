@@ -45,7 +45,8 @@ Im Beispiel eines [Zugriff einen Expertenstandard](Access ES) wurde das Element 
   "text": ""
 }
 ```
-
+Das Result enthält dann eine Liste mit Vorschlägen für [Interventionen](Interventionen). Möglich wäre zum Bespiel auch ein Zugriff durch die [Kettensuche](chain). Hier könnte der 
+Suchtext "Medikament" direkt nach Interventionen ausgewertet werden. Das [Strukturelement](structures)"ESStu" kann in jedem Algorithmus verwendet werden.
 
 ```
 I5.25.4.3 IA2710 (Ausreichende Möglichkeiten zum Festhalten sicherstellen)
