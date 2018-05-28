@@ -20,6 +20,7 @@ Einen Zugriff auf die Liste mit Expertenstandards ermöglicht ein [Access](acces
 }
 ```
 
+Die Liste der Expertenstandards könnte wie in folgender Tabelle dargestellt aussehen. Der cName eines Expertenstandard kann dann z.B. als [Strukturelement](structures) verwendet werden, um [Kataloge](TargetSet) oder ihre Teilmengen nach Expertenstandards allgemein oder speziellen Standards zu filtern:
 
 |cName|Label|Infos|
 |:----|:----|:----|
