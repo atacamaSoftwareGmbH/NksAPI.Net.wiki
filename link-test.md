@@ -37,6 +37,53 @@ Beispiel (Bösartige Tumore der Tonsillen):
 
 **Kontext 3 Elemente, Ziel Intervention, Modus 0 (default) (ACC001_00_VV)**
 
+Beispiel (Schleimhaut des Stomas ist mäßig gerötet, zeigt Bläschen und nässt,
+Totale Kolektomie und Proktokolektomie, Unterbauch):
+
+```
+{
+  "mode": 0,
+  "lang": "de",
+  "returnLang": "de",
+  "depth": 0,
+  "targetSet": [
+    {
+      "listIndex": 0,
+      "cName": "InterventionOrdner",
+      "score": "0.0",
+      "apenioStorno": false,
+      "structures": []
+    }
+  ],
+  "attributes": [],
+  "combinatedConcept": [
+    {
+      "listIndex": 0,
+      "cName": "PC3138",
+      "score": "0.0",
+      "apenioStorno": false,
+      "structures": []
+    },
+    {
+      "listIndex": 0,
+      "cName": "BA101",
+      "score": "0.0",
+      "apenioStorno": false,
+      "structures": []
+    },
+    {
+      "listIndex": 0,
+      "cName": "UA4087",
+      "score": "0.0",
+      "apenioStorno": false,
+      "structures": []
+    }
+  ],
+  "text": ""
+}
+```
+
+
 **Kontext 3 Elemente, Ziel Intervention, Modus 1 (strict) (ACC002_00_VV)**
 
 **Kontext Diagnose (ICD), Ziel Intervention, Modus 0 (default) (ACC003_00_VV)**
