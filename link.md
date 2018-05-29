@@ -21,7 +21,7 @@ Es ist zu empfehlen die Element-Kombinationen bereits im Anfrageobjekt zusammen 
 
 **Beispiele**
 
-LNK_000_00_01: Das Element *"PC1401, Atemgeräusch: Leichter exspiratorischer Stridor"* und *"UA1101, Chronisch obstruktive Lungenkrankheiten (COPD)"* sind in dieser Abfrage als Kontextinforamtion angefügt. Abgefragt werden Interventionen, die zu diesen Elementen passen. 
+Das Element *"PC1401, Atemgeräusch: Leichter exspiratorischer Stridor"* und *"UA1101, Chronisch obstruktive Lungenkrankheiten (COPD)"* sind in dieser Abfrage als Kontextinforamtion angefügt. Abgefragt werden Interventionen, die zu diesen Elementen passen. 
 
 ```
 {
@@ -58,7 +58,7 @@ LNK_000_00_01: Das Element *"PC1401, Atemgeräusch: Leichter exspiratorischer St
 ```
 Bei Modus 0 werden 158 Interventionen vorgeschlagen, die entweder zur Ursache oder zur Ausprägung passen. Der Modus 1 liefert 29 Ergebnisse, die genau auf die Kombination zutreffen.
 
-LE_003_02: Vorschlägen für Interventionen bei einer angefügten Diagnose:
+Vorschläge für Interventionen bei einer angefügten Diagnose:
 
 ```
 {
