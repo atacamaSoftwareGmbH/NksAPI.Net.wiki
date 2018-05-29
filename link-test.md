@@ -130,8 +130,39 @@ Beispiel (Beeinträchtigte Orientierung, Führt teilweise einfache Positionswech
 }
 ```
 
-
-
 **Kontext Diagnose (ICD), Ziel Intervention, Modus 0 (default) (ACC003_00_VV)**
+
+Beispiel (T22.40 Verätzung nicht näher bezeichneten Grades der Schulter und des Armes, ausgenommen Handgelenk und Hand: Teil nicht näher bezeichnet):
+
+```
+{
+  "mode": 1,
+  "lang": "de",
+  "returnLang": "de",
+  "depth": 0,
+  "targetSet": [
+    {
+      "listIndex": 0,
+      "cName": "InterventionOrdner",
+      "score": "0.0",
+      "apenioStorno": false,
+      "structures": []
+    }
+  ],
+  "attributes": [],
+  "combinatedConcept": [
+    {
+      "listIndex": 0,
+      "cName": "T22.40",
+      "score": "0.0",
+      "apenioStorno": false,
+      "structures": []
+    }
+  ],
+  "text": ""
+}
+```
+
+
 
 
