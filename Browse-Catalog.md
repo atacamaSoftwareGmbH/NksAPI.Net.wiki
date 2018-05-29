@@ -108,3 +108,4 @@ Antwort für die Ebene 1: Liste mit Kategorien und Körperorten unter BF81.
 .. B7.15 BA295 (Haut)
 .. B7.2 BF74 (Extremitäten)
 ```
+Eine Darstellung einer Ebene als *list* ist ebenso möglich, wie auch Abfragen, die zum Beispiel nur die (direkten) Blätter einer Kategorie anfordern. Hier muss nur das [TargetSet](TargetSet) *KoerperStructure* aus der Query entfernt werden.
