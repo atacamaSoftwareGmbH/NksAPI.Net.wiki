@@ -25,6 +25,8 @@
   - [Attribute](attributes)
 
 ## Workflow und Module
+- [Kataloge](Catalog Flow)
+ - [Browsen via Access](Browse Catalog)
 - [Leistungserfassung (LE)](Leistungserfassung (LE))
  - [Suche und Zugriff] (Search and Access)
 - [Assessment (AS)](Assessment (AS))
