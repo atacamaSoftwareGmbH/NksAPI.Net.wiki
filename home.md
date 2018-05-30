@@ -25,17 +25,17 @@
   - [Attribute](attributes)
 
 ## Workflow und Module
-- [Kataloge](Catalog Flow)
+- [Kataloge](Catalog%20Flow)
  - [Browsen via Access](Browse Catalog)
-- [Leistungserfassung (LE)](Leistungserfassung (LE))
- - [Suche und Zugriff] (Search and Access)
-- [Assessment (AS)](Assessment (AS))
-- [Pflegepläne (PP)](Pflegepläne (PP))
-- [Expertendstandard Workflows](expertendstandard workflows)
- - [Zugriff auf die ES](Access ES)
- - [Link nach ES](Link ES)
+- [Leistungserfassung (LE)](Leistungserfassung%20(LE))
+ - [Suche und Zugriff](Search%20and%20Access)
+- [Assessment (AS)](Assessment%20(AS))
+- [Pflegepläne (PP)](Pflegepläne%20(PP))
+- [Expertendstandard Workflows](expertendstandard%20workflows)
+ - [Zugriff auf die ES](Access%20ES)
+ - [Link nach ES](Link%20ES)
  - [Sturzprophylaxe](Sturzprophylaxe)
- - [Chronische Wunden](Chronische Wunden)
+ - [Chronische Wunden](Chronische%20Wunden)
 
 ## API's
 - [NKS-Service API](api)
@@ -47,11 +47,11 @@
 
 ## Server
 - [Server und Versionen](server)
-- [Konfiguration Datenbank](Konfiguration Datenbank)
+- [Konfiguration Datenbank](Konfiguration%20Datenbank)
 - [Properties](Properties)
 
 ## Informationen zum Inhalt
-- [Pflegefachsprache apenio](apenio &reg;)
+- [Pflegefachsprache apenio](apenio%20&reg;)
  - [Phänomene](Phänomene)
  - [Interventionen](Interventionen)
  - [Körperorte](Körperorte)
@@ -59,6 +59,6 @@
  - [Hilfsmittel](Hilfsmittel)
 
 ## Workflow GitLab
-- [Wer oder Was ist der *Head of milestone*?](Head of milestone)
-- [Wie erstelle ich ein neues Issue?](How to create issues)
-- [Wie suche nach Issues?](How to find issues)
+- [Wer oder Was ist der *Head of milestone*?](Head%20of%20milestone)
+- [Wie erstelle ich ein neues Issue?](How%20to%20create%20issues)
+- [Wie suche nach Issues?](How%20to%20find%20issues)
