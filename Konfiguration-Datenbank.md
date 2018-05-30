@@ -2,7 +2,8 @@ Die Konfiguration der Datenbanken, mit denen sich ein apenio-NKS verbindet finde
 
 *[SERVER_HOME]*\modules\de\atacama\apenio\nks\JdbcConfig.xml
 
-![jdbcBeispiel](/uploads/6c6db20fe72430a912fc86187c6aaef1/jdbcBeispiel.PNG)
+![jdbcbeispiel](https://user-images.githubusercontent.com/31239752/40719943-6e952adc-6415-11e8-936c-e29dee0d7581.PNG)
+
 
 |Element|Beschreibung|
 |------|------|
@@ -19,11 +20,11 @@ und die Datenbank des NKS mit der priority=0 identisch sein.
 
 Die apenio Datasource ist in der standallone.xml in der Wildfly-Installation zu finden:
 
-![atandallone](/uploads/fbab95d59242dea623e70d7376d828bf/atandallone.PNG)
+![atandallone](https://user-images.githubusercontent.com/31239752/40719987-911023d2-6415-11e8-9f7d-1d87b469bab5.PNG)
 
 Die Datasource ist apenioDS:
 
-![apenioDS](/uploads/38977fa11b8741f9dfa217e80564d8ea/apenioDS.PNG)
+![apeniods](https://user-images.githubusercontent.com/31239752/40719989-932a65c4-6415-11e8-8533-8363aa1b2ab0.PNG)
 
 Um die Konsistenz von NKS und apenio im laufenden Betrieb zu erzwingen, kann der Service
 
