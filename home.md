@@ -62,4 +62,3 @@
 - [Wer oder Was ist der *Head of milestone*?](Head%20of%20milestone)
 - [Wie erstelle ich ein neues Issue?](How%20to%20create%20issues)
 - [Wie suche nach Issues?](How%20to%20find%20issues)
-- Testsection
