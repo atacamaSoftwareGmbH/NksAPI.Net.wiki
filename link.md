@@ -17,7 +17,8 @@ Der Algorithmus kann über den Modus auf zwei verschiedene Arten angesprochen we
 
 Es ist zu empfehlen die Element-Kombinationen bereits im Anfrageobjekt zusammen zu stellen und ggf. einzelne Abfragen im Modus 1 durchzuführen. Sinnvoll kann jeweils eine Abfrage je pflegerischem Phänomen oder Diagnose sein. 
 
-![linkS1](/uploads/cdfbeafbb2e922d20b59de9d2267e4f8/linkS1.PNG)
+![linkS1](https://user-images.githubusercontent.com/31239752/40720519-4f56c3e0-6417-11e8-84d5-9c50bd546ff2.png)
+
 
 **Beispiele**
 

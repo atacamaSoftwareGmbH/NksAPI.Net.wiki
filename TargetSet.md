@@ -26,4 +26,4 @@ Baum:
 | appliances        | HilfsmittelStructure | 09  | [Hilfsmittel](Hilfsmittel)       | 
 
 **Konzepte** 🔺 sind stets genau einer Kategorie ⬜ zugeordnet und haben ein Elternelement aus der Menge der **Ordner** ⚪.
-![cat_view](/uploads/7039e3c49bca8c17853da13306e1364b/cat_view.PNG)
+![cat_view](https://user-images.githubusercontent.com/31239752/40720315-9e3d5074-6416-11e8-8f6f-79ad6d39ce1c.PNG)

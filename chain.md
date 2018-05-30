@@ -48,4 +48,4 @@ Suche nach Interventionen, die mit dem Wort "Endoskopisch" verbunden sind. Das W
 }
 ```
 
-![linkS](/uploads/46383eff97d2711fd00b174fa16150bd/linkS.PNG)
+![links](https://user-images.githubusercontent.com/31239752/40720372-c72118f4-6416-11e8-821f-3144d86d54a8.PNG)

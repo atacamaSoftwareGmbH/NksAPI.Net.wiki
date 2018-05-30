@@ -4,4 +4,4 @@
 |1    | CORE      |	Semantische Korrelationen |
 |2    | BAYES     |	Statistische Korrelationen |
 
-![corr](/uploads/8d01ccaf0b1496a477d64ca377a1c1dc/corr.PNG)
+![corr](https://user-images.githubusercontent.com/31239752/40720409-e99710c8-6416-11e8-9e67-f77df1565152.png)
