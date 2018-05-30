@@ -26,7 +26,7 @@
 
 ## Workflow und Module
 - [Kataloge](Catalog%20Flow)
- - [Browsen via Access](Browse Catalog)
+ - [Browsen via Access](Browse%20Catalog)
 - [Leistungserfassung (LE)](Leistungserfassung%20(LE))
  - [Suche und Zugriff](Search%20and%20Access)
 - [Assessment (AS)](Assessment%20(AS))
