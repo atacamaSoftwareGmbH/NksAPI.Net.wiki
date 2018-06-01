@@ -2,6 +2,7 @@
 
 ## Schnittstellenbeschreibung (Version 2)
  - [REST Services](interface)
+   - [Restaufrufe über POST](POST)
    - [Access über GET](get)
    - [Access über POST](access)
    - [Katalog-Search](search)
