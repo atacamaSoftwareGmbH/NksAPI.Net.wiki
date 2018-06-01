@@ -43,7 +43,7 @@ Um nun einen neuen Branch mit dem Inhalt des Github-Wikis anzulegen benötigen w
 ```
 //Ziehe Informationen vom Remote github
 git fetch github
-//Erstelle neuen Branch github vom Remote/Masterbranch
+//Erstelle neuen Branch github vom github-Remote/Masterbranch
 git checkout -b github github/master
 ```
 
