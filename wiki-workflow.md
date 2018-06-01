@@ -1,5 +1,5 @@
 # Wiki-Workflow
-##Anlegen einer neuen Wiki-Seite
+## Anlegen einer neuen Wiki-Seite
 Wir navigieren zum [Nks-Wiki](https://gitlab01.corp.atacama.de/nks/NksMain/wikis/home) dort wählen wir den Button 
 ![2018-06-01 11_06_23-home wiki nks _ nksmain gitlab](https://user-images.githubusercontent.com/31239752/40832539-dab8c5f8-658b-11e8-84ed-df8d86762f35.png)
 Dort wählt man einen Namen für die neue Seite und bestätigt mit dem Button ![2018-06-01 11_08_06-home wiki nks _ nksmain gitlab](https://user-images.githubusercontent.com/31239752/40832652-162db29c-658c-11e8-8899-08622f9ce926.png)
@@ -11,7 +11,7 @@ gespeichert. Auf einen Artikel kann man über einen Link verweisen.
 [Name-des-Links](name-des-Artikels)
 ```
 
-##Bild in Artikel einfügen
+## Bild in Artikel einfügen
 Um Bilder in einem Wikieintrag einzufügen, müssen sie zunächst bei Github hochgeladen werden. Dafür navigieren wir zu
  den [Github-Issues](https://github.com/atacamaSoftwareGmbH/NksAPI.Net/issues/new). Dort ziehen wir das entsprechende
   Bild in das Kommentartextfeld.
@@ -25,7 +25,7 @@ Um Bilder in einem Wikieintrag einzufügen, müssen sie zunächst bei Github hoc
 Das Fenster kann dann geschlossen werden falls man keine weiteren Bilder hochladen möchte, das Issue sollte nicht 
 gespeichert/submitted werden.
 
-##Verwaltung über Git
+## Verwaltung über Git
 Zunächst müssen wir das Repository von Gitlab beziehen dies geschieht mit dem Befehl:
 
 ```
