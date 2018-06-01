@@ -41,7 +41,9 @@ git remote add github git@github.com:atacamaSoftwareGmbH/NksAPI.Net.wiki.git
 
 Um nun einen neuen Branch mit dem Inhalt des Github-Wikis anzulegen benötigen wir folgende Befehle:
 ```
+//Ziehe Informationen vom Remote github
 git fetch github
+//Erstelle neuen Branch github vom Remote/Masterbranch
 git checkout -b github github/master
 ```
 
@@ -49,12 +51,15 @@ Um nun den Stand des Gitlab-Wiki auf den des Github-Wikis zu kopieren müssen wi
 auf den github-Branch und führt ein Rebase auf den master-Branch aus:
 
 ```
+//Wechsel zu Branch github
 git checkout github
+//Führe ein Rebase vom master- auf den github-Branch aus
 git rebase master
 ```
 
 Mögliche Konflikte werden Behoben und Commitet. Dann kann der github-Branch wieder auf Github gepusht werden:
 
 ```
+//Push auf den gitub-Remote vom github- zum master-Branch
 git push github github:master
 ```
