@@ -53,4 +53,8 @@ git checkout github
 git rebase master
 ```
 
-Mögliche Konflikte werden Behoben und Commitet. Done!
+Mögliche Konflikte werden Behoben und Commitet. Dann kann der github-Branch wieder auf Github gepusht werden:
+
+```
+git push github github:master
+```
