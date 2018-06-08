@@ -8,6 +8,7 @@ Attribute einer Abfrage (Query):
 |depth| definiert die maximale Anzahl der Treffer|
 |mode| Abhängig von Service kann der Algorithmus spezifiziert werden|
 |order| 'tree' oder 'list'|
+|deprecated| 'true' wenn auch veraltete Elemente ausgegeben werden sollen|
 
 Elemente einer Abfrage (Query)
 
