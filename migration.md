@@ -18,6 +18,8 @@ http://[server]:[port]/NksService/rest
 | /ahi             | /v2/search/ahi         | no |  
 | /quip            | /v2/search/correlation  | yes |
 | /proposal        | /v2/search/proposal     | yes |
+| /access/trigger/consistence        | /v2/trigger/content/reload     | no|
+
 
 
 **Migration des Service QuiP (Quick-Planning)**
