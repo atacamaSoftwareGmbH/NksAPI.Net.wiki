@@ -44,7 +44,7 @@
   - [GET-Test](get-test)
   - [ACCESS-Test](access-test)
   - [LINK-Test](link-test)
-  - [apenio-WF-Test](apenio-test)
+    - [apenio-WF-Test](apenio-test)
 - [Wissensdatenbank Schmerz und Demenz](wsd)
 
 ## Server
@@ -60,7 +60,7 @@
   - [Ursachen](Ursachen)
   - [Hilfsmittel](Hilfsmittel)
 
-### Workflow GitLab
+## Workflow GitLab
 - [Wiki-Workflow](wiki-workflow)
 - [Wer oder Was ist der *Head of milestone*?](Head%20of%20milestone)
 - [Wie erstelle ich ein neues Issue?](How%20to%20create%20issues)
