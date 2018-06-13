@@ -13,6 +13,7 @@
    - [Templates](templates)
    - [Migration von V1 auf V2](migration)
    - [Lala und Lulu](lala-lulu)
+   - [Ein netter Tag](A%20nice%20day)
  - [Kommunikationsojekte](Objects)
    - [Anfrage (Query)](Query)
    - [Antwort (Response)](Query)
