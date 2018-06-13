@@ -1,3 +1,11 @@
+Der Service Proposal ist ein komplexer Service, der eine Kombination aus mehreren Algorithmen der semantischen Suche vereint.
+
+|Default-Parameter|Wert|Beschreibung|
+|:----------------|:---|:-----------|
+|MAX_WORD_COMBO|3|Maximale Anzahl der Wort-Vorschläge in einer kombinierten Abfrage|
+
+
+
 **Adresse des Service:**
 ```
 http://[server]:[port]/NksService/rest/v2/search/proposal
@@ -53,4 +61,5 @@ Testfall **LE_002_00_04**
   "text": ""
 }
 ```
+
 
