@@ -1,1 +1,3 @@
 Abfragen an den NKS sind für einfache Zugriffe auf Elemente, Daten oder Strukturen über [GET](get) möglich. Äquivalente Abfragen, die mit Kontextinformationen (z.B. Patientenmerkmalen) spezifiziert werden, sowie komplexe und logische Abfragen werden in einem [Abfrageobjek (Query)](Query) formuliert und an die entsprechende Adresse via [POST](POST) abgesetzt.
+
+![nks_care_modules](/uploads/4d1b3e95bdebdd96782d8193bdbe4b15/nks_care_modules.PNG)
