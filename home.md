@@ -2,7 +2,7 @@
 
 ## Schnittstellenbeschreibung (Version 2)
  - [REST Services](interface)
-   - [Überblick](Overview.md)
+   - [Überblick](Overview)
    - [Restaufrufe über POST](POST)
    - [Access über GET](get)
    - [Access über POST](access)
