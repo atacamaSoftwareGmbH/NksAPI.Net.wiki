@@ -12,11 +12,12 @@
    - [Chain-Search](chain)
    - [Templates](templates)
    - [Migration von V1 auf V2](migration)
-
+   - [Lala und Lulu](lala-lulu)
  - [Kommunikationsojekte](Objects)
    - [Anfrage (Query)](Query)
    - [Antwort (Response)](Query)
    - [Objekte PKMS-Modul](PKMS-Objects)
+
   
  - [Spezifikationen der Anfrage](Query-Specification)
    - [Tiefe (depth)](Depth)
