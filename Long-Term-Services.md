@@ -6,9 +6,11 @@ Aus dem im SIS-Bogen erfassten Texten geführten Interview wird mittels NLP Klas
 http://[server]:[port]/NksService/rest/v2/lt/risk
 ```
 
-In folgenden **Beispiel** wird der Text übermittelt: 
+In folgenden **Beispiel** wird ein Text übermittelt, der eine Beobachtung durch die Pflegekraft ausdrückt:
+
 > Bewohnerin hat Demenz und geht unsicher.
- 
+
+Als Abfrage kann dieser Text nun an den NKS übermittelt werden:
 
 ```
 {
@@ -21,6 +23,12 @@ In folgenden **Beispiel** wird der Text übermittelt:
   "text": "Bewohnerin hat Demenz und geht unsicher."
 }
 ```
+
+Der NKS gibt drei Treffer zurück, die den Schwellenwert (field.sis.risk.riskthreshold) überschritten haben und somit als Risiko klassifiziert wurden:
+
+>  'Sturz_' (100.0685586428482) 
+>  'Inkontinenz_' (100.02464020399681)
+>  'Fehlernährung_' (100.00353729240959)
 
 
 ```
