@@ -1,4 +1,4 @@
-`# H1` **Korrelationen**
+# **Korrelationen**
 
 |Modus|Logik|Beschreibung|
 |:----|:----|:-----------|
