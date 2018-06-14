@@ -6,7 +6,11 @@ Auf die Kataloge kann via definierter Abfragen (Access) zugegriffen werden, oder
 **Access via POST-Service (JSON-Based-Konfiguration)**
 
 Anfrage-URL:
-*http://[server]:[port]/NksService/rest/v2/access/element*
+
+```
+http://[server]:[port]/NksService/rest/v2/access/element
+```
+
 
 Beispiel Anfrage (Query-Test-Id: **ACC002**),
 angefragt wird der Körperorte-Katalog von apenio (KoerperStructure, KoerperOrdner).
