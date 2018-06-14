@@ -6,7 +6,9 @@ Aus dem im SIS-Bogen erfassten Texten geführten Interview wird mittels NLP Klas
 http://[server]:[port]/NksService/rest/v2/lt/risk
 ```
 
-**Beispiel**
+In folgenden **Beispiel** wird der Text übermittelt: 
+> Bewohnerin hat Demenz und geht unsicher.
+ 
 
 ```
 {
