@@ -48,7 +48,7 @@
   - [LINK-Test](link-test)
 - [apenio-WF-Test](apenio-test)
   - [Ad Hoc Interventionen](ahi-test)
-  - [Körperorte](apenio%20bodylocation)
+  - [Körperorte](apenio%20causes)
 - [Wissensdatenbank Schmerz und Demenz](wsd)
 
 ## Server
