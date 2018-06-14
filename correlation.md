@@ -1,3 +1,5 @@
+**Korrelationen**
+
 |Modus|Logik|Beschreibung|
 |:----|:----|:-----------|
 |0    | DEFAULT   |	Kombination aller Korrelationen (empfohlen) |
