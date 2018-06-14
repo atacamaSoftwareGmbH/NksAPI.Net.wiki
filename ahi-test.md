@@ -1,5 +1,6 @@
 # Abbildung von einer Interventionssuche mit Textvorschlägen
 
+# Beispiel aus Apenio
 ![2018-06-14 14_16_09-apenio teststation](https://user-images.githubusercontent.com/31239752/41413320-0652c7ca-6fe3-11e8-9a17-d1f4eae3741b.png)
 
 ## Zugriff auf den Service
@@ -194,3 +195,55 @@ http://{server}:{port}/NksService/rest/v2/search/proposal
 }
 
 ```
+
+# Abbildung einer Interventionssuche im Katalog
+
+## Beispiel aus Apenio
+![2018-06-14 18_22_21-apenio teststation](https://user-images.githubusercontent.com/31239752/41425052-e99ae172-6fff-11e8-8c25-94d89a2b2a39.png)
+
+## Zugriff auf den Service
+
+´´´
+http:/{server}:{port}/NksService/rest/v2/search/catalog
+´´´
+
+## Anfrage als Query
+
+´´´
+{
+  "order": null,
+  "lang": "de",
+  "depth": 20,
+  "targetSet": [
+    {
+      "cName": "UrsacheOrdner",
+      "structures": [
+        "AkutPflege_"
+      ],
+    }
+  ],
+  "attributes": [
+    {
+      "cName": "ÄltereAlter_",
+    },
+    {
+      "cName": "WeiblichGeschlecht_",
+    }
+  ],
+  "combinatedConcept": [
+    {
+      "cName": "TA11.0",
+    }
+  ],
+  "text": "Verba",
+  "mode": 0,
+  "deprecated": false
+}
+´´´
+
+## Antwort der Anfrage
+
+´´´
+
+´´´
+
