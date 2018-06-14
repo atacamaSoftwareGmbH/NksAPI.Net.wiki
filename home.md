@@ -21,7 +21,7 @@
 
   
  - [Spezifikationen der Anfrage](Query-Specification)
-   - [Tiefe (depth)](Depth)
+   - [Suchtiefe (depth)](Depth)
  - [Kataloge, Zielmengen, Strukturen (TargetSet)](TargetSet)
    - [Konzepte](combinatedConcepts)
    - [Strukturelemente](structures)
