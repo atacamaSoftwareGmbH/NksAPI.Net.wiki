@@ -9,7 +9,7 @@
    - [Katalog-Search](search)
    - [Link](link)
    - [Proposal](proposal)
-   - [Correlation](correlation)
+   - [Korrelationen (Correlation)](correlation)
    - [Chain-Search](chain)
    - [Templates](templates)
    - [Migration von V1 auf V2](migration)
