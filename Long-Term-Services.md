@@ -34,7 +34,19 @@ Der NKS gibt drei Treffer zurück, die den Schwellenwert (field.sis.risk.riskthr
 'Fehlernährung_' (100.00353729240959)
 ```
 
+## SIS-spezifische Maßnahmenplanung (Ltci)
+
+Die Komplexe Methode Ltci kombiniert eine Eine Freitext-Suche in Interventionen
+(Wenn ein Suchtext übergeben wird) und einen Correlation-Poposal, wenn ohne Suchtext
+auf Interventionen bestimmter Struktur zugegriffen werden soll.
+
+Die Methode ist ein Anwendungsspezifischer Spezialfall und kann bereits durch die Kombination einer [Katalogsuche](search) und strukturierten Abfragen für Interventionen
+über [Access](access) oder [Proposal](proposal) besser abgebildet werden. 
+
+Im Ltci ist es nicht möglich, bei der Freitextsuche Interventionen zu strukturieren oder Attribute anzufügen, da diese bei Eingabe eines Textes ignoriert werden.
+
+
+
 ```
 http://[server]:[port]/NksService/rest/v2/lt/ltci
 ```
-
