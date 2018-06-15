@@ -48,7 +48,7 @@
   - [ACCESS-Test](access-test)
   - [LINK-Test](link-test)
 - [apenio-WF-Test](apenio-test)
-  - [Ad Hoc Interventionen](apenio%20interventions)
+  - [Interventionen](apenio%20interventions)
   - [Ursachen](apenio%20causes)
 - [Wissensdatenbank Schmerz und Demenz](wsd)
 
