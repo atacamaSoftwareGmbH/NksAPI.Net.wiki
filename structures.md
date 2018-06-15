@@ -44,3 +44,16 @@ Sie können jedem targetSet zugefügt werden, unabhängig davon, welcher Service
 
 **Hinweis zur Verwendung als UND/ODER:**
 Sollen sowohl Langzeitpflegemaßnahmen, als auch Akutmaßnahmen erwartet werden (ODER-Verknüpfung), so kann InterventionOrdner zweimal als targetSet eingefügt werden, einmal mit LangzeitPflege_ und einmal mit AkutPflege_ als Struktur-Element. Die TargetSet und ihre Struktur bzw. Eigenschaften können so beliebig durch UND/ODER-Konjunktionen zusammengestellt werden.
+
+### Spezifische Strukturen
+
+**SIS-Strukturen aus der Langzeitpflege:**
+
+| Name der Structure | Beschreibung|
+| :----------- | :------ |
+| SIS1KognitionKommunikation_| Themenbereich Kognition und Kommunikation|
+| SIS2MobilitaetBeweglichkeit_|  Themenbereich Mobilität und Beweglichkeit |
+|SIS3Krankheitsbezug_ | Themenbereich Krankheiten und Medikamente|
+| SIS4Selbstversorgung_|  Themenbereich Selbstversorgung |
+| SIS5Soziales_| Themenbereich Soziales|
+| SIS6Wohnen_| Themenbereich Wohnen|
