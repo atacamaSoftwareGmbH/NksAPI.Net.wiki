@@ -1,6 +1,6 @@
 # Abbildung von einer Interventionssuche mit Textvorschlägen
 
-# Beispiel aus Apenio
+# Beispiel aus Apenio&#174;
 ![2018-06-14 14_16_09-apenio teststation](https://user-images.githubusercontent.com/31239752/41413320-0652c7ca-6fe3-11e8-9a17-d1f4eae3741b.png)
 
 ## Zugriff auf den Service
