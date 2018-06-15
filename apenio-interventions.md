@@ -210,7 +210,7 @@ NKsResponse response = await builder.Execute();
 
 # Abbildung einer Interventionssuche im Katalog
 
-## Beispiel aus Apenio
+## Beispiel aus Apenio<sup>&reg;</sup>
 ![2018-06-14 18_22_21-apenio teststation](https://user-images.githubusercontent.com/31239752/41425052-e99ae172-6fff-11e8-8c25-94d89a2b2a39.png)
 
 ## Zugriff auf den Service
@@ -440,7 +440,7 @@ NksResponse response = await builder.Execute();
 ```
 # Umsetzen von Ad Hoc Interventionsvorschläge
 
-## Beispiel aus Apenio
+## Beispiel aus Apenio<sup>&reg;</sup>
 ![2018-06-15 13_15_23-apenio teststation](https://user-images.githubusercontent.com/31239752/41465466-7d56ba6e-709e-11e8-83c5-a8e99c9c720a.png)
 
 ## Zugriff auf den Service
