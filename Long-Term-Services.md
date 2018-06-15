@@ -114,5 +114,41 @@ IA2797 (Zimmer des Verstorbenen angemessen herrichten)
 IA1759 (Beim Bett herrichten unterstützen)
 ```
 
+In der Planung wird zwischen Interventionen der Grundpflege und solchen der Behandlungspflege unterschieden. nach Relevanz sortierte Interventionen aus
+letzerem Bereich können folgendermaßen angefragt werden (Test LTC002_00_01):
 
+````
+{
+  "mode": 0,
+  "depth": 0,
+  "deprecated": false,
+  "targetSet": [
+    {
+      "listIndex": 0,
+      "cName": "InterventionOrdner",
+      "score": "0.0",
+      "apenioStorno": false,
+      "structures": [
+        "BehandlungPflege_"
+      ]
+    }
+  ],
+  "text": ""
+}
+```
+
+Die Antwort für die relevantesten 10 Interventionen könnte dann folgende Elemente enthalten:
+
+```
+0.0336 IA82 (Puls messen)
+0.0297 IA85 (Temperatur messen)
+0.0289 IA83 (Vitalzeichen messen)
+0.0220 IA1 (Infusion verabreichen)
+0.0196 IA1472 (Infusionsgabe überwachen)
+0.0177 IA617 (Infusionsflasche wechseln)
+0.0164 IA103 (Blutzucker messen)
+0.0146 IA334 (Medikamente stellen)
+0.0145 IA97 (Körpergewicht messen)
+
+```
 
