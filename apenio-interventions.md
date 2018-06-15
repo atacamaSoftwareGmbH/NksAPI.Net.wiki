@@ -35,6 +35,19 @@ http://{server}:{port}/NksService/rest/v2/search/proposal
   "deprecated": false
 }
 ```
+## Anfrage mittels Query-API in C#
+
+```
+SimpleQueryBuilder builder = Nks.NewConnection(Server).PrepareRequest().Search().Proposal()
+                .CreateSimpleQuery()
+                .AddTargets()
+                    .Interventions().AddStructure("AkutPflege_").Done()
+                    .InterventionsBundle().AddStructure("AkutPflege_").Done()
+                .Done()
+                .SetDepth(10)
+                .SetSearchText("Verba");
+NKsResponse response = await builder.Execute();
+```
 
 ## Antwort der Anfrage
 
@@ -240,6 +253,25 @@ http:/{server}:{port}/NksService/rest/v2/search/catalog
 }
 ```
 
+## Anfrage mittels Query-API in C#
+
+```
+SimpleQueryBuilder builder = Nks.NewConnection(Server).PrepareRequest().Search().Catalog()
+                .CreateSimpleQuery()
+                .AddTargets()
+                    .Interventions().AddStructure("AkutPflege_").Done()
+                    .InterventionsBundle().AddStructure("AkutPflege_").Done()
+                .Done()
+                .AddAttributes()
+                    .Aged()
+                    .Female()
+                .Done()
+                .AddConcept("TA11.0").Done()
+                .SetSearchText("Oberfl")
+                .SetDepth(20);
+NksResponse response = await builder.Execute();
+```
+
 ## Antwort der Anfrage
 
 ```
@@ -405,4 +437,218 @@ http:/{server}:{port}/NksService/rest/v2/search/catalog
     "size": 11
   }
 }
+```
+# Umsetzen von Ad Hoc Interventionsvorschläge
+
+## Beispiel aus Apenio
+![2018-06-15 13_15_23-apenio teststation](https://user-images.githubusercontent.com/31239752/41465466-7d56ba6e-709e-11e8-83c5-a8e99c9c720a.png)
+
+## Zugriff auf den Service
+
+```
+http://{server}:{port}/NksService/rest/v2/search/ahi
+```
+
+## Abfrage als Query
+
+```
+{
+  "order": null,
+  "lang": "de",
+  "depth": 10,
+  "targetSet": [
+    {
+      "cName": "InterventionOrdner",
+      "structures": [
+        "AkutPflege_"
+      ],
+    },
+    {
+      "cName": "InterventionBundleOrdner",
+      "structures": [
+        "AkutPflege_"
+      ],
+    }
+  ],
+  "attributes": null,
+  "combinatedConcept": [
+    {
+      "cName": "PC1115"
+    },
+    {
+      "cName": "TA2.0"
+    },
+    {
+      "cName": "UA0"
+    },
+    {
+      "cName": "BA293"
+    },
+    {
+      "cName": "PA50"
+    }
+  ],
+  "mode": 0,
+  "deprecated": false
+}
+```
+
+## Anfrage mittels Query-API in C#
+
+```
+SimpleQueryBuilder builder = Nks.NewConnection(Server).PrepareRequest().Search().AdHocIntervention()
+                .CreateSimpleQuery()
+                .AddTargets()
+                    .Interventions().AddStructure("AkutPflege_").Done()
+                    .InterventionsBundle().AddStructure("AkutPflege_").Done()
+                .Done()
+                .AddConcept("PC1115").Done()
+                .AddConcept("TA2.0").Done()
+                .AddConcept("UA0").Done()
+                .AddConcept("BA293").Done()
+                .AddConcept("PA50").Done()
+                .SetDepth(10);
+            NksResponse response =  await builder.Execute();
+```
+
+## Antwort der Anfrage
+
+```
+{
+  "result": {
+    "warnings": [],
+    "folders": [
+      {
+        "type": "entity",
+        "superType": "IF673",
+        "cat": "InterventionOrdner",
+        "dom": "http://www.apenio.atacama.de/ta#",
+        "cName": "IA1800",
+        "label": "Bei der Benutzung des Steckbeckens unterstützen",
+        "multiLabel": [
+          "Bei der Benutzung des Steckbeckens unterstützen"
+        ],
+        "labelMap": {
+          "de": "Bei der Benutzung des Steckbeckens unterstützen",
+          "DEP_EN": "support with use of toilet chair / urinal",
+          "DEP_FR": ""
+        }
+      },
+      {
+        "type": "entity",
+        "superType": "IF71",
+        "cat": "InterventionOrdner",
+        "dom": "http://www.apenio.atacama.de/ta#",
+        "cName": "IA2236",
+        "label": "Inkontinenzmaterial bereitstellen",
+        "multiLabel": [
+          "Inkontinenzmaterial bereitstellen"
+        ],
+        "labelMap": {
+          "de": "Inkontinenzmaterial bereitstellen",
+          "DEP_EN": "",
+          "DEP_FR": ""
+        }
+      },
+      {
+        "type": "entity",
+        "superType": "IF746",
+        "cat": "InterventionOrdner",
+        "dom": "http://www.apenio.atacama.de/ta#",
+        "cName": "IA2034",
+        "label": "Intimpflege vollständig übernehmen",
+        "multiLabel": [
+          "Intimpflege vollständig übernehmen"
+        ],
+        "labelMap": {
+          "de": "Intimpflege vollständig übernehmen",
+          "DEP_EN": "",
+          "DEP_FR": ""
+        }
+      },
+      {
+        "type": "entity",
+        "superType": "IF671",
+        "cat": "InterventionOrdner",
+        "dom": "http://www.apenio.atacama.de/ta#",
+        "cName": "IA2173",
+        "label": "Zur Toilette begleiten",
+        "multiLabel": [
+          "Zur Toilette begleiten"
+        ],
+        "labelMap": {
+          "de": "Zur Toilette begleiten",
+          "DEP_EN": "accompany to bathroom",
+          "DEP_FR": ""
+        }
+      },
+      {
+        "type": "entity",
+        "superType": "IF50",
+        "cat": "InterventionOrdner",
+        "dom": "http://www.apenio.atacama.de/ta#",
+        "cName": "IA193",
+        "label": "Behälter unter Toilettenstuhl leeren",
+        "multiLabel": [
+          "Behälter unter Toilettenstuhl leeren"
+        ],
+        "labelMap": {
+          "de": "Behälter unter Toilettenstuhl leeren",
+          "DEP_EN": "empty container under toilet chair",
+          "DEP_FR": ""
+        }
+      },
+      {
+        "type": "entity",
+        "superType": "IF50",
+        "cat": "InterventionOrdner",
+        "dom": "http://www.apenio.atacama.de/ta#",
+        "cName": "IA190",
+        "label": "Urinflasche leeren",
+        "multiLabel": [
+          "Urinflasche leeren"
+        ],
+        "labelMap": {
+          "de": "Urinflasche leeren",
+          "DEP_EN": "empty urinal / bedpan",
+          "DEP_FR": ""
+        }
+      },
+      {
+        "type": "entity",
+        "superType": "IF841",
+        "cat": "InterventionOrdner",
+        "dom": "http://www.apenio.atacama.de/ta#",
+        "cName": "IA1",
+        "label": "Infusion verabreichen",
+        "multiLabel": [
+          "Infusion verabreichen"
+        ],
+        "labelMap": {
+          "de": "Infusion verabreichen",
+          "DEP_EN": "administer infusion",
+          "DEP_FR": ""
+        }
+      },
+      {
+        "type": "entity",
+        "superType": "IF518",
+        "cat": "InterventionOrdner",
+        "dom": "http://www.apenio.atacama.de/ta#",
+        "cName": "IA2929",
+        "label": "Nächtlichen Kontrollgang durchführen",
+        "multiLabel": [
+          "Nächtlichen Kontrollgang durchführen"
+        ],
+        "labelMap": {
+          "de": "Nächtlichen Kontrollgang durchführen",
+          "DEP_EN": "",
+          "DEP_FR": ""
+        }
+      }
+    ],
+    "size": 8
+  }
+}
+
 ```
