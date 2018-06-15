@@ -38,20 +38,19 @@ Der NKS gibt drei Treffer zurück, die den Schwellenwert (field.sis.risk.riskthr
 
 Die Komplexe Methode Ltci kombiniert eine Eine Freitext-Suche in Interventionen
 (Wenn ein Suchtext übergeben wird) und einen Correlation-Poposal, wenn ohne Suchtext
-auf Interventionen bestimmter Struktur zugegriffen werden soll.
+auf Interventionen bestimmter [Struktur](structures) zugegriffen werden soll. Letztere wird mit einem Element aus den SIS-Bereichen beschrieben und in der Ausgabe, sofern ML aktiv ist, nach Relevanz geordnet.
 
 Die Methode ist ein Anwendungsspezifischer Spezialfall und kann bereits durch die Kombination einer [Katalogsuche](search) und strukturierten Abfragen für Interventionen
-über [Access](access) oder [Proposal](proposal) besser abgebildet werden. 
+über [Access](access) oder [Korrelationen (correlation) genauer abgebildet werden. 
 
 Im Ltci ist es nicht möglich, bei der Freitextsuche Interventionen zu strukturieren oder Attribute anzufügen, da diese bei Eingabe eines Textes ignoriert werden.
-
 
 
 ```
 http://[server]:[port]/NksService/rest/v2/lt/ltci
 ```
 
-Beispiel einer Abfrage von Maßnahmen mit einem Suchtext (Test LTC000_00_0V):
+**Beispiel** einer Abfrage von Maßnahmen mit einem Suchtext (Test LTC000_00_0V):
 
 ```
 {
@@ -77,3 +76,43 @@ Der Suchtext lautet "am Bett" die ersten 10 Ergebnisse (geordnet nach Score) kö
 0.0442  IA2135 (Auffangmatratze vor das Bett legen)
 
 ```
+
+**Beispiel** einer Abfrage von Maßnahmen im SIS-Bereich Wohnen (Test LTC001_00_0V):
+
+```
+{
+  "mode": 0,
+  "depth": 0,
+  "deprecated": false,
+  "targetSet": [
+    {
+      "listIndex": 0,
+      "cName": "InterventionOrdner",
+      "score": "0.0",
+      "apenioStorno": false,
+      "structures": [
+        "SIS6Wohnen_"
+      ]
+    }
+  ],
+  "text": ""
+}
+```
+
+Die Interventionen sind zum Einen dem Bereich *SIS6Wohnen_* zugeordnet, entsprechen also mindestens dieser [Struktur](structures). Weiterhin werden diese (soweit das ML-Modul aktiv ist) nach ihrer statistischen Relevanz angeordnet. Eine Ergebnisliste könnte wie folgt aussehen:
+
+```
+IA2269 (Schutzkleidung bei Betreten / Verlassen des Zimmers, der Wohnung an- / ausziehen)
+IA614 (Bettwäsche teilweise wechseln)
+IA615 (Bettwäsche vollständig wechseln)
+IA324 (Schutzkleidung und Handschuhe bereitstellen)
+IA2133 (Klingel erklären und erreichbar hinlegen)
+IA1536 (Einhaltung der Hygienemaßnahmen kontrollieren)
+IA2059 (Bett herrichten vollständig übernehmen)
+IA292 (Matratze oder Bett wechseln)
+IA2797 (Zimmer des Verstorbenen angemessen herrichten)
+IA1759 (Beim Bett herrichten unterstützen)
+```
+
+
+
