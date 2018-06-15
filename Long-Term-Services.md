@@ -51,7 +51,18 @@ Im Ltci ist es nicht möglich, bei der Freitextsuche Interventionen zu strukturi
 http://[server]:[port]/NksService/rest/v2/lt/ltci
 ```
 
-Beispiel einer Abfrage von Maßnahmen mit einem Suchtext:
+Beispiel einer Abfrage von Maßnahmen mit einem Suchtext (Test LTC000_00_0V):
+
+```
+{
+  "mode": 0,
+  "depth": 0,
+  "deprecated": false,
+  "text": "am Bett"
+}
+```
+
+Der Suchtext lautet "am Bett" die ersten 10 Ergebnisse (geordnet nach Score) könnten folgendermaßen aussehen:
 
 ```
 0.0913  IA3390 (Sichern von Bremsen am Nachttisch, Rollstuhl und/oder Bett)
