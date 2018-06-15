@@ -50,3 +50,19 @@ Im Ltci ist es nicht möglich, bei der Freitextsuche Interventionen zu strukturi
 ```
 http://[server]:[port]/NksService/rest/v2/lt/ltci
 ```
+
+Beispiel einer Abfrage von Maßnahmen mit einem Suchtext:
+
+```
+0.0913  IA3390 (Sichern von Bremsen am Nachttisch, Rollstuhl und/oder Bett)
+0.2541  IA2033 (Transfer Bett / Sessel / Bett unter Einsatz von Hilfsmitteln vollständig übernehmen)
+0.1012  IA1759 (Beim Bett herrichten unterstützen)
+0.0918  IA166 (Genitalspülungen im Bett durchführen)
+0.0698  IA2059 (Bett herrichten vollständig übernehmen)
+0.0712  IA3249 (Teilkörperwäsche im Bett unterstützen)
+0.0355  IA3031 (Mikromobilisation im Bett unterstützen)
+0.0676 IA292 (Matratze oder Bett wechseln)
+0.0528  IA3208 (Ergänzende Teilkörperwäsche im Bett übernehmen)
+0.0442  IA2135 (Auffangmatratze vor das Bett legen)
+
+```
