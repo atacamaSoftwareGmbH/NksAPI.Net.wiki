@@ -46,6 +46,17 @@ Sie können jedem targetSet zugefügt werden, unabhängig davon, welcher Service
 Sollen sowohl Langzeitpflegemaßnahmen, als auch Akutmaßnahmen erwartet werden (ODER-Verknüpfung), so kann InterventionOrdner zweimal als targetSet eingefügt werden, einmal mit LangzeitPflege_ und einmal mit AkutPflege_ als Struktur-Element. Die TargetSet und ihre Struktur bzw. Eigenschaften können so beliebig durch UND/ODER-Konjunktionen zusammengestellt werden.
 
 ### Spezifische Strukturen
+BehandlungPflege_
+ * 
+ * AllgemeinPflege_
+ * UnbestimmtPflege_
+**Arten von pflegerischen Interventionen:**
+| Name der Structure | Beschreibung|
+| :----------- | :------ |
+| GrundPflege_| Pflege eines Menschen bezüglich seiner grundsätzlichen Bedürfnisse (z.B. Körperpflege)|
+| AllgemeinPflege_| Pflege ohne spezifischen Themenbezug|
+| BehandlungPflege_| Pflege die in besonderem therapeutischen Zusammenhang steht|
+| UnbestimmtPflege_| Pflege die nicht spezifiziert wurde|
 
 **SIS-Strukturen aus der Langzeitpflege:**
 
