@@ -1,6 +1,6 @@
 # Abbildung von einer Interventionssuche mit Textvorschlägen
 
-# Beispiel aus Apenio<sup>&reg;</sup> 
+# Beispiel aus apenio<sup>&reg;</sup> 
 ![2018-06-14 14_16_09-apenio teststation](https://user-images.githubusercontent.com/31239752/41413320-0652c7ca-6fe3-11e8-9a17-d1f4eae3741b.png)
 
 ## Zugriff auf den Service
@@ -210,7 +210,7 @@ NKsResponse response = await builder.Execute();
 
 # Abbildung einer Interventionssuche im Katalog
 
-## Beispiel aus Apenio<sup>&reg;</sup>
+## Beispiel aus apenio<sup>&reg;</sup>
 ![2018-06-14 18_22_21-apenio teststation](https://user-images.githubusercontent.com/31239752/41425052-e99ae172-6fff-11e8-8c25-94d89a2b2a39.png)
 
 ## Zugriff auf den Service
@@ -440,7 +440,7 @@ NksResponse response = await builder.Execute();
 ```
 # Umsetzen von Ad Hoc Interventionsvorschläge
 
-## Beispiel aus Apenio<sup>&reg;</sup>
+## Beispiel aus apenio<sup>&reg;</sup>
 ![2018-06-15 13_15_23-apenio teststation](https://user-images.githubusercontent.com/31239752/41465466-7d56ba6e-709e-11e8-83c5-a8e99c9c720a.png)
 
 ## Zugriff auf den Service

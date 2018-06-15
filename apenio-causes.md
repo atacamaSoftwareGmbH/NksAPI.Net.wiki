@@ -1,7 +1,7 @@
 # Abbildung von einer Ursachensuche mit Textvorschlägen
 Mittels des search/proposal Services lässt sich eine Liste von Text und Elementvorschlägen realisieren.
 
-## Beispiel aus Apenio<sup>&reg;</sup>
+## Beispiel aus apenio<sup>&reg;</sup>
 ![2018-06-13 16_01_50-apenio teststation](https://user-images.githubusercontent.com/31239752/41356058-45e73080-6f23-11e8-935e-20bfbd3a8bad.png)
 
 ## Abfrage als Query
@@ -107,7 +107,7 @@ NksResponse response = await builder.Execute();
 
 #Abbildung einer Ursachensuche im Katalog
 
-## Beispiel aus Apenio<sup>&reg;</sup>
+## Beispiel aus apenio<sup>&reg;</sup>
 
 ![2018-06-14 11_26_15-apenio teststation](https://user-images.githubusercontent.com/31239752/41405577-56ad9c68-6fca-11e8-960b-80b429d6cdd8.png)
 
