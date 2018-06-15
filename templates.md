@@ -35,7 +35,7 @@ Terminale Daten, die das Element enthält (z.B. Pflegeminuten)
 Unmittelbare Relationen des Elements auf andere Elemente des NKS
 
 
-Beispiele für Templates in Java und C# finden sich auch unter https://github.com/atacamaSoftwareGmbH.
+Beispiele für Templates in Java und C\# finden sich auch unter https://github.com/atacamaSoftwareGmbH.
 
 Beispiel eines Templates in einer komplexen Abfrage: 
 

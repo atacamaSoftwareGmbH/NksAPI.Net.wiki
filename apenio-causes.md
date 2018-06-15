@@ -27,7 +27,7 @@ Mittels des search/proposal Services lässt sich eine Liste von Text und Element
 ```
 
 
-## Anfrage mittels Query-API in C#
+## Anfrage mittels Query-API in C\#
 ```
 SimpleQueryBuilder builder = Nks.NewConnection().PrepareRequest().Search().Proposal()
                 .CreateSimpleQuery()
@@ -145,7 +145,7 @@ NksResponse response = await builder.Execute();
 }
 ```
 
-## Anfrage mittels Query-API in C#
+## Anfrage mittels Query-API in C\#
 
 ```
 SimpleQueryBuilder builder = Nks.NewConnection(Server).PrepareRequest().Search().Catalog()
