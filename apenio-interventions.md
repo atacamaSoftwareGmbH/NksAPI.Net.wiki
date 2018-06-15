@@ -35,7 +35,7 @@ http://{server}:{port}/NksService/rest/v2/search/proposal
   "deprecated": false
 }
 ```
-## Anfrage mittels Query-API in C\#
+## Anfrage mittels Query-API in C&#35;	
 
 ```
 SimpleQueryBuilder builder = Nks.NewConnection(Server).PrepareRequest().Search().Proposal()
@@ -253,7 +253,7 @@ http:/{server}:{port}/NksService/rest/v2/search/catalog
 }
 ```
 
-## Anfrage mittels Query-API in C\#
+## Anfrage mittels Query-API in C&#35;
 
 ```
 SimpleQueryBuilder builder = Nks.NewConnection(Server).PrepareRequest().Search().Catalog()
@@ -493,7 +493,7 @@ http://{server}:{port}/NksService/rest/v2/search/ahi
 }
 ```
 
-## Anfrage mittels Query-API in C\#
+## Anfrage mittels Query-API in C&#35;
 
 ```
 SimpleQueryBuilder builder = Nks.NewConnection(Server).PrepareRequest().Search().AdHocIntervention()
