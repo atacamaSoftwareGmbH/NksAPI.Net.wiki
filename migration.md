@@ -22,7 +22,9 @@ http://[server]:[port]/NksService/rest
 | /proposal        | /v2/search/proposal     | yes |
 | /access/trigger/consistence        | /v2/trigger/content/reload     | no|
 
+**Migration des Service *search* **
 
+Die Suche "catalog" unterscheidet sich wesentlich von der semantischen Suche "search". Letztere war bis zur NKS Version 1.7.x einzige Suchfunktion auf Kataloge. Sie entspricht in der V2 dem /correlation Service im modus=0.
 
 **Migration des Service QuiP (Quick-Planning)**
 
