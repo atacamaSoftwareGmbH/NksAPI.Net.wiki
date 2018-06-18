@@ -4,6 +4,8 @@ Eine ausführliche Dokumentation der Services befinden sich in diesem Wiki [home
 
 Mit der NKS Version 1.8 erfolgt der Release des REST-Interface V2. Alle Services, die über die Schnittstelle bin Version 1.7.6 genutzt wurden, werden weiterhin unterstützt. Sie sind jedoch ebenfalls in der Version 2 (V2) vorhanden. Es wird empfohlen, V2 zu nutzen.
 
+Für einige Services ergeben sich Änderungen in der Auswertung der Anfrage (Semantische Veränderungen). 
+
 Migrationsübersicht (nur POST):
 http://[server]:[port]/NksService/rest
 
