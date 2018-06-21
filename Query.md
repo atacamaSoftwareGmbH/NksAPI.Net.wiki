@@ -1,3 +1,5 @@
+# Abfrage (Query)
+
 Attribute einer Abfrage (Query):
 
 |Attribute | Beschreibung |
