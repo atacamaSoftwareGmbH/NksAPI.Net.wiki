@@ -21,7 +21,7 @@ Zudem sind die Inhalte von apenio kompatibel mit vielen verwendeten Modellen der
 * Integrität
 * Wahrnehmung / Sinneswahrnehmung
 
-Typen von Phänomenen:
+**Typen von Phänomenen:**
 
 * **Zustands-Phänomenen**:
 Diese Phänomene beschreiben den gegenwärtigen Grad von Gesundheitsproblemen, in dem sich eine Person zu einem bestimmten Zeitpunkt befindet, z.B. Zustand der Wunde.
