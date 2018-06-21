@@ -12,7 +12,7 @@ gespeichert. Auf einen Artikel kann man über einen Link verweisen.
 ```
 ## Externe/Interne Markierung von Dateien
 Interne Dateien sollten nach folgendem Schema aufgebaut werden:
-
+{dateiname}(internal)
 
 ## Bild in Artikel einfügen
 Um Bilder in einem Wikieintrag einzufügen, müssen sie zunächst bei Github hochgeladen werden. Dafür navigieren wir zu
