@@ -2,7 +2,7 @@ In **apenio** können die Pflegephänomene, welche gemeinsame Merkmale und Eigen
 
 Zudem sind die Inhalte von apenio kompatibel mit vielen verwendeten Modellen der Pflegepraxis, sie können entsprechend einem Pflegemodell der Benutzer modifiziert werden. Es handelt sich um eine anpassungsfähige, veränderbares System, welches Anwenderanforderungen folgen kann und soll.
 
-**Pflegephänomene in apenio sind: **
+**Pflegephänomene in apenio sind:** 
 
 * Ausscheidung
 * Kognition
