@@ -28,7 +28,7 @@ Diese Phänomene beschreiben den gegenwärtigen Grad von Gesundheitsproblemen, i
 * **Fähigkeits-Phänomenen**: Diese Phänomene beschreiben den Grad der Beeinträchtigung von Aktivitäten und Partizipation, welche die Bewältigung gesundheitlicher Herausforderungen im alltäglichen Leben ermöglichen oder behindern, z.B. Fähigkeit sich Wissen anzueignen.
 * **Risiko-Phänomenen**: Diese beschreiben die Wahrscheinlichkeit, mit der eine mögliche gesundheitsbeeinträchtigende Situation eintreten kann, wenn entsprechende Faktoren vorhanden sind und keine pflegerischen Gegenmaßnahmen getroffen werden, z.B. Sturzrisiko. 
 
-Den Typen Zustand und Fähigkeit sind Beurteilungsskalen und Ausprägungsgrade zugeordnet.
+Den Typen "Zustand" und "Fähigkeit" sind Beurteilungsskalen und Ausprägungsgrade zugeordnet.
 Risikophänome werden durch eine binäre Skalierung  (vorhanden / nicht vorhanden)  spezifiziert. Bei allen Fähigkeits- und Zustandsphänomenen wird der Grad der Beeinträchtigung durch eine Skalierung (keine bis schwerste Beeinträchtigung) markiert.
 
 Phänomen-Objekt (Beipiel PA100):
