@@ -1,3 +1,5 @@
+# Strukturelemente (structures)
+
 Die Spezifikation einer Entität der [Kataloge, Zielmengen, Strukturen (TargetSet)](TargetSet), die aus der Zielmenge ausgewählt werden soll, kann über Attribute und Strukturen erfolgen.
 
 Die Elemente *structures* innerhalb eines targetSet definieren, welcher Struktur das gefragte/gesuchte Element entsprechen muss, welche Eigenschaften es haben soll. 
