@@ -1,1 +1,22 @@
+Für automatisierte Tests gegen die Schnittstelle steht eine Methode zur Interpretation von
+Test-Pattern-Files zur Verfügung. Test-Pattern-Files sind *.CSV Dateien, die wie folgt aufgebaut sein müssen:
+
+**Reihen 1-4: Metadaten**
+*B1* enthält die [Suchtiefe (depth)](Depth) und *D1* den Modus der [Query](Query). Die Zelle *B2* enthält 
+'TRUE', wenn die Ergebnisse erwartet werden, 'FALSE' wenn die Ergebnisse nicht erwartet
+werden, heißt die Elemente dürfen nicht in der Ergebnisliste enthalten sein.
+
+**Reihen 5-m: Testfälle**
+Jede Reihe in der Tabelle enthält einen Test, in dem die [Anfrage](Query) mit folgenden Werten befüllt wird:
+
+*  Spalte A: [Eine Zielmenge (TargetSet)](TargetSet) 
+*  Spalte B: [Suchtext](search-text) (optional)
+*  Spalte C: [Ein kombiniertes Konzept](Combinations) (optional)
+*  Spalte D: [Ein Attribut](attributes) (optional)
+*  Spalte E: [Ein Strukturelement](TargetSet) (optional)
+*  Ab Spalte F: Erwartete Elemente (Konzept-Namen) 
+
+
+
+
 ![Test-Datei-Struktur](/uploads/fc4e8fb772de860ef53edc289d6c29f5/Test-Datei-Struktur.PNG)
