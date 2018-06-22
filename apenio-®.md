@@ -16,6 +16,6 @@ Folgende Abbildung verdeutlicht die Struktur dieser Inhalte, auf die mittels des
 
 ![Katalog](/uploads/9418b6fd40887164571ba44181f5d2d5/Katalog.PNG)
 
-Jedes Element ist neben seinem Platz in der Kataloghierachie in einem semantischen Netz eingebunden und wird über einen eindeutigen Konzeptnamen identifiziert. Die Klasse, der ein Element zugeordnet ist heißt auch Kategorie, Katalog oder im Kontext einer Abfrage auch [Zielmenge(Targetset)](Targetset).
+Jedes Element ist neben seinem Platz in der Kataloghierachie in einem semantischen Netz eingebunden und wird über einen eindeutigen Konzeptnamen identifiziert. Die Klasse, der ein Element zugeordnet ist heißt auch Kategorie, Katalog oder im Kontext einer Abfrage auch [Zielmenge(Targetset)] (Targetset).
 
 Werden vom apenio NKS andere Klassifikationen oder Terminologien eingebunden, so werden diese auf die gleiche Weise adressiert, wie die Referenz **apenio**.
