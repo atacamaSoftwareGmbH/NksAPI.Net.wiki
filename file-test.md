@@ -16,7 +16,8 @@ Jede Reihe in der Tabelle enthält einen Test, in dem die [Anfrage](Query) mit f
 *  Spalte E: [Ein Strukturelement](TargetSet) (optional)
 *  Ab Spalte F: Erwartete Elemente
 
-
-
-
 ![Test-Datei-Struktur](/uploads/fc4e8fb772de860ef53edc289d6c29f5/Test-Datei-Struktur.PNG)
+
+**Hinweise zur Verwendung in der Testumgebung**
+Um aussagekräftige Tests für Services zu entwickeln ist dringend zu empfehlen die Tabellen immer vorweg gegen den Service [Access über POST](access) zu testen. Schlagen hier Fälle fehl, ist der Zugriff auf Elemente aus der Erwartungsmenge nicht möglich. Jeder Test gegen einen komplexeren Service (z.B. [Proposal](proposal)) wird deswegen fehlschlagen. 
+
