@@ -44,6 +44,7 @@
 ## API's
 - [NKS-Service API](api)
 - [Testsuite](test)
+  - [File-Tests](file-test)
   - [GET-Test](get-test)
   - [ACCESS-Test](access-test)
   - [LINK-Test](link-test)
