@@ -1,5 +1,10 @@
 # **Korrelationen**
 
+```
+http://[server]:[port]/NksService/rest/v2/search/correlation
+```
+
+
 |Modus|Logik|Beschreibung|
 |:----|:----|:-----------|
 |0    | DEFAULT   |	Kombination aller Korrelationen (empfohlen) |
