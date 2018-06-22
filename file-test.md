@@ -1,0 +1,1 @@
+![Test-Datei-Struktur](/uploads/fc4e8fb772de860ef53edc289d6c29f5/Test-Datei-Struktur.PNG)
