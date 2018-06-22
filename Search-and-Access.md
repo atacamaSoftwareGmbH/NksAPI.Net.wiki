@@ -1,3 +1,5 @@
+# Suche und Zugriff
+
 **Beispiel: Suche in Ordnern und Zugriff auf die Ergebnisse als Baum**
 
 Der erste Zugriff erfolgt auf den Service [Katalog-Search](search). Die Query definiert über das [Target](TargetSet) InteventionOrdner, dass Strukturelemente im Bereich Interventionen gesucht werden soll. Als Text wird "Sonden" übergeben:
