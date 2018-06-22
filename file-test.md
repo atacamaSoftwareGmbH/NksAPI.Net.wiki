@@ -14,7 +14,7 @@ Jede Reihe in der Tabelle enthält einen Test, in dem die [Anfrage](Query) mit f
 *  Spalte C: [Ein kombiniertes Konzept](Combinations) (optional)
 *  Spalte D: [Ein Attribut](attributes) (optional)
 *  Spalte E: [Ein Strukturelement](TargetSet) (optional)
-*  Ab Spalte F: Erwartete Elemente (Konzept-Namen) 
+*  Ab Spalte F: Erwartete Elemente (combinatedConcepts)
 
 
 
