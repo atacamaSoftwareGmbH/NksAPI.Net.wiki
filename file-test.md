@@ -64,7 +64,7 @@ Die Output-Dateien heißen wie ihre Input Vorlage, ergänzt durch ein (OK), bzw.
 .../ACE_BOD_CAT_L(FAIL).csv
 ```
 
-Beispiel Inhalt einer Datei mit mindestens einem fehlgeschlagenem Test:
+Beispiel Inhalt einer Datei (Tabelle als *.CSV) mit mindestens einem fehlgeschlagenem Test:
 
 ```
 219;HilfsmittelOrdner;Bade- / Wa;;;, ;FAIL;HA386;
