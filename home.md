@@ -8,7 +8,7 @@
    - [Zugriff (Access) über POST](access)
    - [Katalog-Suche](search)
    - [Service "link"](link)
-   - [Proposal](proposal)
+   - [Service "proposal"](proposal)
    - [Korrelationen (Correlation)](correlation)
    - [Langzeitpflege](Long%20Term%20Services)
    - [Chain-Search](chain)
