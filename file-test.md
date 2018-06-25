@@ -64,4 +64,17 @@ Die Output-Dateien heißen wie ihre Input Vorlage, ergänzt durch ein (OK), bzw.
 .../ACE_BOD_CAT_L(FAIL).csv
 ```
 
+Beispiel Inhalt einer Datei mit mindestens einem fehlgeschlagenem Test:
+
+```
+219;HilfsmittelOrdner;Bade- / Wa;;;, ;FAIL;HA386;
+272;HilfsmittelOrdner;Sessel/Mob;;;, ;FAIL;HA304;
+364;HilfsmittelOrdner;Öl/Wasser;;;, ;FAIL;HA422;
+368;HilfsmittelOrdner;Wasser/Öl;;;, ;FAIL;HA423;
+543;HilfsmittelOrdner;Wasser/Min;;;, ;FAIL;HA641;
+653;HilfsmittelOrdner;Hand-/Gehs;;;, ;FAIL;HA745;
+
+Cases;764;SUM OK;758;SUM FAIL;6
+```
+
 
