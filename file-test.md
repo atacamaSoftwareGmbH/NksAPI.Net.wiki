@@ -42,4 +42,4 @@ Um aussagekräftige Tests für Services zu entwickeln ist dringend zu empfehlen 
 ...\TEST_RES\STR_PHE_CAT_L.csv
 ```
 
-##Ergebnis-Datei (Schema)
+## Ergebnis-Datei (Schema)
