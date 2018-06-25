@@ -1,3 +1,5 @@
+# Zugriff (Access) über GET
+
 **Zugriff auf die Katalogstruktur des NKS GET-Service**
 
 Wurzel der GET-Struktur:
