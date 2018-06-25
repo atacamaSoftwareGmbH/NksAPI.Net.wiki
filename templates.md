@@ -1,4 +1,4 @@
-Jedes Element im NKS bildet einen Knotenpunkt in einem semantischen Netz. Ausgehend von diesem Knoten können beliebig viele Verbindungen zu Daten oder anderen Elementen bestehen. Damit nur der Teil des Knotens an den Client übertragen wird, der im Kontext der Verwendung des Elements interessiert, können einer Abfrage ein Template angefügt werden. Dieses spezifiziert, welche Verbindungen übertragen werden sollen.
+Jedes Element im NKS bildet einen Knotenpunkt in einem semantischen Netz. Ausgehend von diesem Knoten können beliebig viele Verbindungen zu Daten oder anderen Elementen bestehen. Damit nur der Teil des Knotens an den Client übertragen wird, der im Kontext der Verwendung des Elements interessiert, kann einer Abfrage ein Template angefügt werden. Dieses spezifiziert, welche Verbindungen übertragen werden sollen.
 
 Wird kein Template übergeben, so greift das System auf ein Default-Template zurück. Dieses ist variabel und kann sich über die Versionen hinweg entwickeln. Daher ist die Verwendung eines spezifischen Templates zu empfehlen. 
 
