@@ -43,3 +43,18 @@ Um aussagekräftige Tests für Services zu entwickeln ist dringend zu empfehlen 
 ```
 
 ## Ergebnis-Datei (Schema)
+
+Die Dateien werden in Service-Spezifische Ordner auf dem lokalen Dateisystem des Clients abgespeichert. Für das lokale System können die Pfade als Konstanten in der Klasse *TestNamespaces* definiert werden:
+
+```
+/** Root-Ordner des aktuuellen Test-Output (lokales System) */
+public static String TEST_OUTPUT = "C:/TEST1_8";
+
+/** Ordner zum Output Tests ACC */
+public static String TEST_TEXT_SEARCH_OUTPUT = "/ACCESS_FASSADE/";
+	
+/** Ordner zum Output Tests CAT */
+public static String TEST_ACCESS_OUTPUT = "/CAT_FASSADE/";
+```
+
+
