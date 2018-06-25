@@ -11,7 +11,7 @@
    - [Service "proposal"](proposal)
    - [Korrelationen (Correlation)](correlation)
    - [Langzeitpflege](Long%20Term%20Services)
-   - [Chain-Search](chain)
+   - [Service "chain-search"](chain)
    - [Migration von V1 auf V2](migration)
    
  - [Kommunikationsojekte](Objects)
