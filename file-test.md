@@ -22,3 +22,23 @@ Jede Reihe in der Tabelle enthält einen Test, in dem die [Anfrage](Query) mit f
 
 Um aussagekräftige Tests für Services zu entwickeln ist dringend zu empfehlen die Tabellen immer vorweg gegen den Service [Access über POST](access) zu testen. Schlagen hier Fälle fehl, ist der Zugriff auf Elemente aus der Erwartungsmenge nicht möglich. Jeder Test gegen einen komplexeren Service (z.B. [Proposal](proposal)) wird deswegen fehlschlagen. 
 
+**Liste mit File-Tests zur Überprüfung der Kataloge**
+
+```  
+...\TEST_RES\ACE_APP_CAT_L.csv
+...\TEST_RES\ACE_BOD_CAT_L.csv
+...\TEST_RES\ACE_CAU_CAT_L.csv
+...\TEST_RES\ACE_CPB_CAT_L.csv
+...\TEST_RES\ACE_CPL_CAT_L.csv
+...\TEST_RES\ACE_INT_CAT_L.csv
+...\TEST_RES\ACE_PHE_CAT_L.csv
+...\TEST_RES\ACE_PKM_CAT_L.csv
+...\TEST_RES\ACE_SHA_CAT_L.csv
+...\TEST_RES\STR_APP_CAT_L.csv
+...\TEST_RES\STR_BOD_CAT_L.csv
+...\TEST_RES\STR_CAU_CAT_L.csv
+...\TEST_RES\STR_IBU_CAT_L.csv
+...\TEST_RES\STR_INT_CAT_L.csv
+...\TEST_RES\STR_PHE_CAT_L.csv
+```
+
