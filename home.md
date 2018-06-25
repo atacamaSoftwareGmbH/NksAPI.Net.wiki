@@ -7,7 +7,7 @@
    - [Zugriff (Access) über GET](get)
    - [Zugriff (Access) über POST](access)
    - [Katalog-Suche](search)
-   - [Link](link)
+   - [Service "link"](link)
    - [Proposal](proposal)
    - [Korrelationen (Correlation)](correlation)
    - [Langzeitpflege](Long%20Term%20Services)
