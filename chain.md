@@ -1,3 +1,5 @@
+# Service "chain search"
+
 http://[server]:[port]/NksService/rest/v2/search/chain
 
 Suche nach Interventionen, die mit dem Wort "Demenz" verbunden sind. Das Wort Demenz wird global gesucht (thing), Testfall **LE_002_00_01**:
