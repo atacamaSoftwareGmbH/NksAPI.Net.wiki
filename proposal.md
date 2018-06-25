@@ -1,3 +1,5 @@
+# Service "Proposal"
+
 Der Service Proposal ist ein komplexer Service, der eine Kombination aus mehreren Algorithmen der semantischen Suche vereint.
 
 |Default-Parameter|Wert|Beschreibung|
