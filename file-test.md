@@ -57,4 +57,11 @@ public static String TEST_TEXT_SEARCH_OUTPUT = "/ACCESS_FASSADE/";
 public static String TEST_ACCESS_OUTPUT = "/CAT_FASSADE/";
 ```
 
+Die Output-Dateien heißen wie ihre Input Vorlage, ergänzt durch ein (OK), bzw. (FAIL) falls alle Testfälle positiv, oder mindestens ein Testfall gescheitert ist:
+
+```
+.../ACE_BOD_CAT_L(OK).csv
+.../ACE_BOD_CAT_L(FAIL).csv
+```
+
 
