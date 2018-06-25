@@ -39,8 +39,8 @@
 - [Assessment (AS)](Assessment%20(AS))
 - [Pflegepläne (PP)](Pflegepläne%20(PP))
 - [Expertendstandard Workflows](expertendstandard%20workflows)
-  - [Zugriff auf die ES](Access%20ES)
-  - [Link nach ES](Link%20ES)
+  - [Zugriff auf Expertenstandards](Access%20ES)
+  - [Link nach Expertenstandards](Link%20ES)
   - [Sturzprophylaxe](Sturzprophylaxe)
   - [Chronische Wunden](Chronische%20Wunden)
 
