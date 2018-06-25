@@ -10,7 +10,7 @@
    - [Service "link"](link)
    - [Service "proposal"](proposal)
    - [Korrelationen (Correlation)](correlation)
-   - [Langzeitpflege](Long%20Term%20Services)
+   - [Services für Langzeitpflege/Pflegeeinrichtungen (PE)](Long%20Term%20Services)
    - [Service "chain-search"](chain)
    - [Migration von V1 auf V2](migration)
    
