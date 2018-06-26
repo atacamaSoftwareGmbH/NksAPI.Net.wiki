@@ -1,4 +1,4 @@
-# Schmerzmanagement bei akutem Schmerz
+# Schmerzmanagement in der Pflege bei akuten Schmerzen
 
 Das Erleben von akuten Schmerzen hat Auswirkungen auf das physische, psychische und
 auch das soziale Befinden von Patienten/Bewohnern
