@@ -38,3 +38,4 @@ Rede ist, wird darunter der andauernde oder intermittierende Schmerz jedweder Ge
 Unterschiede in der Versorgung werden in der Literaturanalyse und den Kommentierungen der
 Standardkriterien explizit ausgewiesen.
 
+(Quelle: [Auszug aus dem Expertenstandard](https://www.dnqp.de/fileadmin/HSOS/Homepages/DNQP/Dateien/Expertenstandards/Schmerzmanagement_in_der_Pflege_bei_chronischen_Schmerzen/Schmerz-chron_Auszug.pdf))
