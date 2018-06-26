@@ -14,6 +14,7 @@ psychischen Sturzfolgen kann es schließlich zu einer Einschränkung des Bewegun
 kommen und damit schlimmstenfalls zur sozialen Isolation
 
 **Definition**
+
 Im vorliegenden Expertenstandard ist mit Sturzrisiko grundsätzlich das erhöhte Sturzrisiko
 gemeint, das über das alltägliche Risiko zu stürzen, hinausgeht. In Anlehnung an die WHO
 (2007) wird im Expertenstandard die folgende Defi nition zugrunde gelegt:
