@@ -2,7 +2,7 @@ In werden Expertenstandards werden aktuelle pflegewissenschaftliche wie pflegepr
 
 **Ein Pflegeprozess nach Expertenstandard hat einige Vorteile:**
 
-* Erreichnung einer v ergleichbare Pflegequalität
+* Erreichnung einer vergleichbare Pflegequalität
 * Bereits verbindlich für Pflegeheime und Pflegedienste 
 * Einheitliches, international abgestimmtes Vorgehen.
 * Geltung für die stationäre und ambulante Pflege.
@@ -16,7 +16,7 @@ In Deutschland ist das *Deutsche Netzwerk zur Qualitätsentwicklung in der Pfleg
 
 |Bezeichnung| letzte Aktualisierung DNQP | Letzte Aktualisierung NKS |
 |:----------| :----------| :---------- |
-|Dekubitusprophylaxe | 2017| |
+|[Dekubitusprophylaxe](Dekubitusprophylaxe) | 2017| |
 |Entlassungsmanagement |2009| |
 |Schmerzmanagement bei akuten Schmerzen | 2011| |
 |Schmerzmanagement bei chronischen Schmerzen |2015 | |
