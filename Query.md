@@ -1,6 +1,6 @@
-# Abfrage (Query)
+# Anfrage (Query)
 
-Attribute einer Abfrage (Query):
+Attribute einer Anfrage (Query):
 
 |Attribute | Beschreibung |
 |:------|:--------|
@@ -12,7 +12,7 @@ Attribute einer Abfrage (Query):
 |order| 'tree' oder 'list'|
 |deprecated| 'true' wenn auch veraltete Elemente ausgegeben werden sollen|
 
-Elemente einer Abfrage (Query)
+Elemente einer Anfrage (Query)
 
 |Element| Beschreibung |
 |:------|:--------|
