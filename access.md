@@ -1,3 +1,5 @@
+# Zugriff (Access) über POST
+
 **Access via GET-Service (Default-Konfiguration)**
 
 Auf die Kataloge kann via definierter Abfragen (Access) zugegriffen werden, oder auch
