@@ -1,7 +1,7 @@
 # Attribute
 
 | Attribute | Beschreibung | Anmerkung |
-|:----------|:-------------|
+|:----------|:-------------|:----------|
 | NeugeboreneAlter_ | Neugeborener Patient | Alter: 0 - 28 Tage |
 | SäuglingAlter_ | Säugling | Alter: 29 Tage - 1 Jahr |
 | KindAlter_ | Kind | Alter: 1 Jahr - 13 Jahre |
