@@ -8,7 +8,7 @@ Die Datei *nks.properties* befinden sich im main-Verzeichnis des NKS
 
 ```
 
-**1. Einstellungen Global ** 
+** 1. Einstellungen Global ** 
 
 Die globalen Einstellungen betreffen den Modus des Servers. Dieser muss auf 
 apenio eingestellt sein. Alternative Modi werden nur in der Entwicklung und im Test benötigt.
@@ -20,7 +20,7 @@ Die appmodes entsprechen den möglichen Applikationsmodi in apenio®. Sie entsch
 global.appmodes = ak;all;null
 
 
-**2. NB (NaiveBayes)  **
+** 2. NB (NaiveBayes)  **
 
 Hier kann eingestellt werden, ob NKS seinen Models aus den Kundendaten erzeugen soll
 (maschinelles Lernen). Wird diese Einstellung auf true gestellt, muss eine valide Datenbankverbindung bestehen (s. JdbcConfig.xml). Bei false müssen die in nb.model.list spezifizierten Modelle als Dateien im Content-Ordner vorliegen.
