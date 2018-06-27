@@ -17,7 +17,7 @@ In Deutschland ist das *Deutsche Netzwerk zur Qualitätsentwicklung in der Pfleg
 |Bezeichnung| letzte Aktualisierung DNQP | Letzte Aktualisierung NKS |
 |:----------| :----------| :---------- |
 |[Dekubitusprophylaxe](Dekubitusprophylaxe) | 2017| |
-|Entlassungsmanagement |2009| |
+|[Entlassungsmanagement](Entlassungsmanagement) |2009| |
 |Schmerzmanagement bei akuten Schmerzen | 2011| |
 |Schmerzmanagement bei chronischen Schmerzen |2015 | |
 |Sturzprophylaxe |2013 | |
