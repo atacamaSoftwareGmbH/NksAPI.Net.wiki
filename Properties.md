@@ -1,3 +1,5 @@
+# Properties
+
 Über die Einstellungen des NKS können einige Konstanten Instanz-Spezifisch definiert werden.
 Die Datei *nks.properties* befinden sich im main-Verzeichnis des NKS
 
