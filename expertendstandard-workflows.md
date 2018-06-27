@@ -18,13 +18,13 @@ In Deutschland ist das *Deutsche Netzwerk zur Qualitätsentwicklung in der Pfleg
 |:----------| :----------| :---------- |
 |[Dekubitusprophylaxe](Dekubitusprophylaxe) | 2017| |
 |[Entlassungsmanagement](Entlassungsmanagement) |2009| |
-|Schmerzmanagement bei akuten Schmerzen | 2011| |
-|Schmerzmanagement bei chronischen Schmerzen |2015 | |
-|Sturzprophylaxe |2013 | |
-|Förderung der Harnkontinenz |2014 | |
-|Pflege von Menschen mit chronischen Wunden |2015 | |
-|Ernährungsmanagement zur Sicherung und Förderung der oralen Ernährung |2017 | |
-|Beziehungsgestaltung in der Pflege von Menschen mit Demenz | 2018| |
-|Förderung der physiologischen Geburt |2014 | |
+|[Schmerzmanagement bei akuten Schmerzen](Schmerzakut) | 2011| |
+|[Schmerzmanagement bei chronischen Schmerzen](Schmerzchronisch) |2015 | |
+|[Sturzprophylaxe](Sturzprophylaxe) |2013 | |
+|[Förderung der Harnkontinenz](Harnkontinenz) |2014 | |
+|[Pflege von Menschen mit chronischen Wunden](chronische Wunden) |2015 | |
+|[Ernährungsmanagement zur Sicherung und Förderung der oralen Ernährung](Ernährungsmanagement) |2017 | |
+|[Beziehungsgestaltung in der Pflege von Menschen mit Demenz](Demenz) | 2018| |
+|[Förderung der physiologischen Geburt](Geburt) |2014 | |
 
 *Quelle:* https://www.dnqp.de/fileadmin/HSOS/Homepages/DNQP/Dateien/Weitere/Uebersicht_Expertenstandards.pdf
