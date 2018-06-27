@@ -9,6 +9,7 @@ zu nennen ist schwer, da es sich um ein ausgesprochen schambehaftetes, mit Vorur
 besetztes Thema handelt. Viele von Inkontinenz betroffene Menschen suchen keine
 professionelle Hilfe, um ihr Leiden zu verheimlichen oder weil sie glauben, es gehört zum
 normalen Alterungsprozess dazu.
+
 Der Expertenstandard Kontinenzförderung befasst sich mit der Harninkontinenz bei
 erwachsenen Patienten und Bewohnern
 , die inkontinent sind oder zu einer Risikogruppe für
@@ -22,3 +23,5 @@ Bereich der Stuhlinkontinenz wurde im Standard nicht berücksichtigt, da die ein
 Maßnahmen sehr unterschiedlich sind. Auch die sehr spezielle Pflege von Betroffenen mit
 einem Urostoma konnte hier nicht mit einbezogen werden, ohne Gefahr zu laufen, wichtige
 Aspekte vernachlässigen zu müssen. 
+
+(Quelle: [Auszug aus dem Expertenstandard](https://www.dnqp.de/fileadmin/HSOS/Homepages/DNQP/Dateien/Expertenstandards/Foerderung_der_Harnkontinenz_in_der_Pflege/Kontinenz_Akt_Auszug.pdf))
