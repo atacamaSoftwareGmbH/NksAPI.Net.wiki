@@ -43,19 +43,6 @@
 - [Expertendstandard Workflows](expertendstandard%20workflows)
   - [Zugriff auf Expertenstandards](Access%20ES)
   - [Link nach Expertenstandards](Link%20ES)
-- Expertenstandards
-  - [Dekubitusprophylaxe](Dekubitusprophylaxe)
-  - [Entlassungsmanagement](Entlassungsmanagement)
-  - [Schmerzmanagement bei akuten Schmerzen](Schmerzakut)
-  - [Schmerzmanagement bei chronischen Schmerzen](Schmerzchronisch)
-  - [Sturzprophylaxe](Sturzprophylaxe)
-  - [Förderung der Harnkontinenz](Harnkontinenz)
-  - [Chronische Wunden](Chronische%20Wunden)
-  - [Ernährungsmanagement](Ernährungsmanagement)
-  - [Förderung der physiologischen Geburt](Geburt)
-  - [Beziehungsgestaltung bei Demenz](Demenz)
-  - [Erhaltung und Förderung der Mobilität](Mobilität)
-
 
 ## API's
 - [NKS-Service API](api)
@@ -81,6 +68,21 @@
   - [Körperorte](Körperorte)
   - [Ursachen](Ursachen)
   - [Hilfsmittel](Hilfsmittel)
+  - [Standardpflegepläne](Standardpflegepläne)
+- Expertenstandards
+  - [Dekubitusprophylaxe](Dekubitusprophylaxe)
+  - [Entlassungsmanagement](Entlassungsmanagement)
+  - [Schmerzmanagement bei akuten Schmerzen](Schmerzakut)
+  - [Schmerzmanagement bei chronischen Schmerzen](Schmerzchronisch)
+  - [Sturzprophylaxe](Sturzprophylaxe)
+  - [Förderung der Harnkontinenz](Harnkontinenz)
+  - [Chronische Wunden](Chronische%20Wunden)
+  - [Ernährungsmanagement](Ernährungsmanagement)
+  - [Förderung der physiologischen Geburt](Geburt)
+  - [Beziehungsgestaltung bei Demenz](Demenz)
+  - [Erhaltung und Förderung der Mobilität](Mobilität)
+
+
 
 ## Workflow GitLab
 - [Wiki-Workflow](wiki-workflow(internal))
