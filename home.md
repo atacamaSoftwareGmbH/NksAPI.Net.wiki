@@ -62,7 +62,7 @@
 - [Properties](Properties)
 
 ## Informationen zum Inhalt
-- [Pflegefachsprache apenio](apenio%20&reg;)
+- [apenio](apenio%20&reg;)
   - [Phänomene](Phänomene)
   - [Interventionen](Interventionen)
   - [Körperorte](Körperorte)
