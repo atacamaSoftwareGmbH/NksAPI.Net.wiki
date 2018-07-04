@@ -16,7 +16,7 @@ http://[server]:[port]/NksService/rest/v2/access/element
 |Modus|Logik|Beschreibung|
 |:----|:----|:-----------|
 |0    | DEFAULT | Standard-Access-Methode |
-|1    | EQ|	equivalente Apenio-Objekte, falls vorhanden |
+|1    | EQ|	equivalente [Apenio-Objekte](apenio-targets), falls vorhanden |
 
 Beispiel Anfrage (Query-Test-Id: **ACC002**),
 angefragt wird der Körperorte-Katalog von apenio (KoerperStructure, KoerperOrdner).
