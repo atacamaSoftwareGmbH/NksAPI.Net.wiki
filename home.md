@@ -29,6 +29,7 @@
    - [Attribute](attributes)
    - [Suchtext](search-text)
  - [Kataloge, Zielmengen, Strukturen (TargetSet)](TargetSet)
+   - [Apenio-Targets](apenio-targets)
    - [Konzepte](combinatedConcepts)
    - [Strukturelemente](structures)
    - [Attribute](attributes)
