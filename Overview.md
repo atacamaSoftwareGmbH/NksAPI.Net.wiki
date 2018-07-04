@@ -11,8 +11,8 @@ Abfragen an den NKS sind für einfache Zugriffe auf Elemente, Daten oder Struktu
 
 ```mermaid
 graph TD;
-    A-->B(access);
+    A-->[B](access);
     A-->C;
-    B-->D;
+    [B]-->D;
     C-->D;
  ```
