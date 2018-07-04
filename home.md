@@ -1,10 +1,9 @@
 # NKS-Wiki
 
 ## Schnittstellenbeschreibung (Version 2)
+ - [Migration von V1 auf V2](migration)
  - [REST Services](interface)
    - [Überblick](Overview)
-   - [Migration von V1 auf V2](migration)
-
    - [Katalog-Suche](search)
    - [Korrelationen (Correlation)](correlation)
    - [Restaufrufe über POST](POST)
