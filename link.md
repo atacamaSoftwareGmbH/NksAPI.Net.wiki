@@ -21,6 +21,8 @@ Es ist zu empfehlen die Element-Kombinationen bereits im Anfrageobjekt zusammen 
 
 ![linkS1](https://user-images.githubusercontent.com/31239752/40720519-4f56c3e0-6417-11e8-84d5-9c50bd546ff2.png)
 
+**Mögliche Filter:**
+
 
 **Beispiele**
 
