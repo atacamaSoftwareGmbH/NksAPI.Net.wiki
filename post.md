@@ -172,7 +172,7 @@ wie die pflegerische Ursache UA4239. Um das Equivalent abzufragen, wird der *mod
 }
 ```
  
-Die Antwort enhält genau ein Element, nämlich die entsprechende apenio-Ursache UA4239:
+Die Antwort enthält genau ein Element, nämlich die entsprechende apenio-Ursache UA4239:
 
 ```
 UA4239 (Exzision und Resektion von erkranktem Knochengewebe)
