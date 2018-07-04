@@ -4,7 +4,6 @@
  - [Migration von V1 auf V2](migration)
  - [REST Services](interface)
    - [Überblick](Overview)
-      - [Aufrufe über POST](POST)
    - [Katalog-Suche](search)
    - [Korrelationen (Correlation)](correlation)
    - [Service "chain-search"](chain)
