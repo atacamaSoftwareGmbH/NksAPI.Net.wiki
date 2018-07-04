@@ -9,9 +9,10 @@ Abfragen an den NKS sind für einfache Zugriffe auf Elemente, Daten oder Struktu
 
 ![Service-Struktur](/uploads/7ec9f8c8071bb5e9b6a10b440741fd2d/Service-Struktur.PNG)
 
-
+```mermaid ```
 graph TD;
     A-->B;
     A-->C;
     B-->D;
     C-->D;
+ ```
