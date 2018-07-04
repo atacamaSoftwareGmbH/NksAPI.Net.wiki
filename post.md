@@ -142,10 +142,36 @@ Es soll zur Akutpflege und einem Expertenstandard angehören, ist *deutsch* gela
 **Equivalente Konzepte**
 
 
-Der OPS *"5-782.4q
-Partielle Resektion mit Kontinuitätsdurchtrennung und mit Wiederherstellung der Kontinuität : Fibulaschaft"* wird in der Inferenz des NKS equivalent ausgewetet,
-wie die pflegerische Ursache UA4239.
+Der OPS *"5-782.4q Partielle Resektion mit Kontinuitätsdurchtrennung und mit Wiederherstellung der Kontinuität : Fibulaschaft"* wird in der Inferenz des NKS equivalent ausgewetet,
+wie die pflegerische Ursache UA4239. Um das Equivalent abzufragen, wird der *mode=1* gesetzt, so dass nicht auf das Element selbst, sondern auf seine Entsprechung aus [apenio](apenio-targets) zugegriffen wird. Existiert keine Entsprechung, so bleibt die Ergebnismenge leer, eine Query folgendermaßen aussehen:
 
+```
+{
+  "mode": 1,
+  "depth": 0,
+  "deprecated": false,
+  "targetSet": [
+    {
+      "listIndex": 0,
+      "cName": "ApenioKatalog",
+      "score": "0.0",
+      "apenioStorno": false,
+      "structures": []
+    }
+  ],
+  "combinatedConcept": [
+    {
+      "listIndex": 0,
+      "cName": "5-782.4q",
+      "score": "0.0",
+      "apenioStorno": false,
+      "structures": []
+    }
+  ],
+  "text": ""
+}
+```
+ 
 
 ```
 UA4239 (Exzision und Resektion von erkranktem Knochengewebe)
