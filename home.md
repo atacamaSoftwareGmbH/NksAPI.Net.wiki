@@ -12,8 +12,9 @@
    - [Service "link"](link)
    - [Service "proposal"](proposal)
    - [Services für Langzeitpflege/Pflegeeinrichtungen (PE)](Long%20Term%20Services)
-   - [Zugriff (Access) über GET](get)
-   - [Zugriff (Access) über POST](access)
+   - [Zugriff (Access)](access)
+      - [Zugriff (GET)](get)
+      - [Zugriff (POST)](post)
    
    
  - [Kommunikationsojekte](Objects)
