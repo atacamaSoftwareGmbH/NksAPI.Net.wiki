@@ -143,7 +143,7 @@ Es soll zur Akutpflege und einem Expertenstandard angehören, ist *deutsch* gela
 
 
 Der OPS *"5-782.4q Partielle Resektion mit Kontinuitätsdurchtrennung und mit Wiederherstellung der Kontinuität : Fibulaschaft"* wird in der Inferenz des NKS equivalent ausgewetet,
-wie die pflegerische Ursache UA4239. Um das Equivalent abzufragen, wird der *mode=1* gesetzt, so dass nicht auf das Element selbst, sondern auf seine Entsprechung aus [apenio](apenio-targets) zugegriffen wird. Existiert keine Entsprechung, so bleibt die Ergebnismenge leer, eine Query folgendermaßen aussehen:
+wie die pflegerische Ursache UA4239. Um das Equivalent abzufragen, wird der *mode=1* gesetzt, so dass nicht auf das Element selbst, sondern auf seine Entsprechung aus [apenio](apenio-targets) zugegriffen wird. Existiert keine Entsprechung, so bleibt die Ergebnismenge [leer](empty-response), eine Query folgendermaßen aussehen:
 
 ```
 {
