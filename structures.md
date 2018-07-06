@@ -4,7 +4,7 @@ Die Spezifikation einer Entität der [Kataloge, Zielmengen, Strukturen (TargetSe
 
 Die Elemente *structures* innerhalb eines targetSet definieren, welcher Struktur das gefragte/gesuchte Element entsprechen muss, welche Eigenschaften es haben soll. 
 
-Sie können jedem (targetSet)[Targetset] zugefügt werden, unabhängig davon, welcher Service aufgerufen wird. Die Auswertung der Eigenschaften geschieht den Algorithmen nachgelagert und funktioniert daher ähnlich einem Filter, der über die Ergebnismenge gelegt wird.
+Sie können jedem [targetSet (Targetset)] zugefügt werden, unabhängig davon, welcher Service aufgerufen wird. Die Auswertung der Eigenschaften geschieht den Algorithmen nachgelagert und funktioniert daher ähnlich einem Filter, der über die Ergebnismenge gelegt wird.
 
 ![structure_view](https://gitlab01.corp.atacama.de/nks/NksMain/uploads/2c8791fb74877c66eca537b3eb2277d2/structure_view.PNG)
 
