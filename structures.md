@@ -49,7 +49,7 @@ Sollen sowohl Langzeitpflegemaßnahmen, als auch Akutmaßnahmen erwartet werden 
 
 ### Spezifische Strukturen
 BehandlungPflege_
- * 
+ 
  * AllgemeinPflege_
  * UnbestimmtPflege_
 **Arten von pflegerischen Interventionen:**
