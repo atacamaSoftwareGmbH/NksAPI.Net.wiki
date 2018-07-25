@@ -13,7 +13,7 @@
    - [Zugriff (Access)](access)
       - [Zugriff (GET)](get)
       - [Zugriff (POST)](post)
-   - [Wartung/Steuerung (trigger)](trigger)
+   - [Wartung/Steuerung/Debugging (trigger)](trigger)
    - [Langzeitpflege/Pflegeeinrichtungen (PE)](Long%20Term%20Services)
    
  - [Kommunikationsojekte](Objects)
