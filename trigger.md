@@ -4,9 +4,13 @@ Um das Debug-Logging zu aktivieren muss der NKS zunächst in den Debugmodus vers
 
 
 # Remote-Logging
+
+## Die letzten 10 Zeilen des Logs
 Die Logs des NKS können über eine HTML-Seite eingesehen werden. Erreichbar sind die letzten 10 einträge über den Link:
 
 {server:port}/NksService/rest/v2/trigger/debug/log  
+
+## Paging des Logs
 
 Ein Paging wird über folgenden Link ermöglicht:  
 {server:port}/NksService/rest/v2/trigger/debug/log/{begin}/{size} 
