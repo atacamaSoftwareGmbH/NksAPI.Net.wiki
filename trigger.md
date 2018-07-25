@@ -3,7 +3,7 @@ Um das Debug-Logging zu aktivieren muss der NKS zunächst in den Debugmodus vers
 
 {server:port}/NksService/rest/v2/trigger/debug  
 
-
+Durch mehrmaliges Aufrufen des Services kann der Debugmodus an- bzw. ausgeschalten werden.
 # Remote-Logging
 
 ## Die letzten 10 Zeilen des Logs
