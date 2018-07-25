@@ -1,5 +1,6 @@
 # Debug-Trigger
 Um das Debug-Logging zu aktivieren muss der NKS zunächst in den Debugmodus versetzt werden. Dies geschieht über einen Trigger, welcher über einen GET-Service erreichbar ist:  
+
 {server:port}/NksService/rest/v2/trigger/debug  
 
 
@@ -13,6 +14,7 @@ Die Logs des NKS können über eine HTML-Seite eingesehen werden. Erreichbar sin
 ## Paging des Logs
 
 Ein Paging wird über folgenden Link ermöglicht:  
+
 {server:port}/NksService/rest/v2/trigger/debug/log/{begin}/{size} 
  
 Der Parameter "begin" gibt dabei die Zeile(Rückwärts vom Dateiende) an, mit welcher begonnen wird. Der Parameter "size" bestimmt die Zahl der Zeilen die angezeigt werden sollen.
