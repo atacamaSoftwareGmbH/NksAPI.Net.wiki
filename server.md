@@ -1,6 +1,6 @@
 # Aktuelle Server & Versionen
 
-Folgende Tabelle gibt einen Überblick über den Status derzeit installierter NKS-Versionen an. Ein Klick auf die Grafik in der 3. Spalte leitet auf den State-Service des jeweiligen NKS weiter. Ist dieser State nicht erreichbar, so ist der NKS nicht online (Service nicht deployed, Jboss oder VM nicht gestartet). Anderenfalls gilt der NKS-State-Service vor der hier angezeigten Grafik.
+Folgende Tabelle gibt einen Überblick über den Status derzeit installierter NKS-Versionen an. Ein Klick auf die Grafik in der 3. Spalte leitet auf den State-Service des jeweiligen NKS weiter. Ist dieser State nicht erreichbar, so ist der NKS nicht online (Service nicht deployed, Jboss oder VM nicht gestartet). Anderenfalls gilt der NKS-State-Service vor der hier angezeigten Grafik. ![](http://te0001:22080/NksService/rest/state/badge/debug)
 
 ## Server
 | Name | Url | Status | Kommentar | CC-T |
