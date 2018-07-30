@@ -9,14 +9,14 @@ Abfragen an den NKS sind für einfache Zugriffe auf Elemente, Daten oder Struktu
 ## Basisfunktionen des NKS:
 
 
-| Name | Beschreibung |
-| -------- | -------- |
-| [Zugriff (Access)](access) | cell 2   |
-| [Katalog (catalog)](search) | cell 4   |
-| [Vorschläge (proposal)](proposal) | cell 4   |
-| [Expertenvorschläge (link)](link) | cell 4   |
-| [Korrelationen (correlation)](correlation) | cell 4   |
-| [Kettensuche (chain-search)](chain) | cell 4   |
+| Name | Beschreibung | Beispiel |
+| -------- | -------- | -------- |
+| [Zugriff (Access)](access) | Zugriff auf Elemente oder Gruppen von Elementen   | *Element mit der ID IA123*, *Zeige mir alle Elemente mit der Eigenschaft Langzeit-Pflege.* |
+| [Katalog (catalog)](search) | Suche in bestimmten Katalogen   | *Phänomenen mit den Wort 'Mobilität'*|
+| [Vorschläge (proposal)](proposal) | Schlägt Elemente vor, die zu einem Kontext oder einer Phrase passen| *Elemente zum Thema 'Demenz_'*, *Elemente zur Phrase 'endoskopisch'*|
+| [Expertenvorschläge (link)](link) | Schlägt durch Experten fundierte Elemente zu einem anderen vor.   | *Interventionen zu eingeschränkter Mobilität auf Grund eines operativen Eingriffs* |
+| [Korrelationen (correlation)](correlation) | Zeigt Querverbindungen von Elementen zu einem Kontext auf| *Elemtente, die bei 'Herausfordernden Verhalten', 'Hochaltrigkeit' und 'Fehlender Orientierung' auch vorkommen* |
+| [Kettensuche (chain-search)](chain) | Verbindung verschiedener Basisfunktionen, um Workflows zu optimieren | *Zeige Querverbindungen zu Ursachen, die Phänomene auslösen, auf die Interventionen passen, in denen  'Verband wechseln' vorkommt*|
 
  
 ## Atomare Funktionen:  
