@@ -27,9 +27,9 @@ Werden [Kataloge, Zielmengen (TargetSet)](TargetSet) im GET-Pfad spezifiziert wi
 
 [GET-Test](get-test)
 
-**Beispiele**
+## Use-Cases (Beispiele) 
 
-[Test](get-test) GET000_00_00 (Abruf aller Interventionen und Interventionen-Strukturen als Liste.):
+>  Anzeige aller Interventionen als Liste.
 
 ```
 http://nks.atacama.de/NksService/rest/v2/get/InterventionOrdner/list
