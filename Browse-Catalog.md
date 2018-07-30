@@ -1,14 +1,13 @@
 ## Use-Case (Beispiel)
 
->  Anzeige des 
-
-
-Im Abschnitt [Suchtiefe (Depth)](Depth) wird beschrieben, wie die Ergebnismengen über das Attribute *depth* eingeschränkt werden kann. Kombiniert man *depth=1* mit dem Attribute
-*order=tree* in einer [Abfrage (Query)](Query), kann man sich in den [Katalogen](TargetSet) des NKS Ebene für Ebene entlang hangeln, ohne den gesamten Katalog zu laden und mit der Möglichkeit dynamisch weitere Spezifikationen in der Abfrage zu verändern.
+>  Anzeige des Katalogs der Körperorte als Ebenen eines Baumes, in dem jedes Element nur dann angezeigt werden soll, wenn es als Lokalisation für eine Wunde in Betracht kommen kann.
 
 ![browse_catalog](https://user-images.githubusercontent.com/31239752/43395335-06267172-93fe-11e8-9a1b-27efecfcecfa.PNG)
 
-Im Folgenden ein Beispiel für ein solches Browsen im Katalog [Körperorte](Körperorte) des NKS. Abgefragt werden sollen solche Körperteile, die für die Wunddokumentation relevant sind. Es wird also *WoundStructure* als [Strukturelement](structures) für die Blattelemente *KoerperOrdner* angefügt. Der Service, der angesprochen werden musss ist [Access (POST)](access).
+Im Abschnitt [Suchtiefe (Depth)](Depth) wird beschrieben, wie die Ergebnismengen über das Attribute *depth* eingeschränkt werden kann. Kombiniert man *depth=1* mit dem Attribute
+*order=tree* in einer [Abfrage (Query)](Query), kann man sich in den [Katalogen](TargetSet) des NKS Ebene für Ebene entlang hangeln, ohne den gesamten Katalog auf einen Schlag zu laden. Dynamisch kann für jede Anfrage spezifiziert werden, welche Eigenschaften ein Element haben muss, um in das Ergebnis zu gelangen.
+
+Für den oben genannten Fall wird auf den Katalog [Körperorte](Körperorte) zurückgegriffen. Abgefragt werden sollen solche Körperteile, die für die Wunddokumentation relevant sind, sich also zum Beispiel an der Oberfläche des menschlichen Körpers befinden. *WoundStructure* in ein [Strukturelement](structures), welches Ausdrückt, dass ein Element für die Wunddokumentation relevant ist. Diese Eigenschaft kann dem TargetSet *KoerperOrdner* für die Blattelemente angefügt werden. Der Service, der angesprochen werden musss ist [Access (POST)](access), die Abfrage lautet wie folgt:
 
 ```
 {
@@ -47,8 +46,7 @@ Im Folgenden ein Beispiel für ein solches Browsen im Katalog [Körperorte](Kör
 }
 ```
 
-
-
+### Ergebnis für Ebene 1: 
 ```
 . B7 BF81 (Körper)
 . B6 BF90 (Nerven)
@@ -61,9 +59,8 @@ Im Folgenden ein Beispiel für ein solches Browsen im Katalog [Körperorte](Kör
 
 ```
 
-
-Ebene 1: Der Benutzer hat BF81 ausgewählt, also "Körper" als nächste Kategorie. Die Targets ändern sich in der folgenden Abfrage nicht, lediglich das Wurzelelement ist nun
-BF81.
+Der Benutzer hat vielleicht BF81 am Frontend ausgewählt, also "Körper" als nächste Kategorie, in die er vordringen möchte. Die Targets ändern sich in der folgenden Abfrage nicht, lediglich das Wurzelelement muss durch
+BF81 ersetzt werden:
 
 ```
 {
@@ -102,7 +99,7 @@ BF81.
 }
 ```
 
-Antwort für die Ebene 1: Liste mit Kategorien und Körperorten unter BF81.
+### Ergebnis für Ebene 2 (Liste mit Kategorien und Körperorten unter dem Element BF81):
 
 ```
 . B7 BF81 (Körper)
@@ -115,7 +112,7 @@ Antwort für die Ebene 1: Liste mit Kategorien und Körperorten unter BF81.
 .. B7.15 BA295 (Haut)
 .. B7.2 BF74 (Extremitäten)
 ```
-Eine Darstellung einer Ebene als *list* ist ebenso möglich, wie auch Abfragen, die zum Beispiel nur die (direkten) Blätter einer Kategorie anfordern. Hier muss nur das [TargetSet](TargetSet) *KoerperStructure* aus der Query entfernt werden.
+Eine Darstellung einer Ebene als *list* ist ebenso möglich, wie auch Abfragen, die zum Beispiel nur die (direkten) Blätter einer Kategorie anfordern. Hier muss nur das [TargetSet](TargetSet) *KoerperStructure* aus der Query entfernt werden, damit ausschließlich Blätter angezeigt werden.
 
 ## Anwendungs-Beispiele (in einem Frontend)
 
