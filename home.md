@@ -13,7 +13,10 @@
    - [Korrelationen (correlation)](correlation)
    - [Inferenzen (inference)](inference)
    - [Kettensuche (chain-search)](chain)
-   - [Wartung/Steuerung/Debugging (trigger)](trigger)
+   - [Wartung](trigger)](trigger)
+      - [Statusanzeige](status-trigger)
+      - [Neu Laden](reload-trigger)
+      - [Debugging](debug-trigger)
    - [Langzeitpflege/Pflegeeinrichtungen (PE)](Long%20Term%20Services)
    
  - [Kommunikationsojekte](Objects)
