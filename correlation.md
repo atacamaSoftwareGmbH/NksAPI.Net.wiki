@@ -1,4 +1,4 @@
-# **Korrelationen**
+# **Korrelation**
 
 ```
 http://[server]:[port]/NksService/rest/v2/search/correlation
