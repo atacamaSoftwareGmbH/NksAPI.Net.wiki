@@ -1,3 +1,8 @@
+## Use-Case (Beispiel)
+
+>  Anzeige des 
+
+
 Im Abschnitt [Suchtiefe (Depth)](Depth) wird beschrieben, wie die Ergebnismengen über das Attribute *depth* eingeschränkt werden kann. Kombiniert man *depth=1* mit dem Attribute
 *order=tree* in einer [Abfrage (Query)](Query), kann man sich in den [Katalogen](TargetSet) des NKS Ebene für Ebene entlang hangeln, ohne den gesamten Katalog zu laden und mit der Möglichkeit dynamisch weitere Spezifikationen in der Abfrage zu verändern.
 
@@ -111,3 +116,10 @@ Antwort für die Ebene 1: Liste mit Kategorien und Körperorten unter BF81.
 .. B7.2 BF74 (Extremitäten)
 ```
 Eine Darstellung einer Ebene als *list* ist ebenso möglich, wie auch Abfragen, die zum Beispiel nur die (direkten) Blätter einer Kategorie anfordern. Hier muss nur das [TargetSet](TargetSet) *KoerperStructure* aus der Query entfernt werden.
+
+## Anwendungs-Beispiele (in einem Frontend)
+
+![browse_korper_software](https://user-images.githubusercontent.com/31239752/43395539-bd638c58-93fe-11e8-8e23-adcda0e119e6.PNG)
+
+
+![browse_korper_software_2](https://user-images.githubusercontent.com/31239752/43395625-fb684a3e-93fe-11e8-90d9-a6ec317eb60d.PNG)
