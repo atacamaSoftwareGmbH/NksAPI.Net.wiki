@@ -3,15 +3,11 @@
 
 
 >  Mit dem apenio NKS ist umfassendes [Expertenwissen](apenio%20&reg;) zentral über eine moderne Schnittstelle verfügbar sowie praxisnah und nutzerfreundlich aufbereitet. Das intelligente System entlastet die Pflege bereits bei der Dokumentation wirkungsvoll. Dabei spielt es keine Rolle, welche Fachsprache und welche Pflegeklassifikation verwendet wird. Je nach Anforderung kann für die Dokumentation und Planung eine geeignete Klassifikation genutzt werden.
-
-
-
-  
-
-Abfragen an den NKS sind für einfache Zugriffe auf Elemente, Daten oder Strukturen über [GET](get) möglich. Äquivalente Abfragen, die mit Kontextinformationen (z.B. Patientenmerkmalen) spezifiziert werden, sowie komplexe und logische Abfragen werden in einem [Abfrageobjek (Query)](Query) formuliert und an die entsprechende Adresse via [POST](POST) abgesetzt.
+ 
 
 ## Basisfunktionen des NKS:
 
+Abfragen an die Module des NKS sind für einfache [Zugriffe](access) auf Elemente, Daten oder Strukturen über [GET](get) möglich. Alle anderen Abfragen, die auch mit zusätzlichen Informationen (z.B. Patientenmerkmalen) spezifiziert werden können, sowie komplexe und logische Abfragen an das semantische Netz, werden in einem einheitlichen [Abfrageobjek (Query)](Query) formuliert und an die entsprechende Adresse via [POST](POST) abgesetzt.
 
 | Name | Beschreibung | Beispiel |
 | -------- | -------- | -------- |
