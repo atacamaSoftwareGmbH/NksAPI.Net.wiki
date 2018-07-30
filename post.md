@@ -3,23 +3,46 @@
 (Die Beschreibung von Access via [Get-Tree](get) befindet sich [hier](get))
 
 
-**Access via POST-Service (JSON-Based-Konfiguration)**
 
-Anfrage-URL:
+### Anfrage-URL:
 
 ```
 http://[server]:[port]/NksService/rest/v2/access/element
 ```
+
+### Spezifikationen der Anfrage:
 
 |Modus|Logik|Beschreibung|
 |:----|:----|:-----------|
 |0    | DEFAULT | Standard-Access-Methode |
 |1    | EQ|	equivalente [Apenio-Objekte](apenio-targets), falls vorhanden |
 
+
+### Use-Cases (Beispiele):
+
+Anfrage des Elementes 'IA236 (Kommunikator anbieten)' als einfachste Form des Zugriffs. Es wird die ID übergeben und
+ohne Angabe einer bestimmte [Zielmenge](apenio-targets) angefragt. Ist der Konzeptname eindeutig einem Element zuzuordnen, wird dieses Element zurückgegeben. In dieser Form hat die Anfrage die Eigenschaft *ignore Deprecation*, heißt das auch auf veraltete Elemente zugegriffen werden kann:
+
+```
+{
+  "mode": 0,
+  "lang": "de",
+  "returnLang": "de",
+  "combinatedConcept": [
+    {
+      "listIndex": 0,
+      "cName": "IA236 ",
+      "score": "0.0",
+      "apenioStorno": false,
+      "structures": []
+    }
+  ]
+}
+```
+
 Beispiel Anfrage (Query-Test-Id: **ACC002**),
 angefragt wird der Körperorte-Katalog von apenio (KoerperStructure, KoerperOrdner).
 Zielmenge sind Elemente (Körperorte) und Ihre Struktur-Elemente (Structures, oder Ordner):
-
 
 ```
 {
