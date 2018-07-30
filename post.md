@@ -1,9 +1,7 @@
-# Zugriff (Access) über POST
+## Zugriff (Access) über POST
 
-**Access via GET-Service (Default-Konfiguration)**
+(Die Beschreibung von Access via [Get-Tree](get) befindet sich [hier](get))
 
-Auf die Kataloge kann via definierter Abfragen (Access) zugegriffen werden, oder auch
-über einen schneller Default-Zugriff über einen GET-Service. Dieser ist im Kapitel [Get-Tree](get) näher beschrieben.
 
 **Access via POST-Service (JSON-Based-Konfiguration)**
 
