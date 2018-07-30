@@ -1,14 +1,16 @@
 # Zugriff (Access) über GET
 
-**Zugriff auf die Katalogstruktur des NKS GET-Service**
+## Katalogstruktur des GET-Service
 
-Wurzel der GET-Struktur:
+Root-Element der GET-Struktur:
+
 ```
 http://[server]:[port]/NksService/rest/v2/get/
 ```
 
 
-Auf der 1. Ebene können [Kataloge (TargetSet)](TargetSet) spezifiziert werden, oder auch bestimmte Elemente.
+Auf der nächsten können zunächst [Kataloge (TargetSet)](TargetSet) spezifiziert, oder (wenn die ID bekannt ist) auch direkt einzelne Elemente abgerufen werden:
+
 ```
 http://[server]:[port]/NksService/rest/v2/get/[target]/{tree, list}
 ```
@@ -21,7 +23,7 @@ Der Zugriff auf jedes Element kann direkt über seinen Bezeichner erfolgen. Wird
 http://[server]:[port]/NksService/rest/v2/get/[name]/{tree, list}
 ```
 
-Für die [Kataloge, Zielmengen (TargetSet)](TargetSet) können die Elemente speziell abgerufen werden, in dem das TargetSet in die URL eingefügt wird. Vorteil ist, dass die [Templates](templates) für die jeweiligen Typen jeweils definiert sind.
+Werden [Kataloge, Zielmengen (TargetSet)](TargetSet) im GET-Pfad spezifiziert wird auf [Templates](templates) für die jeweiligen Typen zurückgegriffen, die dem [Standard](default-templates) des jeweiligen Katalogs entsprechen. Diese enthalten meist detailliertere Informationen, als das globale Default-Template (z.B. Pflegeminuten bei [Interventionen](Interventionen) oder Skalierungen bei [Phänomenen](Phänomene))
 
 [GET-Test](get-test)
 
