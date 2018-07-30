@@ -13,7 +13,7 @@
    - [Korrelationen (correlation)](correlation)
    - [Inferenzen (inference)](inference)
    - [Kettensuche (chain-search)](chain)
-   - [Wartung](trigger)](trigger)
+   - [Wartung](trigger)
       - [Statusanzeige](status-trigger)
       - [Neu Laden](reload-trigger)
       - [Debugging](debug-trigger)
