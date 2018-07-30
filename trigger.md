@@ -1,26 +1,12 @@
-# Debug-Trigger
-Um das Debug-Logging zu aktivieren, muss der NKS zunächst in den Debugmodus versetzt werden.  
+# Wartung
 
-**Adresse des Service:**
-```
-http://{server:port}/NksService/rest/v2/trigger/debug  
-```
-Durch mehrmaliges Aufrufen des Services kann der Debugmodus an- bzw. ausgeschaltet werden.
-# Remote-Logging
+Zur Wartung des apenioNks über die **NKS-Worksuite** wird an dieser Stelle ein Artikel verlinkt.
 
-## Die letzten 10 Zeilen des Logs
-Um die letzten 10 Zeilen des Logs betrachten zu können, existiert ein Service, der diese zur Verfügung stellt.
+Einige Wartungfunktionen des Systems sind über GET Aufrufe erreichbar:
 
-**Adresse des Service:**
-```
-http://{server:port}/NksService/rest/v2/trigger/debug/log  
-```
-## Paging des Logs
+| Name | Beschreibung |
+| -------- | -------- |
+| [Status](status-trigger)   | Zeigt die Status-Informationen des Systems auf einer HTML-Seite an. |
+| [Neu Laden](reload-trigger)   | Zwingt das System zu einem erneuten Laden aller Inhalte.   |
+| [Debugging](debug-trigger)  | Ermöglicht die Steuerung des Logging und die Anzeige der letzten Meldungen |
 
-Um beliebige Zeilen des Logs anzeigen zu lassen, existiert ein Service, in welchem Startpunkt und Zeilenzahl definiert werden kann.  
-
-**Adresse des Service:**
-```
-http://{server:port}/NksService/rest/v2/trigger/debug/log/{begin}/{size} 
-```
-Der Parameter "begin" gibt dabei die Zeile (Rückwärts vom Dateiende) an, mit welcher begonnen wird. Der Parameter "size" bestimmt die Zahl der Zeilen, die angezeigt werden sollen.
