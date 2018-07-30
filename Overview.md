@@ -34,7 +34,7 @@ Abfragen an den NKS sind für einfache Zugriffe auf Elemente, Daten oder Struktu
 | [Neu Laden](reload-trigger)   | Zwingt das System zu einem erneuten Laden aller Inhalte.   |
 | [Debugging](debug-trigger)  | Ermöglicht die Steuerung des Logging und die Anzeige der letzten Meldungen |
 
-## Fuktionen zur Wartung des Systems:
+## Übersicht der Service-Struktur:
 
 ![Service-Struktur](/uploads/7ec9f8c8071bb5e9b6a10b440741fd2d/Service-Struktur.PNG)
 
