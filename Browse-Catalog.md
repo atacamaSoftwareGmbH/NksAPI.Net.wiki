@@ -119,7 +119,10 @@ Eine Darstellung einer Ebene als *list* ist ebenso möglich, wie auch Abfragen, 
 
 ## Anwendungs-Beispiele (in einem Frontend)
 
+Darstellung des Körperort-Katalogs mit deutschen Labels und ID in der NKS-Worksuite:
+
 ![browse_korper_software](https://user-images.githubusercontent.com/31239752/43395539-bd638c58-93fe-11e8-8e23-adcda0e119e6.PNG)
 
+Darstellung mit deutschen und lateinischen Labels in einer älteren Version der Software apenio®:
 
 ![browse_korper_software_2](https://user-images.githubusercontent.com/31239752/43395625-fb684a3e-93fe-11e8-90d9-a6ec317eb60d.PNG)
