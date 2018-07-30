@@ -1,7 +1,7 @@
 # Überblick Rest Services
 
 
-| -------- | -------- | -------- |
+
 | Name | Beschreibung |
 
 ![nks_care_modules](https://user-images.githubusercontent.com/31239752/43384684-06205504-93df-11e8-83c4-e72e444796bf.PNG)
