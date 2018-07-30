@@ -24,7 +24,7 @@
    - [Antwort (Response)](Query)
    - [Objekte PKMS-Modul](PKMS-Objects)
    - [Templates](templates)
-
+   - [Default-Template Konfiguration](default-templates)
   
  - [Spezifikationen der Anfrage](Query-Specification)
    - [Suchtiefe (depth)](Depth)
