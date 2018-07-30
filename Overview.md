@@ -6,6 +6,26 @@
 
 Abfragen an den NKS sind für einfache Zugriffe auf Elemente, Daten oder Strukturen über [GET](get) möglich. Äquivalente Abfragen, die mit Kontextinformationen (z.B. Patientenmerkmalen) spezifiziert werden, sowie komplexe und logische Abfragen werden in einem [Abfrageobjek (Query)](Query) formuliert und an die entsprechende Adresse via [POST](POST) abgesetzt.
 
+Basisfunktionen des NKS:
+
+
+| Name | Beschreibung |
+| -------- | -------- |
+| [Zugriff (Access)](access)   | cell 2   |
+| [Katalog (catalog)](search)   | cell 4   |
+
+
+ - [Zugriff (Access)](access)
+      - [Zugriff (GET)](get)
+      - [Zugriff (POST)](post)
+   - [Katalog (catalog)](search)
+   - [Vorschläge (proposal)](proposal)
+   - [Expertenvorschläge (link)](link)
+   - [Korrelationen (correlation)](correlation)
+   - [Inferenzen (inference)](inference)
+   - [Kettensuche (chain-search)](chain)
+
+
 
 ![Service-Struktur](/uploads/7ec9f8c8071bb5e9b6a10b440741fd2d/Service-Struktur.PNG)
 
