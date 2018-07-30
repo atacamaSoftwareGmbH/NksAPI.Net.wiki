@@ -9,15 +9,9 @@ Access stellt alle Informationen einzelner Elemente oder strukturierter Mengen v
 >  Zugriff auf die ersten zwei Ebenen des Katalogs der [Körperorte](Körperorte) als Baumstruktur.
 
 
-
-
-
-
-
 ### Access via GET-Service (Default-Konfiguration)
 
-Auf die Kataloge kann via definierter Abfragen (Access) zugegriffen werden, oder auch
-über einen schneller Default-Zugriff über einen GET-Service. Dieser ist im Kapitel [Get-Tree](get) näher beschrieben.
+Auf die Kataloge kann direkt über einen [Get-Tree](get) zugegriffen werden. Angezeigt werden beim Zugriff über diese Methode Elemente, Bäume oder Listen in einem [Standard-Format](default-templates). Die Informationen enthalten also nur eine Teilmenge der verfügbaren Informationen und vielleicht nicht diejenigen, die im konkreten Fall benötigt werden. Im produktiven Einsatz ist der Zugriff über [POST](post) zu empfehlen.
 
 ### Access via POST-Service (JSON-Based-Konfiguration)
 
