@@ -26,11 +26,15 @@ Abfragen an den NKS sind für einfache Zugriffe auf Elemente, Daten oder Struktu
 | [Inferenzen (inference)](inference) | cell 2   |
 
 
+## Funktionen zur Wartung des Systems:
+
+| Name | Beschreibung |
+| -------- | -------- |
+| [Status](status-trigger)   | Zeigt die Status-Informationen des Systems auf einer HTML-Seite an. |
+| [Neu Laden](reload-trigger)   | Zwingt das System zu einem erneuten Laden aller Inhalte.   |
+| [Debugging](debug-trigger)  | Ermöglicht die Steuerung des Logging und die Anzeige der letzten Meldungen |
+
 ## Fuktionen zur Wartung des Systems:
-
-   
-
-
 
 ![Service-Struktur](/uploads/7ec9f8c8071bb5e9b6a10b440741fd2d/Service-Struktur.PNG)
 
