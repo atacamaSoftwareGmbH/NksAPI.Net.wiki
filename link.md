@@ -1,14 +1,14 @@
-# Service "link"
+# Expertenvorschläge (Link)
 
-Durch Aufruf des Service /link können für eine Menge [Konzepte](combinatedConcepts) Vorschläge für Elemente abgerufen werden, die zum Beispiel Teil des Pflegegeprozesses sind. Bildet ein Set aus Konzepten einen Patientenzustand ab, so können fachgerechte Interventionen abgerufen werden. Der Service eignet sich jedoch auch als Filter, um für einen bestimmten Körperbereich relevante Krankheiten oder Phänomene abzurufen.
+Die Funktion der Expertenvorschläge  (*/link*) generiert für eine Menge von [Konzepten](combinatedConcepts) aus bisher bekannten Teilen des Pflegeprozesses Elemente, die zu diesem Patienten passen. Bildet ein Set aus Konzepten einen Patientenzustand ab, so können zum Bespiel fachgerechte Interventionen abgerufen werden. Der Service eignet sich jedoch auch als Filter, um für einen bestimmten Körperteil relevante Krankheiten oder Phänomene abzurufen, oder Rückwärts nach passenden Diagnosen zu suchen, falls bereits eine Pflegeplanung erfolgt ist.
 
-**Adresse des Service:**
+## Service-URL:
 
 ```
 http://[server]:[port]/NksService/rest/v2/search/link
-
 ```
-**Mögliche Spezifikationen:**
+
+## Service-Spezifikationen:
 
 Der Algorithmus kann über den Modus auf zwei verschiedene Arten angesprochen werden. Im einfachen Fall kann im Modus 0 unabhängig von der Art der Kombination eingebrachter Konzepten (Ursachen, Ausprägungen, Körperorte usw.) die Rückgabe wenigstens für ein Element dieser Menge relevanter Vorschläge abgerufen werden. Im strikteren Modus 1 werden passende Element-Tupel zum Beispiel aus Ausprägung, Ursache und Körperort oder Intervention, Ursache Körperort zusammengefasst, zu denen Vorschläge errechnet werden:
 
@@ -21,10 +21,10 @@ Es ist zu empfehlen die Element-Kombinationen bereits im Anfrageobjekt zusammen 
 
 ![linkS1](https://user-images.githubusercontent.com/31239752/40720519-4f56c3e0-6417-11e8-84d5-9c50bd546ff2.png)
 
-**Mögliche Filter:**
 
 
-**Beispiele**
+
+## Beispiele:
 
 Das Element *"PC1401, Atemgeräusch: Leichter exspiratorischer Stridor"* und *"UA1101, Chronisch obstruktive Lungenkrankheiten (COPD)"* sind in dieser Abfrage als Kontextinforamtion angefügt. Abgefragt werden Interventionen, die zu diesen Elementen passen. 
 
