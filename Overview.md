@@ -11,10 +11,10 @@ Abfragen an den NKS sind für einfache Zugriffe auf Elemente, Daten oder Struktu
 
 | Name | Beschreibung | Beispiel |
 | -------- | -------- | -------- |
-| [Zugriff (Access)](access) | Zugriff auf Elemente oder Gruppen von Elementen   | *Element mit der ID IA123*, *Zeige mir alle Elemente mit der Eigenschaft Langzeit-Pflege.* |
-| [Katalog (catalog)](search) | Suche in bestimmten Katalogen   | *Phänomenen mit den Wort 'Mobilität'*|
+| [Zugriff (Access)](access) | Zugriff auf Elemente oder Gruppen von Elementen   | *Element mit der ID IA123*, *Elemente mit der Eigenschaft Langzeit-Pflege*, *Katalog der pflegerischen Interventionen 'Kommunizieren'* |
+| [Katalog (catalog)](search) | Suche in bestimmten Katalogen   | *Phänomene mit dem Wort 'Mobilität'*|
 | [Vorschläge (proposal)](proposal) | Schlägt Elemente vor, die zu einem Kontext oder einer Phrase passen| *Elemente zum Thema 'Demenz_'*, *Elemente zur Phrase 'endoskopisch'*|
-| [Expertenvorschläge (link)](link) | Schlägt durch Experten fundierte Elemente zu einem anderen vor.   | *Interventionen zu eingeschränkter Mobilität auf Grund eines operativen Eingriffs* |
+| [Expertenvorschläge (link)](link) | Zugriff auf durch Expertenwissen fundierte Verbindungen.   | *Interventionen zu eingeschränkter Mobilität auf Grund eines operativen Eingriffs*, *Ursachen für eingeschränkte Mobilität* |
 | [Korrelationen (correlation)](correlation) | Zeigt Querverbindungen von Elementen zu einem Kontext auf| *Elemtente, die bei 'Herausfordernden Verhalten', 'Hochaltrigkeit' und 'Fehlender Orientierung' auch vorkommen* |
 | [Kettensuche (chain-search)](chain) | Verbindung verschiedener Basisfunktionen, um Workflows zu optimieren | *Zeige Querverbindungen zu Ursachen, die Phänomene auslösen, auf die Interventionen passen, in denen  'Verband wechseln' vorkommt*|
 
