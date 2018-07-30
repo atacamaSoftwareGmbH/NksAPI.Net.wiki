@@ -1,6 +1,8 @@
 Im Abschnitt [Suchtiefe (Depth)](Depth) wird beschrieben, wie die Ergebnismengen über das Attribute *depth* eingeschränkt werden kann. Kombiniert man *depth=1* mit dem Attribute
 *order=tree* in einer [Abfrage (Query)](Query), kann man sich in den [Katalogen](TargetSet) des NKS Ebene für Ebene entlang hangeln, ohne den gesamten Katalog zu laden und mit der Möglichkeit dynamisch weitere Spezifikationen in der Abfrage zu verändern.
 
+![Browse_Catalog](/uploads/a81bccf68a31264ee87810b5c75dac85/Browse_Catalog.PNG)
+
 Im Folgenden ein Beispiel für ein solches Browsen im Katalog [Körperorte](Körperorte) des NKS. Abgefragt werden sollen solche Körperteile, die für die Wunddokumentation relevant sind. Es wird also *WoundStructure* als [Strukturelement](structures) für die Blattelemente *KoerperOrdner* angefügt. Der Service, der angesprochen werden musss ist [Access (POST)](access).
 
 ```
