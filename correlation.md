@@ -4,6 +4,9 @@ Eine Korrelation beschreibt statistische Relation zwischen zwei oder mehreren El
 
 Trotz möglicher Fehlschlüsse können diese Daten auch ohne Regression genutzt werden, um starke Effekte auf die Effizienz und Benutzerfreundlichkeit einer Software auszuüben. Besonders um sich seitlich im Pflegeprozess, also von Phänomen zu Phänomen zu bewegen, oder Ergebnislisten nach statistischer Relevanz zu sortieren ist diese Methode besonders gut geeignet.
 
+![corr](https://user-images.githubusercontent.com/31239752/40720409-e99710c8-6416-11e8-9e67-f77df1565152.png)
+
+
 ## Use-Cases
 
 >  Zeige mir relevante Assessments an, die bei ähnlichen Fällen auf dieser Station erfasst wurden.
@@ -93,4 +96,3 @@ Die Ergebnisliste (hier auf 30 Einträge beschränkt) ordnet relevante Intervent
 ```
 
 
-![corr](https://user-images.githubusercontent.com/31239752/40720409-e99710c8-6416-11e8-9e67-f77df1565152.png)
