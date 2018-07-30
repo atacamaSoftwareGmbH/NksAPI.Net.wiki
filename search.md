@@ -4,9 +4,9 @@ Mit diesem Service kann in Katalogen nach Elementen gesucht werden. Es stehen vi
 
 ## Use-Cases (Beispiele)
 
->  Suche nach [pflegerischen Interventionen](Interventionen) mit dem Text 'Varba'
+>  Suche nach [pflegerischen Interventionen](Interventionen) mit dem Text 'Varba'.
 >  Suche nach [Körperorten](bodylocations) mit dem Text 'Eierstock', obschon der Patient männlichen Geschlechts ist.
->  Anzeige von [pflegerischen Interventionen](Interventionen), in dessen Label genau die Buchstaben 'Mob n pl' vorkommen
+>  Anzeige von [pflegerischen Interventionen](Interventionen), in dessen Label genau die Buchstaben 'Mob n pl' vorkommen.
 
 ## Adresse des Service:
 ```
