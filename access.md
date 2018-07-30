@@ -1,5 +1,6 @@
 Access stellt alle Informationen einzelner Elemente oder strukturierter Mengen von Elementen bereit. Dieser Service ermöglicht zum Einen das [Browsen](Browse%20Catalog) durch die einzelnen Kataloge, zum anderen den schnellen Zugriff auf einzelne Elemente. 
 
+### Use-Cases (Beispiele)
 
 >  Zugriff auf alle Informationen (z.B. Label, Pflegeminuten, FRP-Äquivalent) des Elements 'Armfixierung lösen' mit der ID 'IA2735'.
 
