@@ -38,15 +38,11 @@
    - [Attribute](attributes)
 
 ## Workflow und Module
-- [Kataloge](Catalog%20Flow)
-  - [Browsen via Access](Browse%20Catalog)
-- [Leistungserfassung (LE)](Leistungserfassung%20(LE))
-  - [Suche und Zugriff](Search%20and%20Access)
-- [Assessment (AS)](Assessment%20(AS))
-- [Pflegepläne (PP)](Pflegepläne%20(PP))
+- [Browsen in Katalogen via Access](Browse%20Catalog)
+- [Suche und Zugriff in der Leistungserfassung](Search%20and%20Access)
 - [Expertendstandard Workflows](expertendstandard%20workflows)
-  - [Zugriff auf Expertenstandards](Access%20ES)
-  - [Link nach Expertenstandards](Link%20ES)
+- [Zugriff auf Expertenstandards](Access%20ES)
+- [Link nach Expertenstandards](Link%20ES)
 
 ## API's
 - [NKS-Service API](api)
