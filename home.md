@@ -13,7 +13,7 @@ Verfahrensweisen steuern und Qualität sichern kann.
 
 In diesem Wiki werden beschrieben: 
   - [die Schnittstellen des NKS](https://gitlab01.corp.atacama.de/nks/NksMain/wikis/home#schnittstellenbeschreibung-version-2)
-  - Workflows und Module
+  - [Workflows und Module](https://gitlab01.corp.atacama.de/nks/NksMain/wikis/home#workflow-und-module)
   - Informationen zum Inhalt
 
 
