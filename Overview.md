@@ -13,7 +13,7 @@ Die folgenden Tabellen geben einen Überblick über die Services, die der NKS be
 
 | Name | Beschreibung | Beispiel |
 | -------- | -------- | -------- |
-| [Zugriff (Access)](access) | Zugriff auf Elemente oder Gruppen von Elementen   | *Zugriff auf ein Element mit dem Code IA123*, *Zugriff auf Elemente mit der Eigenschaft Langzeit-Pflege*, *Zugriff auf Katalog der pflegerischen Interventionen 'Kommunizieren'* |
+| [Zugriff (Access)](access) | Zugriff auf Elemente oder Gruppen von Elementen   | *Zugriff auf ein Element mit dem Code IA123*, *Zugriff auf Elemente mit der Eigenschaft 'Langzeit-Pflege'*,<br/> *Zugriff auf Katalog der pflegerischen Interventionen 'Kommunizieren'* |
 | [Katalog (catalog)](search) | Suche in bestimmten Katalogen   | *Suche von Phänomenen mit dem Wort 'Mobilität'*|
 | [Vorschläge (proposal)](proposal) | Vorschlag von Elementen, die zu einem Kontext oder einer Phrase passen| *Vorschlag von Elementen zum Thema 'Demenz_' oder zur Phrase 'endoskopisch'*|
 | [Expertenvorschläge (link)](link) | Zugriff auf durch Expertenwissen fundierte Verbindungen.   | *Anzeige von  Interventionen zu eingeschränkter Mobilität*, * Anzeige von Ursachen für eingeschränkte Mobilität* |
