@@ -55,8 +55,66 @@ Aus zwei Mengen aus Elementen (In der Abbildung eine Menge von Buchstaben und ei
 
 ## Service /C
 
+Der Service C steht für 'Contradiction', wertet also für eine Menge von [Attributen](attributes) oder [Konzepten](combinatedConcepts) aus, welche in einem direkten Widerspruch zueinander stehen. Diese können 
+
 ### Service-URL
 
 ```
 http://[server]:[port]/NksService/rest/v2/inference/c
 ```
+
+### Beispiel-Anfrage:
+
+Existieren in einem Pflegeplan oder einer sonstigen Kollektion von Daten die Konzepte
+*UA4692 (Beeinträchtigung des Ultrakurzzeitgedächtnis)*, 
+*UA1773 (Wechseljahre / Klimakterium)*, und 
+*BA349  (Pr(a)eputium)*, sowie die Patientenmerkmale und *WeiblichGeschlecht_* und  *NeugeboreneAlter_* in einem Kontext, so könnte eine Abfrage an die Contradiction-Logik so aussehen:
+
+```
+{
+  "attributes": [
+    {
+      "listIndex": 0,
+      "cName": "NeugeboreneAlter_"
+    },
+    {
+      "listIndex": 0,
+      "cName": "WeiblichGeschlecht_"
+    }
+  ],
+  "combinatedConcept": [
+    {
+      "listIndex": 0,
+      "cName": "UA4692",
+      "score": "0.0",
+      "apenioStorno": false,
+      "structures": []
+    },
+    {
+      "listIndex": 0,
+      "cName": "UA1773",
+      "score": "0.0",
+      "apenioStorno": false,
+      "structures": []
+    },
+    {
+      "listIndex": 0,
+      "cName": "BA349",
+      "score": "0.0",
+      "apenioStorno": false,
+      "structures": []
+    }
+  ]
+}
+```
+
+Die[Antwort](Response) enthält eine Liste von Warnungen, die wie folgt ausgelesen werden können:
+
+```
+- BA349 und WeiblichGeschlecht_ stehen in Widerspruch.
+- UA1773 und NeugeboreneAlter_ stehen in Widerspruch.
+- UA4692 und NeugeboreneAlter_ stehen in Widerspruch.
+
+```
+
+
