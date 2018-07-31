@@ -2,9 +2,19 @@
 
 Der apenio® NKS [Nursing Knowledge Server] stellt umfassendes Expertenwissen zentral an einem Ort verfügbar sowie praxisnah und nutzerfreundlich aufbereitet. Das intelligente System entlastet die Pflege bereits bei der Dokumentation wirkungsvoll. Dabei spielt es keine Rolle, welche Fachsprache und welche Pflegeklassifikation verwendet wird.
  
-Über die semantische Suche apenio® NKS plausible und zusammenhängende Ergebnisse. Das System beschleunigt das Finden relevanter (d.h. zum Patienten und zur vorliegenden Situation passender) Maßnahmen, Phänomene, Ursachen & Interventionen. Die so erleichterte Bedienung erlaubt dabei Fehleingaben, unterstützt Synonyme und ist in mehreren Sprachen verfügbar.
+Über die semantische Suche liefert der apenio® NKS plausible und zusammenhängende Ergebnisse. Das System beschleunigt das Finden relevanter (d.h. zum Patienten und zur vorliegenden Situation passender) Maßnahmen, Phänomene, Ursachen & Interventionen. Die so erleichterte Bedienung erlaubt dabei Fehleingaben, unterstützt Synonyme und ist in mehreren Sprachen verfügbar.
 
 apenio® NKS ermöglicht die Kontrolle, Steuerung und Optimierung von Prozessen, Berechnungen und Statistiken - mit allen bekannten Vorteilen für Controlling, Qualitätssicherung, Erlössteigerung, Benchmarking und Interoperabilität. Durch die hinterlegten Regelwerke wird beispielsweise der PKMS automatisch aus der Pflegedokumentation identifiziert und berechnet, ebenso andere Komplexmaßnahmen wie z.B. ATP-Leistungen im geriatrischen Frühreha-Bereich oder HKTL.
+
+apenio® NKS kann reibungslos in bestehende Systeme (z. B. KIS oder PDMS) eingebunden werden. Hersteller von Krankenhausinformationssystemen (KIS) und Dokumentationssoftware für Intensiv-Abteilungen (PDMS) können damit die Leistungsfähigkeit
+ihrer Pflegemodule signifikant erhöhen. Die aufeinander aufbauenden Module lassen sich
+flexibel zusammenstellen, um die individuellen Anforderungen einer Einrichtung umzusetzen. Dabei wurde besonderer Wert darauf gelegt, dass jede Einrichtung ihre eigenen Pflegestandards komfortabel und übersichtlich abbilden und damit hausspezifische
+Verfahrensweisen steuern und Qualität sichern kann.
+
+In diesem Wiki werden beschrieben: 
+  - die Schnittstellen des NKS
+  - Workflows und Module
+  - Informationen zum Inhalt
 
 
 ## Schnittstellenbeschreibung (Version 2)
