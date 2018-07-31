@@ -21,10 +21,8 @@ http://[server]:[port]/NksService/rest/v2/search/catalog
 * mode = 3	*INFIX OR* Suchtext or
 * mode = 4	*WILDCARD* Leerzeichen werden als Wildcard interpretiert
 
-**Mögliche TargetSet:**
 
-
-**Beispiele:**
+## Code-Beispiele
 
 CAT_000_00_00 Suche im Katalog [Interventionen](interventions) nach Elementen mit dem Suchtext "Varba". Suchmodus ist default.
 
