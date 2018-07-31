@@ -1,6 +1,6 @@
 # NKS-Wiki
 
-Dieses Wiki werden beschreibt: 
+Dieses Wiki beschreibt: 
   - [die Schnittstellen des NKS](home#schnittstellenbeschreibung-version-2)
   - [Workflows und Module](home#workflow-und-module)
   - [Informationen zum Inhalt] (home#informationen-zum-inhalt)
