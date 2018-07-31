@@ -1,7 +1,7 @@
 # Hilfsmittel
 
 apenio stellt einen Katalog pflegerischer Hilfsmittel zur Verfügung. 
-Hilfsmittel erleichtern die pflegerische Arbeit bzw. werden für bestimmte pflegerische Interventionen benötigt. 
+Hilfsmittel erleichtern die pflegerische Arbeit bzw. werden für bestimmte pflegerische [Interventionen](Interventionen) benötigt. 
 Hilfsmittel sind in folgenden Kategorien gegliedert, die wiederum spezifizierende Unterkategorien enthalten:
 *  Ausscheidung
 *  Temperatur
