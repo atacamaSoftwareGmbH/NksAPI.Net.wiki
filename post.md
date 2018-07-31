@@ -1,16 +1,16 @@
-## Zugriff (Access) über POST
+# Zugriff (Access) über POST
 
 (Die Beschreibung von Access via [Get-Tree](get) befindet sich [hier](get))
 
 
 
-### Anfrage-URL:
+## Anfrage-URL:
 
 ```
 http://[server]:[port]/NksService/rest/v2/access/element
 ```
 
-### Spezifikationen der Anfrage:
+## Spezifikationen der Anfrage:
 
 |Modus|Logik|Beschreibung|
 |:----|:----|:-----------|
@@ -18,7 +18,7 @@ http://[server]:[port]/NksService/rest/v2/access/element
 |1    | EQ|	equivalente [Apenio-Objekte](apenio-targets), falls vorhanden |
 
 
-### Use-Cases (Beispiele):
+## Use-Cases (Beispiele):
 
 Anfrage des Elementes 'IA236 (Kommunikator anbieten)' als einfachste Form des Zugriffs. Es wird die ID übergeben und
 ohne Angabe einer bestimmte [Zielmenge](apenio-targets) angefragt. Ist der Konzeptname eindeutig einem Element zuzuordnen, wird dieses Element zurückgegeben. In dieser Form hat die Anfrage die Eigenschaft *ignore Deprecation*, heißt das auch auf veraltete Elemente zugegriffen werden kann:
@@ -160,7 +160,7 @@ Es soll zur Akutpflege und einem Expertenstandard angehören, ist *deutsch* gela
 
 ```
 
-### Zugriff auf Äquivalente Konzepte
+## Zugriff auf Äquivalente Konzepte
 
 Der OPS *5-782.4q Partielle Resektion mit Kontinuitätsdurchtrennung und mit Wiederherstellung der Kontinuität : Fibulaschaft* bildet eine äquivalente Klasse zu einem [Apenio-Element](Apenio targets) und wird in den Funktionen des NKS verwendet, wie die pflegerische Ursache *UA4239*. Um ein Äquivalent anzuzeigen, wird der *mode=1* gesetzt, so dass nicht auf das Element selbst, sondern auf seine Entsprechung aus [apenio](apenio-targets) zugegriffen werden kann, falls vorhanden. Existiert keine Entsprechung, so bleibt die Ergebnismenge [leer](empty-response), eine Query folgendermaßen aussehen:
 
