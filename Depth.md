@@ -6,7 +6,7 @@ Beim Service [Access](access) können Ergebnisse auch als Baum angefragt werden.
 
 Bei *depth=0* wird ignoriert und der NKS gibt den den vollständigen Baum, bzw. die gesamte Liste zurück.
 
-**Beispiele**
+## Code-Beispiele
 
 [Test](access-test) ACC003_00_01 Abfrage des Interventionsordner IF138 und seiner Kinder als Baumstruktur. Wichtig ist, dass für einen vollständigen Baum sowohl InterventionOrdner, als auch InterventionStructure als Targets enthalten sind. Das Attribute *depth* spezifiziert, wie weit der Baum aufgeblättert wird, ausgehend vom Wurzelelement IF138:
 
