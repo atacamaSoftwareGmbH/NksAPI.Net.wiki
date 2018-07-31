@@ -7,7 +7,7 @@
 
 ## Basisfunktionen des NKS:
 
-Abfragen an die Module des NKS sind für einfache [Zugriffe](access) auf Elemente, Daten oder Strukturen über [GET](get) möglich. Alle anderen Abfragen, die auch mit zusätzlichen Informationen (z.B. Patientenmerkmalen) spezifiziert werden können, sowie komplexe und logische Abfragen an das semantische Netz, werden in einem einheitlichen [Abfrageobjek (Query)](Query) formuliert und an die entsprechende Adresse via [POST](POST) abgesetzt.
+Abfragen an die Module des NKS sind für einfache [Zugriffe](access) auf Elemente, Daten oder Strukturen über [GET](get) möglich. Alle anderen Abfragen, die auch mit zusätzlichen Informationen (z.B. [Patientenmerkmalen](attributes)) spezifiziert werden können, sowie komplexe und logische Abfragen an das semantische Netz, werden in einem einheitlichen [Abfrageobjek (Query)](Query) formuliert und an die entsprechende Adresse via [POST](POST) abgesetzt.
 
 Die folgenden Tabellen geben einen Überblick über die Services, die der NKS bereithält, um an jeder Stelle des Pflegeprozesses genau die Informationen zu erhalten, die den weiteren Workflow optimal unterstützt:
 
