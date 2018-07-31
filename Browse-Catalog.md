@@ -1,3 +1,6 @@
+# Suchen im Katalog
+
+
 ## Use-Case (Beispiel)
 
 >  Anzeige des Katalogs der Körperorte als Ebenen eines Baumes, in dem jedes Element nur dann angezeigt werden soll, wenn es als Lokalisation für eine Wunde in Betracht kommen kann.
