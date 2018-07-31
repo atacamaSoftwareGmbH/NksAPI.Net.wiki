@@ -13,12 +13,12 @@ Die folgenden Tabellen geben einen Überblick über die Services, die der NKS be
 
 | Name | Beschreibung | Beispiel |
 | -------- | -------- | -------- |
-| [Zugriff (Access)](access) | Zugriff auf Elemente oder Gruppen von Elementen   | *Element mit der ID IA123*, *Elemente mit der Eigenschaft Langzeit-Pflege*, *Katalog der pflegerischen Interventionen 'Kommunizieren'* |
-| [Katalog (catalog)](search) | Suche in bestimmten Katalogen   | *Phänomene mit dem Wort 'Mobilität'*|
-| [Vorschläge (proposal)](proposal) | Schlägt Elemente vor, die zu einem Kontext oder einer Phrase passen| *Elemente zum Thema 'Demenz_'*, *Elemente zur Phrase 'endoskopisch'*|
-| [Expertenvorschläge (link)](link) | Zugriff auf durch Expertenwissen fundierte Verbindungen.   | *Interventionen zu eingeschränkter Mobilität auf Grund eines operativen Eingriffs*, *Ursachen für eingeschränkte Mobilität* |
-| [Korrelationen (correlation)](correlation) | Zeigt Querverbindungen von Elementen zu einem Kontext auf| *Elemtente, die bei 'Herausfordernden Verhalten', 'Hochaltrigkeit' und 'Fehlender Orientierung' auch vorkommen* |
-| [Kettensuche (chain-search)](chain) | Verbindung verschiedener Basisfunktionen, um Workflows zu optimieren | *Zeige Querverbindungen zu Ursachen, die Phänomene auslösen, auf die Interventionen passen, in denen  'Verband wechseln' vorkommt*|
+| [Zugriff (Access)](access) | Zugriff auf Elemente oder Gruppen von Elementen   | *Zugriff auf ein Element mit dem Code IA123*, *Zugriff auf Elemente mit der Eigenschaft Langzeit-Pflege*, *Zugriff auf Katalog der pflegerischen Interventionen 'Kommunizieren'* |
+| [Katalog (catalog)](search) | Suche in bestimmten Katalogen   | *Suche von Phänomenen mit dem Wort 'Mobilität'*|
+| [Vorschläge (proposal)](proposal) | Vorschlag von Elementen, die zu einem Kontext oder einer Phrase passen| *Vorschlag von Elementen zum Thema 'Demenz_' oder zur Phrase 'endoskopisch'*|
+| [Expertenvorschläge (link)](link) | Zugriff auf durch Expertenwissen fundierte Verbindungen.   | *Anzeige von  Interventionen zu eingeschränkter Mobilität*, * Anzeige von Ursachen für eingeschränkte Mobilität* |
+| [Korrelationen (correlation)](correlation) | Anzeige von Querverbindungen von Elementen zu einem Kontext auf| * Anzeige von Elemtenten, die bei 'Herausfordernden Verhalten', 'Hochaltrigkeit' und 'Fehlender Orientierung' auch vorkommen* |
+| [Kettensuche (chain-search)](chain) | Verbindung verschiedener Basisfunktionen, um Workflows zu optimieren | *Anzeige von Querverbindungen zu Ursachen, die Phänomene auslösen, auf die Interventionen passen, in denen  'Verband wechseln' vorkommt*|
 
  
 ## Atomare Funktionen:  
