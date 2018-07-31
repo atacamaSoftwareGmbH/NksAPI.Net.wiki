@@ -12,7 +12,7 @@ flexibel zusammenstellen, um die individuellen Anforderungen einer Einrichtung u
 Verfahrensweisen steuern und Qualität sichern kann.
 
 In diesem Wiki werden beschrieben: 
-  - die Schnittstellen des NKS
+  - [die Schnittstellen des NKS](https://gitlab01.corp.atacama.de/nks/NksMain/wikis/home#schnittstellenbeschreibung-version-2)
   - Workflows und Module
   - Informationen zum Inhalt
 
