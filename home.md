@@ -40,9 +40,8 @@
 ## Workflow und Module
 - [Browsen in Katalogen via Access](Browse%20Catalog)
 - [Suche und Zugriff in der Leistungserfassung](Search%20and%20Access)
-- [Expertendstandard Workflows](expertendstandard%20workflows)
 - [Zugriff auf Expertenstandards](Access%20ES)
-- [Link nach Expertenstandards](Link%20ES)
+- [Vorschläge nach Expertenstandards](Link%20ES)
 
 ## API's
 - [NKS-Service API](api)
@@ -69,7 +68,7 @@
   - [Ursachen](Ursachen)
   - [Hilfsmittel](Hilfsmittel)
   - [Standardpflegepläne](Standardpflegepläne)
-- Expertenstandards
+- [Expertendstandards](expertendstandard%20workflows)
   - [Dekubitusprophylaxe](Dekubitusprophylaxe)
   - [Entlassungsmanagement](Entlassungsmanagement)
   - [Schmerzmanagement bei akuten Schmerzen](Schmerzakut)
