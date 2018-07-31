@@ -108,7 +108,7 @@ Existieren in einem Pflegeplan oder einer sonstigen Kollektion von Daten die Kon
 }
 ```
 
-Die[Antwort](Response) enthält eine Liste von Warnungen, die wie folgt ausgelesen werden können:
+Die [Antwort](Response) enthält eine Liste von Warnungen, die wie folgt ausgelesen werden können:
 
 ```
 - BA349 und WeiblichGeschlecht_ stehen in Widerspruch.
