@@ -27,7 +27,7 @@ Werden [Kataloge, Zielmengen (TargetSet)](TargetSet) im GET-Pfad spezifiziert wi
 
 [GET-Test](get-test)
 
-## Use-Cases (Beispiele) 
+## Code-Beispiele 
 
 Anzeige aller Interventionen als Liste:
 
