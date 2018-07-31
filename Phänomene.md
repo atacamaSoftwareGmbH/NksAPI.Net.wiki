@@ -31,6 +31,8 @@ Diese Phänomene beschreiben den gegenwärtigen Grad von Gesundheitsproblemen, i
 Den Typen "Zustand" und "Fähigkeit" sind Beurteilungsskalen und Ausprägungsgrade zugeordnet.
 Risikophänome werden durch eine binäre Skalierung  (vorhanden / nicht vorhanden)  spezifiziert. Bei allen Fähigkeits- und Zustandsphänomenen wird der Grad der Beeinträchtigung durch eine Skalierung (keine bis schwerste Beeinträchtigung) markiert.
 
+## Code-Beispiele
+
 Phänomen-Objekt (Beipiel PA100):
 
 ```
