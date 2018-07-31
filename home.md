@@ -1,5 +1,11 @@
 # NKS-Wiki
 
+Dieses Wiki werden beschreibt: 
+  - [die Schnittstellen des NKS](home#schnittstellenbeschreibung-version-2)
+  - [Workflows und Module](home#workflow-und-module)
+  - [Informationen zum Inhalt] (home#informationen-zum-inhalt)
+
+
 Der apenio® NKS [Nursing Knowledge Server] stellt umfassendes Expertenwissen zentral an einem Ort verfügbar sowie praxisnah und nutzerfreundlich aufbereitet. Das intelligente System entlastet die Pflege bereits bei der Dokumentation wirkungsvoll. Dabei spielt es keine Rolle, welche Fachsprache und welche Pflegeklassifikation verwendet wird.
  
 Über die semantische Suche liefert der apenio® NKS plausible und zusammenhängende Ergebnisse. Das System beschleunigt das Finden relevanter (d.h. zum Patienten und zur vorliegenden Situation passender) Maßnahmen, Phänomene, Ursachen & Interventionen. Die so erleichterte Bedienung erlaubt dabei Fehleingaben, unterstützt Synonyme und ist in mehreren Sprachen verfügbar.
@@ -11,10 +17,7 @@ ihrer Pflegemodule signifikant erhöhen. Die aufeinander aufbauenden Module lass
 flexibel zusammenstellen, um die individuellen Anforderungen einer Einrichtung umzusetzen. Dabei wurde besonderer Wert darauf gelegt, dass jede Einrichtung ihre eigenen Pflegestandards komfortabel und übersichtlich abbilden und damit hausspezifische
 Verfahrensweisen steuern und Qualität sichern kann.
 
-In diesem Wiki werden beschrieben: 
-  - [die Schnittstellen des NKS](https://gitlab01.corp.atacama.de/nks/NksMain/wikis/home#schnittstellenbeschreibung-version-2)
-  - [Workflows und Module](https://gitlab01.corp.atacama.de/nks/NksMain/wikis/home#workflow-und-module)
-  - [Informationen zum Inhalt] (home#informationen-zum-inhalt)
+
 
 
 ## Schnittstellenbeschreibung (Version 2)
