@@ -6,11 +6,11 @@ Attribute einer Anfrage (Query):
 |:------|:--------|
 |lang| definiert die Sprache der Anfrage (Wenn ein Suchtext vorhanden ist)|
 |returnLang| definiert die Sprache in der Elemente zurückgegeben werden sollen|
-|textContext| Name des [Katalogs] (TargetSet) in dem der Suchtext vorkommen soll |
+|textContext| liefert den Namen des [Katalogs] (TargetSet), in dem der Suchtext vorkommen soll |
 |depth| definiert die maximale Anzahl der Treffer|
-|mode| Abhängig von Service kann der Algorithmus spezifiziert werden|
-|order| 'tree' oder 'list'|
-|deprecated| 'true' wenn auch veraltete Elemente ausgegeben werden sollen|
+|mode| spezifiziert den Algorithmus abhängig vom Service|
+|order| ordnet die Ergebnisse als 'tree' oder 'list'|
+|deprecated| definiert über 'true', dass auch veraltete Elemente ausgegeben werden sollen|
 
 Elemente einer Anfrage (Query)
 
