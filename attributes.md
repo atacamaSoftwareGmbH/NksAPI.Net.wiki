@@ -1,5 +1,7 @@
 # Attribute
 
+Im Folgenden werden Patienten-Attribute in apenio beschrieben. 
+
 | Attribute | Beschreibung | Anmerkung |
 |:----------|:-------------|:----------|
 | NeugeboreneAlter_ | Neugeborener Patient | Alter: 0 - 28 Tage |
