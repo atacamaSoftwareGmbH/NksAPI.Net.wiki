@@ -1,4 +1,4 @@
-# Browsen in Katalogen via Access![Bearbeitung]
+# Browsen in Katalogen via Access
 
 ![bearbeitung](https://user-images.githubusercontent.com/31239752/43456338-6f2641d2-94c3-11e8-98e5-8f49cf660b77.jpg)
 
