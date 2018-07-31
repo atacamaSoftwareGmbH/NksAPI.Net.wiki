@@ -6,12 +6,12 @@ Die Service-Klasse */inference* ermöglicht einen unmittelbaren Zugriff auf stat
 
 ## Use-Cases
 
-```
-Zuordnung einer Ursache oder Diagnose zu einem bereits erfassten Assessment.
-Ordnen einer Menge pflegerischer Elemente nach Themen oder Ähnlichtkeit.
-Suche nach bisher unentdeckten Korrelationen zwischen pflegerischen Aspekten.
-Können zwei Elemente überhaupt gemeinsam auftreten oder schließen sie sich aus (z.B. HochaltrigAlter_ und Stillen_).
-```
+
+>  Zuordnung einer Ursache oder Diagnose zu einem bereits erfassten Assessment.
+>  Ordnen einer Menge pflegerischer Elemente nach Themen oder Ähnlichtkeit.
+>  Suche nach bisher unentdeckten Korrelationen zwischen pflegerischen Aspekten.
+>  Können zwei Elemente überhaupt gemeinsam auftreten oder schließen sie sich aus (z.B. HochaltrigAlter_ und Stillen_).
+
 
 ## Service /P
 
