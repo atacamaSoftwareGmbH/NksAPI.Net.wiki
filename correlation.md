@@ -6,10 +6,10 @@ Trotz möglicher Fehlschlüsse können diese Daten auch ohne Regression genutzt 
 
 ## Use-Cases
 
->  Zeige mir relevante Assessments an, die bei ähnlichen Fällen auf dieser Station erfasst wurden.
->  Zeige mir nach Relevanz sortierte Interventionen, die in diesem Kontext (Station, Uhrzeit, Diagnose) als Ad-Hoc-
->  Leistungen dokumentiert werden könnten.
->  Welche pflegerischen Interventionen wurden in dieser Assessment Konstellation besonders häufig durchgeführt.
+>  Anzeige von relevanten Assessment an, die bei ähnlichen Fällen auf dieser Station erfasst wurden. <br/>
+>  Anzeige von nach Relevanz sortierten Interventionen, die in diesem Kontext (Station, Uhrzeit, Diagnose) als Ad-Hoc-
+>  Leistungen dokumentiert werden könnten.<br/>
+>  Anzeige von pflegerischen Interventionen, die in dieser Assessment-Konstellation besonders häufig durchgeführt wurden.
 
 ![corr](https://user-images.githubusercontent.com/31239752/40720409-e99710c8-6416-11e8-9e67-f77df1565152.png)
 
