@@ -1,6 +1,6 @@
 # Browsen in Katalogen via Access![Bearbeitung]
 
-(/uploads/3ee9334f03b2ef47f7d33ebe5337c77d/Bearbeitung.jpg)
+![bearbeitung](https://user-images.githubusercontent.com/31239752/43456338-6f2641d2-94c3-11e8-98e5-8f49cf660b77.jpg)
 
 ## Use-Case (Beispiel)
 
