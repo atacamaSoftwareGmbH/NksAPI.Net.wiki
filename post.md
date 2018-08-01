@@ -125,7 +125,7 @@ Struktur-Set ist *WoundStructure* und Ausgabesprache ist *Latein*:
 **Beispiel Anfrage Interventions-Katalog**<br/>
 Angefragt wird der [Interventionen-Katalog](Interventionen) von apenio (InterventionOrdner).
 Zielmenge sind Elemente (InterventionOrdner).
-Es soll zur Akutpflege und einem Expertenstandard angehören, ist *deutsch* gelabelt, Untergeordnet soll es dem Element Mobilisieren (IF
+Es soll zur Akutpflege und einem Expertenstandard angehören, ist in *deutsch* bezeichnet und  dem Element Mobilisieren (IF760) zugeordnet sein.
 
 ```
 {
