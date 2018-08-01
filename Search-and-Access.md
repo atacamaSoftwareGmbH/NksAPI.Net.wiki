@@ -2,7 +2,7 @@
 
 # Suche und Zugriff
 
-Hier werden die Suche und Zugriff beschrieben.
+In diesem Artikel werden Suche und Zugriff beschrieben.
 
 ## Code-Beispiele
 
