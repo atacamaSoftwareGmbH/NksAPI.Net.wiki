@@ -2,7 +2,7 @@
 
 # Zugriff auf Expertenstandards
 
-Hier wird der Zugriff auf [Expertenstandards](Expertenstandard workflows) beschrieben.
+Hier wird der Zugriff auf [Expertenstandards](Expertenstandard-workflows) beschrieben.
 
 ## Code-Beispiele
 
