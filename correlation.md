@@ -1,15 +1,15 @@
-# Korrelation
+# Korrelationen (correlations)
 
-Eine Korrelation beschreibt statistische Relation zwischen zwei oder mehreren Elementen, Merkmalen oder bestimmten Randdaten. Diese Relation nicht kausaler Art sein, sie kann über nicht bestimmbare Effekte vermittelt oder in manchen Fällen) auch rein zufälliger Natur sein.
+Eine Korrelation beschreibt eine statistische Relation zwischen zwei oder mehreren Elementen, Merkmalen oder bestimmten Randdaten. Diese Relation kann nicht-kausaler Art sein, sie kann über nicht bestimmbare Effekte vermittelt oder in manchen Fällen auch rein zufälliger Natur sein.
 
-Trotz möglicher Fehlschlüsse können diese Daten auch ohne Regression genutzt werden, um starke Effekte auf die Effizienz und Benutzerfreundlichkeit einer Software auszuüben. Besonders um sich seitlich im Pflegeprozess, also von Phänomen zu Phänomen zu bewegen, oder Ergebnislisten nach statistischer Relevanz zu sortieren ist diese Methode besonders gut geeignet.
+Trotz möglicher Fehlschlüsse können diese Daten auch ohne Regression genutzt werden, um starke Effekte auf die Effizienz und Benutzerfreundlichkeit einer Software auszuüben. Besonders um sich seitlich im Pflegeprozess, also von [Phänomen](Phänomene) zu Phänomen zu bewegen, oder Ergebnislisten nach statistischer Relevanz zu sortieren ist diese Methode besonders gut geeignet.
 
 ## Use-Cases
 
->  Anzeige von relevanten Assessment an, die bei ähnlichen Fällen auf dieser Station erfasst wurden. <br/>
+>  Anzeige von relevanten Assessments, die bei ähnlichen Fällen auf dieser Station erfasst wurden. <br/>
 >  Anzeige von nach Relevanz sortierten Interventionen, die in diesem Kontext (Station, Uhrzeit, Diagnose) als Ad-Hoc-
 >  Leistungen dokumentiert werden könnten.<br/>
->  Anzeige von pflegerischen Interventionen, die in dieser Assessment-Konstellation besonders häufig durchgeführt wurden.
+>  Anzeige von pflegerischen [Interventionen](Interventionen), die in dieser Assessment-Konstellation besonders häufig durchgeführt wurden.
 
 ![corr](https://user-images.githubusercontent.com/31239752/40720409-e99710c8-6416-11e8-9e67-f77df1565152.png)
 
@@ -30,7 +30,7 @@ http://[server]:[port]/NksService/rest/v2/search/correlation
 
 ## Code-Beispiele:
 
-Bei einem Patienten mit Offene Reposition der Wirbelsäule mit Osteosynthese
+Bei einem Patienten mit "Offene Reposition der Wirbelsäule mit Osteosynthese":
 
 ```
 {
@@ -59,7 +59,7 @@ Bei einem Patienten mit Offene Reposition der Wirbelsäule mit Osteosynthese
   "text": ""
 }
 ```
-Die Ergebnisliste (hier auf 30 Einträge beschränkt) ordnet relevante Interventionen nun nach Korrelation an, beginnend mit der höchsten (P(IA1150|UA4351, context, data) = 0.52....):
+Die Ergebnisliste (hier auf 30 Einträge beschränkt) ordnet relevante [Interventionen](Interventionen) nun nach Korrelation an, beginnend mit der höchsten (P(IA1150|UA4351, context, data) = 0.52....):
 ```
 0.5211912943871706 I2.4.6.12.30 IA1150 (Zu wirbelsäulengerechtem Aufsetzen anleiten)
 0.49914529914529915 I1.7.12.5.55 IA503 (Wirbelsäulengerechtes Aufsetzen trainieren)
