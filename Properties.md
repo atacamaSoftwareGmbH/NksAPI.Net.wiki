@@ -1,12 +1,14 @@
+# Properties
+
 Über die Einstellungen des NKS können einige Konstanten Instanz-Spezifisch definiert werden.
-Die Datei *nks.properties* befinden sich im main-Verzeichnis des NKS
+Die Datei *nks.properties* befinden sich im main-Verzeichnis des NKS.
 
 ```
 ...\[SERVER_HOME]\modules\de\atacama\apenio\nks\main
 
 ```
 
-**1. Einstellungen Global**
+**Einstellungen Global**
 
 Die globalen Einstellungen betreffen den Modus des Servers. Dieser muss auf 
 apenio eingestellt sein. Alternative Modi werden nur in der Entwicklung und im Test benötigt.
@@ -18,7 +20,7 @@ Die appmodes entsprechen den möglichen Applikationsmodi in apenio®. Sie entsch
 global.appmodes = ak;all;null
 
 
-2. NB (NaiveBayes)
+**NB (NaiveBayes)**
 
 Hier kann eingestellt werden, ob NKS seinen Models aus den Kundendaten erzeugen soll
 (maschinelles Lernen). Wird diese Einstellung auf true gestellt, muss eine valide Datenbankverbindung bestehen (s. JdbcConfig.xml). Bei false müssen die in nb.model.list spezifizierten Modelle als Dateien im Content-Ordner vorliegen.
@@ -41,7 +43,7 @@ scheduling.learning.start = 04:00
 scheduling.learning.intervall = 86400
 
 
-3. Ontology
+**Ontology**
 
 Wird eine OWL2 Ontologie verwendet, wird hier die Datei, der Namespace und das Wurzelelement der
 Ontologie angegeben. Die folgen Werte sind bis auf weiteres obligatorisch:
@@ -50,7 +52,7 @@ ontology.ressource = /sdbaseRaw.owl
 ontology.prefix = sdbase;
 ontology.root = ArtikelNachTaxonomie
 
-4. Search (Elastic-Search)
+**Search (Elastic-Search)**
 
 Der Name des Search-Clusters muss in einem Netzwerkumfeld eindeutig sein (Das ist von Bedeutung, wenn weitere Instanzen von ElasticSearch oder Lucene auf dem Netzwerk laufen. Der Namespace apenio sollte grundsätzlich unkritisch sein):
 

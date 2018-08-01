@@ -1,3 +1,7 @@
+![bearbeitung2](https://user-images.githubusercontent.com/31239752/43456443-d1a38eaa-94c3-11e8-82af-d9dbc17247eb.png)
+
+# Vorschläge / Service "Proposal"
+
 Der Service Proposal ist ein komplexer Service, der eine Kombination aus mehreren Algorithmen der semantischen Suche vereint.
 
 |Default-Parameter|Wert|Beschreibung|
@@ -6,15 +10,15 @@ Der Service Proposal ist ein komplexer Service, der eine Kombination aus mehrere
 
 
 
-**Adresse des Service:**
+## Adresse des Service:
 ```
 http://[server]:[port]/NksService/rest/v2/search/proposal
 
 ```
 
+## Code-Beispiele
 
-
-Suche nach Interventionen mit dem Text "Verband" im Interventionen Ordner, Test **LE_002_00_00**
+Suche nach Interventionen mit dem Text "Verband" im Interventionen Ordner.
 ```
 {
   "textContext": "thing",

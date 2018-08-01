@@ -1,12 +1,16 @@
-**Zugriff auf die Katalogstruktur des NKS GET-Service**
+# Zugriff (Access) über GET
 
-Wurzel der GET-Struktur:
+## Katalogstruktur des GET-Service
+
+Root-Element der GET-Struktur:
+
 ```
 http://[server]:[port]/NksService/rest/v2/get/
 ```
 
 
-Auf der 1. Ebene können [Kataloge (TargetSet)](TargetSet) spezifiziert werden, oder auch bestimmte Elemente.
+Auf der nächsten können zunächst [Kataloge (TargetSet)](TargetSet) spezifiziert, oder (wenn die ID bekannt ist) auch direkt einzelne Elemente abgerufen werden:
+
 ```
 http://[server]:[port]/NksService/rest/v2/get/[target]/{tree, list}
 ```
@@ -19,32 +23,32 @@ Der Zugriff auf jedes Element kann direkt über seinen Bezeichner erfolgen. Wird
 http://[server]:[port]/NksService/rest/v2/get/[name]/{tree, list}
 ```
 
-Für die [Kataloge, Zielmengen (TargetSet)](TargetSet) können die Elemente speziell abgerufen werden, in dem das TargetSet in die URL eingefügt wird. Vorteil ist, dass die [Templates](templates) für die jeweiligen Typen jeweils definiert sind.
+Werden [Kataloge, Zielmengen (TargetSet)](TargetSet) im GET-Pfad spezifiziert wird auf [Templates](templates) für die jeweiligen Typen zurückgegriffen, die dem [Standard](default-templates) des jeweiligen Katalogs entsprechen. Diese enthalten meist detailliertere Informationen, als das globale Default-Template (z.B. Pflegeminuten bei [Interventionen](Interventionen) oder Skalierungen bei [Phänomenen](Phänomene))
 
 [GET-Test](get-test)
 
-**Beispiele**
+## Code-Beispiele 
 
-[Test](get-test) GET000_00_00 (Abruf aller Interventionen und Interventionen-Strukturen als Liste.):
-
-```
-http://te0001.corp.atacama.de:22080/NksService/rest/v2/get/InterventionOrdner/list
-```
-
-[Test](get-test) GET_000_02_01; Abfruf aller Ausprägungen als Baum:
+Anzeige aller [Interventionen](Interventionen) als Liste:
 
 ```
-http://te0001.corp.atacama.de:22080/NksService/rest/v2/get/PhaenomenOrdner/tree
+http://[server]:[port]/NksService/rest/v2/get/InterventionOrdner/list
 ```
 
-[Test](get-test) GET001_00_01; Intervention IA123 (Salbentupfer auflegen) abrufen. Abfrage als Tree ist möglich, da es sich jedoch um ein Blatt handelt, wird lediglich ein Element 
-zurückgegeben:
-```
-http://te0001.corp.atacama.de:22080/NksService/rest/v2/get/IA123/tree
-```
-
-[Test](get-test) GET001_00_01; Der Interventions-Ordner IF 50 (Ausscheidung) gibt jedoch 10 Elemente zurück. Das IF50 selbst, sowie seine 9 Kinder:
+Anzeige aller Ausprägungen als Baum:
 
 ```
-http://te0001.corp.atacama.de:22080/NksService/rest/v2/get/IF50/tree
+http://[server]:[port]/NksService/rest/v2/get/PhaenomenOrdner/tree
+```
+
+Intervention 'IA123 (Salbentupfer auflegen)' abrufen. (Abfrage als **tree ** ist hier möglich, da es sich jedoch um ein Blatt handelt, wird lediglich ein Element zurückgegeben):
+
+```
+http://[server]:[port]/NksService/rest/v2/get/IA123/tree
+```
+
+Der Ordner 'IF50 (Ausscheidung)' gibt jedoch 10 Elemente zurück. 'IF50' selbst, sowie seine Kinder:
+
+```
+http://[server]:[port]/NksService/rest/v2/get/IF50/tree
 ```

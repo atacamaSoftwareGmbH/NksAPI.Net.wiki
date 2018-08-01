@@ -1,134 +1,18 @@
-**Access via GET-Service (Default-Konfiguration)**
+Access stellt alle Informationen einzelner Elemente oder strukturierter Mengen von Elementen bereit. Dieser Service ermöglicht zum Einen das [Browsen](Browse%20Catalog) durch die einzelnen Kataloge, zum anderen den schnellen Zugriff auf einzelne Elemente. 
 
-Auf die Kataloge kann via definierter Abfragen (Access) zugegriffen werden, oder auch
-über einen schneller Default-Zugriff über einen GET-Service. Dieser ist im Kapitel [Get-Tree](get) näher beschrieben.
+### Use-Cases (Beispiele)
 
-**Access via POST-Service (JSON-Based-Konfiguration)**
+>  Zugriff auf alle Informationen (z.B. Label, Pflegeminuten, FRP-Äquivalent) des Elements 'Armfixierung lösen' mit der ID 'IA2735'.
 
-Anfrage-URL:
+>  Zugriff auf alle [Phänomene](Phänomene) und ihre Ausprägungen, die dem Expertenstandard [Sturzprophylaxe](Sturzprophylaxe) zugeordnet sind.
 
-```
-http://[server]:[port]/NksService/rest/v2/access/element
-```
+>  Zugriff auf die ersten zwei Ebenen des Katalogs der [Körperorte](Körperorte) als Baumstruktur.
 
 
-Beispiel Anfrage (Query-Test-Id: **ACC002**),
-angefragt wird der Körperorte-Katalog von apenio (KoerperStructure, KoerperOrdner).
-Zielmenge sind Elemente (Körperorte) und Ihre Struktur-Elemente (Structures, oder Ordner):
+### Access via GET-Service (Default-Konfiguration)
 
+Auf die Kataloge kann direkt über einen [Get-Tree](get) zugegriffen werden. Angezeigt werden beim Zugriff über diese Methode Elemente, Bäume oder Listen in einem [Standard-Format](default-templates). Die Informationen enthalten also nur eine Teilmenge der verfügbaren Informationen und vielleicht nicht diejenigen, die im konkreten Fall benötigt werden. Im produktiven Einsatz ist der Zugriff über [POST](post) zu empfehlen.
 
-```
-{
-  "mode": 0,
-  "depth": 0,
-  "targetSet": [
-    {
-      "listIndex": 0,
-      "cName": "KoerperStructure",
-      "score": "0.0",
-      "apenioStorno": false,
-      "structures": []
-    },
-    {
-      "listIndex": 0,
-      "cName": "KoerperOrdner",
-      "score": "0.0",
-      "apenioStorno": false,
-      "structures": []
-    }
-  ],
-  "attributes": [],
-  "combinatedConcept": [
-    {
-      "listIndex": 0,
-      "cName": "KoerperStructure",
-      "score": "0.0",
-      "apenioStorno": false,
-      "structures": []
-    }
-  ],
-  "text": ""
-}
-```
+### Access via POST-Service (JSON-Based-Konfiguration)
 
-
-Beispiel Anfrage (Query-Test-Id: **ACC002_01**),
-angefragt wird der Körperorte-Katalog von apenio (KoerperStructure, KoerperOrdner).
-Zielmenge sind Elemente (Körperorte) und Ihre Struktur-Elemente (Structures, oder Ordner),
-Struktur-Set ist *WoundStructure *und Ausgabesprache ist *Latein*:
-```
-{
-  "mode": 0,
-  "lang": "la",
-  "returnLang": "la",
-  "depth": 0,
-  "targetSet": [
-    {
-      "listIndex": 0,
-      "cName": "KoerperStructure",
-      "score": "0.0",
-      "apenioStorno": false,
-      "structures": [
-        "WoundStructure"
-      ]
-    },
-    {
-      "listIndex": 0,
-      "cName": "KoerperOrdner",
-      "score": "0.0",
-      "apenioStorno": false,
-      "structures": [
-        "WoundStructure"
-      ]
-    }
-  ],
-  "attributes": [],
-  "combinatedConcept": [
-    {
-      "listIndex": 0,
-      "cName": "KoerperStructure",
-      "score": "0.0",
-      "apenioStorno": false,
-      "structures": []
-    }
-  ],
-  "text": ""
-}
-```
-Beispiel Anfrage (Query-Test-Id: **ACC003**),
-angefragt wird der Interventionen-Katalog von apenio (InterventionOrdner).
-Zielmenge sind Elemente (InterventionOrdner),
-Es soll zur Akutpflege und einem Expertenstandard angehören, ist *deutsch* gelabelt, Untergeordnet soll es dem Element Mobilisieren (IF
-
-```
-{
-  "mode": 0,
-  "lang": "de",
-  "returnLang": "de",
-  "depth": 0,
-  "targetSet": [
-    {
-      "listIndex": 0,
-      "cName": "InterventionOrdner",
-      "score": "0.0",
-      "apenioStorno": false,
-      "structures": [
-        "AkutPflege_",
-        "ExpertenstandardOrdner"
-      ]
-    }
-  ],
-  "attributes": [],
-  "combinatedConcept": [
-    {
-      "listIndex": 0,
-      "cName": "IF760",
-      "score": "0.0",
-      "apenioStorno": false,
-      "structures": []
-    }
-  ],
-  "text": ""
-}
-
-```
+Jede über [GET](get) erreichte Anfrage, sowie alle genauer spezifizierten Access-Anfragen werden über eine [Query](Query) spezifiziert und über [POST](post) abgefragt.

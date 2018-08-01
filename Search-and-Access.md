@@ -1,3 +1,11 @@
+![bearbeitung2](https://user-images.githubusercontent.com/31239752/43456443-d1a38eaa-94c3-11e8-82af-d9dbc17247eb.png)
+
+# Suche und Zugriff
+
+In diesem Artikel werden Suche und Zugriff beschrieben.
+
+## Code-Beispiele
+
 **Beispiel: Suche in Ordnern und Zugriff auf die Ergebnisse als Baum**
 
 Der erste Zugriff erfolgt auf den Service [Katalog-Search](search). Die Query definiert über das [Target](TargetSet) InteventionOrdner, dass Strukturelemente im Bereich Interventionen gesucht werden soll. Als Text wird "Sonden" übergeben:
