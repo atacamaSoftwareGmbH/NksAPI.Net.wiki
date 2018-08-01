@@ -42,7 +42,7 @@ Es wird die ID übergeben und ohne Angabe einer bestimmte [Zielmenge](apenio-tar
 
 **Beispiel Anfrage Körperorte-Katalog**<br/>
 Angefragt wird der [Körperorte-Katalog](Körperorte) von apenio (KoerperStructure, KoerperOrdner).
-Zielmenge sind Elemente (Körperorte) und Ihre Struktur-Elemente (Structures, oder Ordner):
+Zielmenge sind Elemente (Körperorte) und Ihre [Struktur-Elemente](Structures) (Structures oder Ordner):
 
 ```
 {
@@ -81,8 +81,8 @@ Zielmenge sind Elemente (Körperorte) und Ihre Struktur-Elemente (Structures, od
 
 **Beispiel Anfrage Körperorte-Katalog**<br/>
 Angefragt wird der [Körperorte-Katalog](Körperorte) von apenio (KoerperStructure, KoerperOrdner).
-Zielmenge sind Elemente (Körperorte) und Ihre Struktur-Elemente (Structures, oder Ordner),
-Struktur-Set ist *WoundStructure *und Ausgabesprache ist *Latein*:
+Zielmenge sind Elemente (Körperorte) und Ihre [Struktur-Elemente](Structures) (Structures oder Ordner).
+Struktur-Set ist *WoundStructure* und Ausgabesprache ist *Latein*:
 ```
 {
   "mode": 0,
