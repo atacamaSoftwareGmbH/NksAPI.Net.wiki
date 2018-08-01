@@ -25,7 +25,7 @@ Die folgenden Tabellen geben einen Überblick über die Services, die der NKS be
 
 | Name | Beschreibung |
 | -------- | -------- |
-| [Inferenzen (inference)](inference) | cell 2   |
+| [Inferenzen (inference)](inference) | Zugriff auf atomare Inferenzen des Systems. |
 
 
 ## Funktionen zur Wartung des Systems:
