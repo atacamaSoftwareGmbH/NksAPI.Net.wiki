@@ -23,9 +23,8 @@ Der Zugriff auf jedes Element kann direkt über seinen Bezeichner erfolgen. Wird
 http://[server]:[port]/NksService/rest/v2/get/[name]/{tree, list}
 ```
 
-Werden [Kataloge, Zielmengen (TargetSet)](TargetSet) im GET-Pfad spezifiziert wird auf [Templates](templates) für die jeweiligen Typen zurückgegriffen, die dem [Standard](default-templates) des jeweiligen Katalogs entsprechen. Diese enthalten meist detailliertere Informationen, als das globale Default-Template (z.B. Pflegeminuten bei [Interventionen](Interventionen) oder Skalierungen bei [Phänomenen](Phänomene))
+Werden [Kataloge, Zielmengen (TargetSet)](TargetSet) im GET-Pfad spezifiziert, wird auf [Templates](templates) für die jeweiligen Typen zurückgegriffen, die dem [Standard](default-templates) des jeweiligen Katalogs entsprechen. Diese enthalten meist detailliertere Informationen als das globale Default-Template (z.B. Pflegeminuten bei [Interventionen](Interventionen) oder Skalierungen bei [Phänomenen](Phänomene)).
 
-[GET-Test](get-test)
 
 ## Code-Beispiele 
 
