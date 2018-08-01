@@ -22,3 +22,6 @@ Hilfsmittel sind in folgenden Kategorien gegliedert, die wiederum spezifizierend
 *  Basale Stimulation
 *  Orientierungshilfen
 *  Sicherheit
+
+### Auszug aus dem Hilfsmittel-Katalog in apenio: <br/>
+![hilfsmittel](https://user-images.githubusercontent.com/31239752/43516615-5910fc84-9586-11e8-84bb-41c4c84b911a.PNG)
