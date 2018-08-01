@@ -37,7 +37,6 @@ Verfahrensweisen steuern und Qualität sichern kann.
       - [Statusanzeige](status-trigger)
       - [Neu Laden](reload-trigger)
       - [Debugging](debug-trigger)
-   - [Langzeitpflege/Pflegeeinrichtungen (PE)](Long%20Term%20Services)
    
  - [Kommunikationsojekte](Objects)
    - [Anfrage (Query)](Query)
@@ -62,23 +61,6 @@ Verfahrensweisen steuern und Qualität sichern kann.
 - [Zugriff auf Expertenstandards](Access%20ES)
 - [Vorschläge nach Expertenstandards](Link%20ES)
 
-## API's
-- [NKS-Service API](api)
-- [Testsuite](test)
-  - [File-Tests](file-test)
-  - [GET-Test](get-test)
-  - [ACCESS-Test](access-test)
-  - [LINK-Test](link-test)
-- [apenio-WF-Test](apenio-test)
-  - [Interventionen](apenio%20interventions)
-  - [Ursachen](apenio%20causes)
-- [Wissensdatenbank Schmerz und Demenz](wsd)
-
-## Server
-- [Server und Versionen](server)
-- [Konfiguration Datenbank](Konfiguration%20Datenbank)
-- [Properties](Properties)
-
 ## Informationen zum Inhalt
 - [apenio®](apenio%20&reg;)
   - [Phänomene](Phänomene)
@@ -99,11 +81,3 @@ Verfahrensweisen steuern und Qualität sichern kann.
   - [Förderung der physiologischen Geburt](Geburt)
   - [Beziehungsgestaltung bei Demenz](Demenz)
   - [Erhaltung und Förderung der Mobilität](Mobilität)
-
-
-
-## Workflow GitLab
-- [Wiki-Workflow](wiki-workflow(internal))
-- [Wer oder Was ist der *Head of milestone*?](Head%20of%20milestone)
-- [Wie erstelle ich ein neues Issue?](How%20to%20create%20issues)
-- [Wie suche nach Issues?](How%20to%20find%20issues)
