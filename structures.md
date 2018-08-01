@@ -6,7 +6,7 @@ Die Elemente *structures* innerhalb eines targetSet definieren, welcher Struktur
 
 ![structure_view](https://gitlab01.corp.atacama.de/nks/NksMain/uploads/2c8791fb74877c66eca537b3eb2277d2/structure_view.PNG)
 
-**Beispielhafte Aufzählung von Structures:**
+## Beispielhafte Aufzählung von Structures
 
 | Name der Structure | Beschreibung|
 | :----------- | :------ |
@@ -16,7 +16,9 @@ Die Elemente *structures* innerhalb eines targetSet definieren, welcher Struktur
 | KomplexMaßnahme_       | Element ist Teil eines Komplexmaßnahmen-Protokolls (z.B. FRP)   |
 | WoundStructure       | Element hat die Eigenschaft eine Wundsokumentation zu anzustoßen, oder Teil einer Wunddokumentation zu sein (z.B. bestimmte Körperorte)   |
 
-**Beispiel:** Die gesuchte Ursache soll die Egenschaften Akutpflege und Expertenstandard Sturzprophylaxe haben (**AS_001_04_01**).
+## Code-Beispiel
+
+Die gesuchte Ursache soll die Egenschaften "Akutpflege" und "Expertenstandard Sturzprophylaxe" haben (**AS_001_04_01**).
 ```
 {
   "mode": 0,
@@ -43,7 +45,7 @@ Die Elemente *structures* innerhalb eines targetSet definieren, welcher Struktur
 
 
 **Hinweis zur Verwendung als UND/ODER:**
-Sollen sowohl Langzeitpflegemaßnahmen, als auch Akutmaßnahmen erwartet werden (ODER-Verknüpfung), so kann InterventionOrdner zweimal als targetSet eingefügt werden, einmal mit LangzeitPflege_ und einmal mit AkutPflege_ als Struktur-Element. Die TargetSet und ihre Struktur bzw. Eigenschaften können so beliebig durch UND/ODER-Konjunktionen zusammengestellt werden.
+Sollen sowohl Langzeitpflegemaßnahmen als auch Akutmaßnahmen erwartet werden (ODER-Verknüpfung), so kann InterventionOrdner zweimal als targetSet eingefügt werden, einmal mit LangzeitPflege_ und einmal mit AkutPflege_ als Struktur-Element. Die TargetSets und ihre Struktur bzw. Eigenschaften können so beliebig durch UND/ODER-Konjunktionen zusammengestellt werden.
 
 ### Spezifische Strukturen
 BehandlungPflege_
