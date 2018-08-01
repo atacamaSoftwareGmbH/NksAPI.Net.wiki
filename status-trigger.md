@@ -2,7 +2,7 @@
 
 # Statusanzeige
 
-**Service:**
+## Service-URL:
 
 ```
 http://[server]:[port]/NksService/rest/state
