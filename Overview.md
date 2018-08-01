@@ -38,5 +38,5 @@ Die folgenden Tabellen geben einen Überblick über die Services, die der NKS be
 
 ## Übersicht der Service-Struktur:
 
-![Service-Struktur](/uploads/7ec9f8c8071bb5e9b6a10b440741fd2d/Service-Struktur.PNG)
+![service-struktur](https://user-images.githubusercontent.com/31239752/43521827-aceb97f4-9597-11e8-914b-94d2e3ac80e9.PNG)
 
