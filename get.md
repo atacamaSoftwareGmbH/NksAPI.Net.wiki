@@ -29,7 +29,7 @@ Werden [Kataloge, Zielmengen (TargetSet)](TargetSet) im GET-Pfad spezifiziert wi
 
 ## Code-Beispiele 
 
-Anzeige aller Interventionen als Liste:
+Anzeige aller [Interventionen](Interventionen) als Liste:
 
 ```
 http://nks.atacama.de/NksService/rest/v2/get/InterventionOrdner/list
