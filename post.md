@@ -20,8 +20,8 @@ http://[server]:[port]/NksService/rest/v2/access/element
 
 ## Code-Beispiele:
 
-**Anfrage des Elementes 'IA236 (Kommunikator anbieten)' als einfachste Form des Zugriffs.** 
-Es wird die ID übergeben und ohne Angabe einer bestimmte [Zielmenge](apenio-targets) angefragt. Ist der Konzeptname eindeutig einem Element zuzuordnen, wird dieses Element zurückgegeben. In dieser Form hat die Anfrage die Eigenschaft *ignore Deprecation*, heißt das auch auf veraltete Elemente zugegriffen werden kann:
+**Anfrage des Elementes 'IA236 (Kommunikator anbieten)' als einfachste Form des Zugriffs.**<br/> 
+Es wird die ID übergeben und ohne Angabe einer bestimmte [Zielmenge](apenio-targets) angefragt. Ist der Konzeptname eindeutig einem Element zuzuordnen, wird dieses Element zurückgegeben. In dieser Form hat die Anfrage die Eigenschaft *ignore Deprecation*, das heißt, dass auch auf veraltete Elemente zugegriffen werden kann:
 
 ```
 {
