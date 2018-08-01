@@ -1,4 +1,4 @@
-# Suchtiefe
+# Suchtiefe (depth)
 
 Die Suchtiefe begrenzt die Ausgabe auf eine bestimmte Menge von Elementen. Bei Listen und grundsätzlich bei [Search](search), [Proposal](proposal), [Correlation](correlation) und deren Ableitungen gibt *depth* als Attribut des SenseQuery an, auf wie viele Ergebnisse die Rückgabe beschränkt werden soll. Die Ergebnisse werden nach Relevanz sortiert, es werden also bei *depth=20* stets die 20 relevantesten Ergebnisse zurückgegeben.
 
@@ -8,7 +8,7 @@ Bei *depth=0* wird ignoriert und der NKS gibt den den vollständigen Baum, bzw. 
 
 ## Code-Beispiele
 
-[Test](access-test) ACC003_00_01 Abfrage des Interventionsordner IF138 und seiner Kinder als Baumstruktur. Wichtig ist, dass für einen vollständigen Baum sowohl InterventionOrdner, als auch InterventionStructure als Targets enthalten sind. Das Attribute *depth* spezifiziert, wie weit der Baum aufgeblättert wird, ausgehend vom Wurzelelement IF138:
+[Test](access-test) Abfrage des Interventionsordner IF138 und seiner Kinder als Baumstruktur.<br/> Wichtig ist, dass für einen vollständigen Baum sowohl InterventionOrdner, als auch InterventionStructure als Targets enthalten sind. Das Attribute *depth* spezifiziert, wie weit der Baum aufgeblättert wird, ausgehend vom Wurzelelement IF138:
 
 ```
 {
