@@ -42,7 +42,6 @@ Verfahrensweisen steuern und Qualität sichern kann.
  - [Kommunikationsojekte](Objects)
    - [Anfrage (Query)](Query)
    - [Antwort (Response)](Response)
-   - [Objekte PKMS-Modul](PKMS-Objects)
    - [Templates](templates)
    - [Default-Template Konfiguration](default-templates)
   
