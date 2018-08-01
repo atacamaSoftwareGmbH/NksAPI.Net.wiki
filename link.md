@@ -1,6 +1,6 @@
 # Expertenvorschläge (Link)
 
-Die Funktion der Expertenvorschläge  (*/link*) generiert für eine Menge von [Konzepten](combinatedConcepts) aus bisher bekannten Teilen des Pflegeprozesses Elemente, die zu diesem Patienten passen. Bildet ein Set aus Konzepten einen Patientenzustand ab, so können zum Bespiel fachgerechte [Interventionen](Interventionen) abgerufen werden. Der Service eignet sich jedoch auch als Filter, um für einen bestimmten [Körperteil](Körperorte) relevante Krankheiten oder [Phänomene](Phänomene) abzurufen, oder Rückwärts nach passenden Diagnosen zu suchen, falls bereits eine Pflegeplanung erfolgt ist.
+Die Funktion der Expertenvorschläge  (link) generiert für eine Menge von [Konzepten](combinatedConcepts) aus bisher bekannten Teilen des Pflegeprozesses Elemente, die zu diesem Patienten passen. Bildet ein Set aus Konzepten einen Patientenzustand ab, so können zum Bespiel fachgerechte [Interventionen](Interventionen) abgerufen werden. Der Service eignet sich jedoch auch als Filter, um für einen bestimmten [Körperteil](Körperorte) relevante Krankheiten oder [Phänomene](Phänomene) abzurufen oder rückwärts nach passenden Diagnosen zu suchen, falls bereits eine Pflegeplanung erfolgt ist.
 
 ## Service-URL:
 
@@ -26,7 +26,7 @@ Es ist zu empfehlen die Element-Kombinationen bereits im Anfrageobjekt zusammen 
 
 ## Code-Beispiele:
 
-Das Element *"PC1401, Atemgeräusch: Leichter exspiratorischer Stridor"* und *"UA1101, Chronisch obstruktive Lungenkrankheiten (COPD)"* sind in dieser Abfrage als Kontextinforamtion angefügt. Abgefragt werden Interventionen, die zu diesen Elementen passen. 
+Die Elemente *"PC1401, Atemgeräusch: Leichter exspiratorischer Stridor"* und *"UA1101, Chronisch obstruktive Lungenkrankheiten (COPD)"* sind in dieser Abfrage als Kontextinforamtion angefügt. Abgefragt werden Interventionen, die zu diesen Elementen passen. 
 
 ```
 {
