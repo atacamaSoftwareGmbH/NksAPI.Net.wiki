@@ -8,10 +8,10 @@
 
 ![browse_catalog](https://user-images.githubusercontent.com/31239752/43395335-06267172-93fe-11e8-9a1b-27efecfcecfa.PNG)
 
-Im Abschnitt [Suchtiefe (Depth)](Depth) wird beschrieben, wie die Ergebnismengen über das Attribute *depth* eingeschränkt werden kann. Kombiniert man *depth=1* mit dem Attribute
-*order=tree* in einer [Abfrage (Query)](Query), kann man sich in den [Katalogen](TargetSet) des NKS Ebene für Ebene entlang hangeln, ohne den gesamten Katalog auf einen Schlag zu laden. Dynamisch kann für jede Anfrage spezifiziert werden, welche Eigenschaften ein Element haben muss, um in das Ergebnis zu gelangen.
+Im Abschnitt [Suchtiefe (Depth)](Depth) wird beschrieben, wie die Ergebnismengen über das Attribute *depth* eingeschränkt werden können. Kombiniert man *depth=1* mit dem Attribut
+*order=tree* in einer [Abfrage (Query)](Query), kann man sich in der [Kataloge](TargetSet) des NKS Ebene für Ebene entlang hangeln, ohne den gesamten Katalog auf einen Schlag zu laden. Dynamisch kann für jede Anfrage spezifiziert werden, welche Eigenschaften ein Element haben muss, um in das Ergebnis zu gelangen.
 
-Für den oben genannten Fall wird auf den Katalog [Körperorte](Körperorte) zurückgegriffen. Abgefragt werden sollen solche Körperteile, die für die Wunddokumentation relevant sind, sich also zum Beispiel an der Oberfläche des menschlichen Körpers befinden. *WoundStructure* in ein [Strukturelement](structures), welches Ausdrückt, dass ein Element für die Wunddokumentation relevant ist. Diese Eigenschaft kann dem TargetSet *KoerperOrdner* für die Blattelemente angefügt werden. Der Service, der angesprochen werden musss ist [Access (POST)](access), die Abfrage lautet wie folgt:
+Für den oben genannten Fall wird auf den Katalog [Körperorte](Körperorte) zurückgegriffen. Abgefragt werden sollen solche [Körperteile](Körperorte), die für die Wunddokumentation relevant sind, sich also zum Beispiel an der Oberfläche des menschlichen Körpers befinden. *WoundStructure* in ein [Strukturelement](structures), welches ausdrückt, dass ein Element für die Wunddokumentation relevant ist. Diese Eigenschaft kann dem TargetSet *KoerperOrdner* für die Blattelemente angefügt werden. Der Service, der angesprochen werden muss, ist [Access (POST)](access), die Abfrage lautet wie folgt:
 
 ```
 {
@@ -116,7 +116,7 @@ BF81 ersetzt werden:
 .. B7.15 BA295 (Haut)
 .. B7.2 BF74 (Extremitäten)
 ```
-Eine Darstellung einer Ebene als *list* ist ebenso möglich, wie auch Abfragen, die zum Beispiel nur die (direkten) Blätter einer Kategorie anfordern. Hier muss nur das [TargetSet](TargetSet) *KoerperStructure* aus der Query entfernt werden, damit ausschließlich Blätter angezeigt werden.
+Eine Darstellung einer Ebene als *list* ist ebenso möglich wie auch Abfragen, die zum Beispiel nur die (direkten) Blätter einer Kategorie anfordern. Hier muss nur das [TargetSet](TargetSet) *KoerperStructure* aus der Query entfernt werden, damit ausschließlich Blätter angezeigt werden.
 
 ## Anwendungs-Beispiele (in einem Frontend)
 
