@@ -20,8 +20,8 @@ http://[server]:[port]/NksService/rest/v2/access/element
 
 ## Code-Beispiele:
 
-Anfrage des Elementes 'IA236 (Kommunikator anbieten)' als einfachste Form des Zugriffs. Es wird die ID übergeben und
-ohne Angabe einer bestimmte [Zielmenge](apenio-targets) angefragt. Ist der Konzeptname eindeutig einem Element zuzuordnen, wird dieses Element zurückgegeben. In dieser Form hat die Anfrage die Eigenschaft *ignore Deprecation*, heißt das auch auf veraltete Elemente zugegriffen werden kann:
+**Anfrage des Elementes 'IA236 (Kommunikator anbieten)' als einfachste Form des Zugriffs.** 
+Es wird die ID übergeben und ohne Angabe einer bestimmte [Zielmenge](apenio-targets) angefragt. Ist der Konzeptname eindeutig einem Element zuzuordnen, wird dieses Element zurückgegeben. In dieser Form hat die Anfrage die Eigenschaft *ignore Deprecation*, heißt das auch auf veraltete Elemente zugegriffen werden kann:
 
 ```
 {
@@ -40,8 +40,8 @@ ohne Angabe einer bestimmte [Zielmenge](apenio-targets) angefragt. Ist der Konze
 }
 ```
 
-Beispiel Anfrage (Query-Test-Id: **ACC002**),
-angefragt wird der Körperorte-Katalog von apenio (KoerperStructure, KoerperOrdner).
+**Beispiel Anfrage Körperorte-Katalog**<br/>
+Angefragt wird der [Körperorte-Katalog](Körperorte) von apenio (KoerperStructure, KoerperOrdner).
 Zielmenge sind Elemente (Körperorte) und Ihre Struktur-Elemente (Structures, oder Ordner):
 
 ```
@@ -79,8 +79,8 @@ Zielmenge sind Elemente (Körperorte) und Ihre Struktur-Elemente (Structures, od
 ```
 
 
-Beispiel Anfrage (Query-Test-Id: **ACC002_01**),
-angefragt wird der Körperorte-Katalog von apenio (KoerperStructure, KoerperOrdner).
+**Beispiel Anfrage Körperorte-Katalog**<br/>
+Angefragt wird der [Körperorte-Katalog](Körperorte) von apenio (KoerperStructure, KoerperOrdner).
 Zielmenge sind Elemente (Körperorte) und Ihre Struktur-Elemente (Structures, oder Ordner),
 Struktur-Set ist *WoundStructure *und Ausgabesprache ist *Latein*:
 ```
@@ -122,9 +122,9 @@ Struktur-Set ist *WoundStructure *und Ausgabesprache ist *Latein*:
   "text": ""
 }
 ```
-Beispiel Anfrage (Query-Test-Id: **ACC003**),
-angefragt wird der Interventionen-Katalog von apenio (InterventionOrdner).
-Zielmenge sind Elemente (InterventionOrdner),
+**Beispiel Anfrage Interventions-Katalog**<br/>
+Angefragt wird der [Interventionen-Katalog](Interventionen) von apenio (InterventionOrdner).
+Zielmenge sind Elemente (InterventionOrdner).
 Es soll zur Akutpflege und einem Expertenstandard angehören, ist *deutsch* gelabelt, Untergeordnet soll es dem Element Mobilisieren (IF
 
 ```
