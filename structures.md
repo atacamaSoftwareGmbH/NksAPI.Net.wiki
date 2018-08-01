@@ -54,7 +54,7 @@ BehandlungPflege_
  * UnbestimmtPflege_
 **Arten von pflegerischen Interventionen:**
 | Name der Structure | Beschreibung|
-| :----------- | :------ |
+| :----------- | :------ |:------ | 
 | GrundPflege_| Pflege eines Menschen bezüglich seiner grundsätzlichen Bedürfnisse (z.B. Körperpflege)|
 | AllgemeinPflege_| Pflege ohne spezifischen Themenbezug|
 | BehandlungPflege_| Pflege die in besonderem therapeutischen Zusammenhang steht|
