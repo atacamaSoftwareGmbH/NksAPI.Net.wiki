@@ -2,7 +2,7 @@
 
 # Zugriff auf Expertenstandards
 
-Hier wird der Zugriff auf Expertenstandards beschrieben.
+Hier wird der Zugriff auf [Expertenstandards](Expertenstandard workflows) beschrieben.
 
 ## Code-Beispiele
 
@@ -85,7 +85,7 @@ Diese Query für [Access](access) greift auf Ursachen zu, die für den Expertens
   "text": ""
 }
 ```
-Nimmt ein Patient Medikamente, so könnte an den NKS eine Anfrage gestellt werden, ob und wenn ja welche Ursache einen Expertenstandard betrifft, wenn "Medikamente" als Text im Ursachenkatalog eingegeben wird:
+Nimmt ein Patient Medikamente, so kann an den NKS eine Anfrage gestellt werden, ob und wenn ja welche Ursache einen Expertenstandard betrifft, wenn "Medikamente" als Text im Ursachenkatalog eingegeben wird:
 
 ```
 {
@@ -146,7 +146,7 @@ Nimmt ein Patient Medikamente, so könnte an den NKS eine Anfrage gestellt werde
 }
 ```
 
-Die Antwort des NKS könnte nun folgendermaßen aussehen.
+Die Antwort des NKS könnte folgendermaßen aussehen.
 ```
 {
   "warnings": [],
@@ -204,7 +204,7 @@ Die Antwort des NKS könnte nun folgendermaßen aussehen.
   }
 }
 ```
-Durch das definieren eines Templates, durch das Strukturelemente ausgegeben werden sollen, kann nun direkt abgelesen werden, welchen Expertenstandard die Ursache UA6314 betrifft.
+Durch das Definieren eines [Templates](Templates), durch das Strukturelemente ausgegeben werden soll, kann nun direkt abgelesen werden, welchen Expertenstandard die Ursache UA6314 betrifft.
 
 
 
