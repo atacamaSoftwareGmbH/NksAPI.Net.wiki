@@ -21,7 +21,6 @@ Verfahrensweisen steuern und Qualität sichern kann.
 
 
 ## Schnittstellenbeschreibung (Version 2)
- - [Migration von V1 auf V2](migration)
  - [REST Services](interface)
    - [Überblick](Overview)
    - [Zugriff (Access)](access)
