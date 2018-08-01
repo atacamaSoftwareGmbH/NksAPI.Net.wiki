@@ -1,5 +1,7 @@
 ![bearbeitung2](https://user-images.githubusercontent.com/31239752/43456443-d1a38eaa-94c3-11e8-82af-d9dbc17247eb.png)
 
+# Templates
+
 Jedes Element im NKS bildet einen Knotenpunkt in einem semantischen Netz. Ausgehend von diesem Knoten können beliebig viele Verbindungen zu Daten oder anderen Elementen bestehen. Damit nur der Teil des Knotens an den Client übertragen wird, der im Kontext der Verwendung des Elements interessiert, kann einer Abfrage ein Template angefügt werden. Dieses spezifiziert, welche Verbindungen übertragen werden sollen.
 
 Wird kein Template übergeben, so greift das System auf ein Default-Template zurück. Dieses ist variabel und kann sich über die Versionen hinweg entwickeln. Daher ist die Verwendung eines spezifischen Templates zu empfehlen. 
@@ -38,6 +40,8 @@ Unmittelbare Relationen des Elements auf andere Elemente des NKS
 
 
 Beispiele für Templates in Java und C&#35; finden sich auch unter https://github.com/atacamaSoftwareGmbH.
+
+## Code-Beispiel:
 
 Beispiel eines Templates in einer komplexen Abfrage: 
 
