@@ -27,7 +27,7 @@ Verfahrensweisen steuern und Qualität sichern kann.
    - [Zugriff (Access)](access)
      - [Zugriff (GET)](get)
      - [Zugriff (POST)](post)
-   - [Katalog (catalog)](search)
+   - [Katalog-Suche (catalog)](search)
    - [Vorschläge (proposal)](proposal)
    - [Expertenvorschläge (link)](link)
    - [Korrelationen (correlation)](correlation)
