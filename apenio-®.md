@@ -14,7 +14,8 @@ Innerhalb der genannten Klassen ist das Ordnungsprinzip entweder hierarchisch od
 
 Folgende Abbildung verdeutlicht die Struktur dieser Inhalte, auf die mittels des NKS-REST-Interface zugegriffen werden kann: 
 
-![Katalog](/uploads/9418b6fd40887164571ba44181f5d2d5/Katalog.PNG)
+![katalog](https://user-images.githubusercontent.com/31239752/43521713-5300beea-9597-11e8-8dd0-090463ef0073.PNG)
+
 
 Jedes Element ist neben seinem Platz in der Kataloghierachie in einem semantischen Netz eingebunden und wird über einen eindeutigen Konzeptnamen identifiziert. Die Klasse, der ein Element zugeordnet ist heißt auch Kategorie, Katalog oder im Kontext einer Abfrage auch [Zielmenge(Targetset)] (Targetset).
 
