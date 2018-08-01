@@ -10,7 +10,7 @@ Der Service Proposal ist ein komplexer Service, der eine Kombination aus mehrere
 
 
 
-**Adresse des Service:**
+## Adresse des Service:
 ```
 http://[server]:[port]/NksService/rest/v2/search/proposal
 
