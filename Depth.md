@@ -8,7 +8,7 @@ Bei *depth=0* wird ignoriert und der NKS gibt den den vollständigen Baum, bzw. 
 
 ## Code-Beispiele
 
-[Test](access-test) Abfrage des Interventionsordner IF138 und seiner Kinder als Baumstruktur.<br/> Wichtig ist, dass für einen vollständigen Baum sowohl InterventionOrdner, als auch InterventionStructure als Targets enthalten sind. Das Attribute *depth* spezifiziert, wie weit der Baum aufgeblättert wird, ausgehend vom Wurzelelement IF138:
+[Test](access-test) Abfrage des Interventionsordner IF138 und seiner Kinder als Baumstruktur (ACC000_00_01).<br/> Wichtig ist, dass für einen vollständigen Baum sowohl InterventionOrdner, als auch InterventionStructure als Targets enthalten sind. Das Attribute *depth* spezifiziert, wie weit der Baum aufgeblättert wird, ausgehend vom Wurzelelement IF138:
 
 ```
 {
