@@ -162,7 +162,7 @@ Es soll zur Akutpflege und einem Expertenstandard angehören, ist in *deutsch* b
 
 ## Zugriff auf Äquivalente Konzepte
 
-Der OPS *5-782.4q Partielle Resektion mit Kontinuitätsdurchtrennung und mit Wiederherstellung der Kontinuität : Fibulaschaft* bildet eine äquivalente Klasse zu einem [Apenio-Element](Apenio targets) und wird in den Funktionen des NKS verwendet, wie die pflegerische Ursache *UA4239*. Um ein Äquivalent anzuzeigen, wird der *mode=1* gesetzt, so dass nicht auf das Element selbst, sondern auf seine Entsprechung aus [apenio](apenio-targets) zugegriffen werden kann, falls vorhanden. Existiert keine Entsprechung, so bleibt die Ergebnismenge [leer](empty-response), eine Query folgendermaßen aussehen:
+Der OPS *5-782.4q Partielle Resektion mit Kontinuitätsdurchtrennung und mit Wiederherstellung der Kontinuität : Fibulaschaft* bildet eine äquivalente Klasse zu einem [Apenio-Element](Apenio targets) und wird in den Funktionen des NKS verwendet, wie die pflegerische Ursache *UA4239*. Um ein Äquivalent anzuzeigen, wird der *mode=1* gesetzt, so dass nicht auf das Element selbst, sondern auf seine Entsprechung aus [apenio](apenio-targets) zugegriffen werden kann, falls vorhanden. Existiert keine Entsprechung, so bleibt die Ergebnismenge leer, eine Query folgendermaßen aussehen:
 
 ```
 {
