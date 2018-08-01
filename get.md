@@ -32,23 +32,23 @@ Werden [Kataloge, Zielmengen (TargetSet)](TargetSet) im GET-Pfad spezifiziert wi
 Anzeige aller [Interventionen](Interventionen) als Liste:
 
 ```
-http://nks.atacama.de/NksService/rest/v2/get/InterventionOrdner/list
+http://[server]:[port]/NksService/rest/v2/get/InterventionOrdner/list
 ```
 
 Anzeige aller Ausprägungen als Baum:
 
 ```
-http://nks.atacama.de/NksService/rest/v2/get/PhaenomenOrdner/tree
+http://[server]:[port]/NksService/rest/v2/get/PhaenomenOrdner/tree
 ```
 
 Intervention 'IA123 (Salbentupfer auflegen)' abrufen. (Abfrage als **tree ** ist hier möglich, da es sich jedoch um ein Blatt handelt, wird lediglich ein Element zurückgegeben):
 
 ```
-http://nks.atacama.de/NksService/rest/v2/get/IA123/tree
+http://[server]:[port]/NksService/rest/v2/get/IA123/tree
 ```
 
 Der Ordner 'IF50 (Ausscheidung)' gibt jedoch 10 Elemente zurück. 'IF50' selbst, sowie seine Kinder:
 
 ```
-http://nks.atacama.de/NksService/rest/v2/get/IF50/tree
+http://[server]:[port]/NksService/rest/v2/get/IF50/tree
 ```
