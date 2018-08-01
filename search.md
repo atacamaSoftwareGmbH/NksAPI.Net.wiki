@@ -1,6 +1,6 @@
 # Katalog-Suche
 
-Mit diesem Service kann in Katalogen nach Elementen gesucht werden. Es stehen vier unterschiedliche Modi zu Verfügung über die ein Algorithmus ausgewählt werden kann, der zur Suche verwendet wird. Die Standardsuche (Modus 0) stellt eine abgestufte Verkettung von Ergebnissen unterschiedlicher Algorithmen zusammen. Vorrangig wird die Genauigkeit der Treffer über den Suchtext berücksichtigt, es folgen Treffer die über Synonyme oder semantisch ähnliche Elemente gefunden wurden.
+Mit diesem Service kann in Katalogen nach Elementen gesucht werden. Es stehen vier unterschiedliche Modi zu Verfügung, über die ein Algorithmus ausgewählt werden kann, der zur Suche verwendet wird. Die Standardsuche (Modus 0) stellt eine abgestufte Verkettung von Ergebnissen unterschiedlicher Algorithmen zusammen. Vorrangig wird die Genauigkeit der Treffer über den Suchtext berücksichtigt, es folgen Treffer, die über Synonyme oder semantisch ähnliche Elemente gefunden wurden.
 
 ## Use-Cases (Beispiele)
 
@@ -71,8 +71,8 @@ CAT_000_00_04 Suche im Katalog [Interventionen](interventions) nach Elementen mi
 }
 ```
 
-CAT_000_04_01 Suche im Katalog [Körperorte](bodylocations) nach dem Begriff "Eierstock". Das Attribute MännlichGeschlecht_ führt dazu, dass die Ergebnisliste leer ist. Wird das
-Attribut entfernt oder durch WeiblichGeschlecht_ ersetzt, so wird ein Ergebnis zurückgegeben. Mehr zum Einsatz von Attributen ist im Artikel [Attribute](attributes) zu finden.
+CAT_000_04_01 Suche im Katalog [Körperorte](bodylocations) nach dem Begriff "Eierstock". Das [Attribut](Attributes) MännlichGeschlecht_ führt dazu, dass die Ergebnisliste leer ist. Wird das
+[Attribut](Attributes) entfernt oder durch WeiblichGeschlecht_ ersetzt, so wird ein Ergebnis zurückgegeben. 
 
 ```
 {
