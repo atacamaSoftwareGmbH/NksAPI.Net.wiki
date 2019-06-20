@@ -1,6 +1,6 @@
 # Erhaltung und Förderung der Mobilität
 
-Mobilität und Mobilitätserhaltung sind für pflegebedürftige Menschen2
+Mobilität und Mobilitätserhaltung sind für pflegebedürftige Menschen
  und für Menschen, die
 von Pflegebedürftigkeit bedroht sind, von besonderer Wichtigkeit. Mobilität ist in vielen Lebensbereichen
 eine grundlegende Voraussetzung für Selbständigkeit und autonome
